@@ -12,14 +12,14 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/ollama-exporter",
-    "tag": "1.0.3-bocklabs.4",
-    "digest": "sha256:6c9e2812612138ab72db6f56f9ffefb6e2f49f47196ac0bbfcb7f02cc5fbca6f",
+    "tag": "1.0.3-bocklabs.5",
+    "digest": "sha256:76905e002600b1787e4594a82affa51bdd9ad89f2ddb97a0bec26a9ad57e619b",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/45826126950",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/46754482193",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,20 +28,20 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:4784191278912fc8e8dd914fd28e65540c499798d59f688f97c7e1a22a259d38"
+    "skopeo_image_digest": "sha256:78646de50bbdb79319ac6c4fbea289a5df30d3b2bc6822c8c1d0f2738d8c4517"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:fecd4e9802bd3c69b57207bca78cd3f3003cdd445b5b49f4afd484ec06a33b31",
-      "updated_at": "2026-11-25 19:00:05.492170927 +0000 UTC"
+      "check_bundle_digest": "sha256:c7252ce57227d0b66c9acf8fb3136cdd8429b0f6e8a5d34f38632654f9fa376e",
+      "updated_at": "2026-12-01 19:01:25.410722442 +0000 UTC"
     },
-    "full_report_sha256": "fdc822597891cd7c9da1e54c20b4c1c6216ccef2a4ed05f0dfc469c67ff46bbb",
-    "copa_report_sha256": "0649cb38f48f99dad6c698025766b54daaf49b707112654023982f64af4bc281",
-    "decision_sha256": "18e2eeb5d59d8ee4e66496cd7645d92306257d167f73dd1ea31a9049a31d6845",
+    "full_report_sha256": "620a9d79e306d7b3dbdf4b2514017075cf2816379dbbdcdbaee39f3a86f8a5e4",
+    "copa_report_sha256": "6540213e72b4f3ef82de3c457da637fcab81653d09bf6df8cfd68846b3bb40fb",
+    "decision_sha256": "b955c8b55446da37eb60d072b18d3d7038abecfabd261fc35ae55d23f0aee0b4",
     "reports": {
-      "before_sha256": "6cf7bd40d6d3c37d26eaf2f82f17ba3c6c12f3e0c7951fbd4a74dd15f754850f",
-      "final_sha256": "fdc822597891cd7c9da1e54c20b4c1c6216ccef2a4ed05f0dfc469c67ff46bbb",
-      "fixable_sha256": "0649cb38f48f99dad6c698025766b54daaf49b707112654023982f64af4bc281"
+      "before_sha256": "fe7e33fbac0ae61544f180cf666903fb2a90212ba25961d6f9d635a380eb63b5",
+      "final_sha256": "620a9d79e306d7b3dbdf4b2514017075cf2816379dbbdcdbaee39f3a86f8a5e4",
+      "fixable_sha256": "6540213e72b4f3ef82de3c457da637fcab81653d09bf6df8cfd68846b3bb40fb"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "a76360009e4a65794a2b8073df5475f7a787a3bb83c3bfad2b0c3434a067631a",
-        "fetched_at": "2026-11-26T13:10:51Z",
-        "catalogVersion": "2026.11.25",
-        "dateReleased": "2026-11-25T19:48:12.4344Z"
+        "sha256": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
+        "fetched_at": "2026-12-01T22:00:47Z",
+        "catalogVersion": "2026.11.30",
+        "dateReleased": "2026-11-30T19:44:39.2733Z"
       }
     },
     "acceptance": null,
@@ -73,13 +73,13 @@
       "limitation": null
     },
     "remediation": {
-      "need_sha256": "544c5563d1d91571ef9ad348eca6a9ae272b2dd0a38183fbb2c4629c2804733b"
+      "need_sha256": "8af127fa15a5f48e6883846ee8cc12bb19fa4ba4dc181d7a4799a65ae32e2b36"
     },
     "supersedes": {
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: CVE-2026-48758:MEDIUM:ghsa,CVE-2026-102276:HIGH:ghsa,CVE-2026-102277:MEDIUM:ghsa,CVE-2026-102278:HIGH:ghsa,CVE-2026-13149:HIGH:ghsa,CVE-2026-14257:HIGH:ghsa,CVE-2026-33750:MEDIUM:ghsa,CVE-2026-69152:HIGH:ghsa,CVE-2026-24001:LOW:ghsa,CVE-2025-64756:HIGH:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-101911:MEDIUM:ghsa,CVE-2026-101912:MEDIUM:ghsa,CVE-2026-101913:MEDIUM:ghsa,CVE-2026-111997:MEDIUM:ghsa,CVE-2026-42338:MEDIUM:ghsa,CVE-2026-69192:HIGH:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-26996:HIGH:ghsa,CVE-2026-27903:HIGH:ghsa,CVE-2026-27904:HIGH:ghsa,CVE-2026-9496:HIGH:ghsa,CVE-2026-33671:HIGH:ghsa,CVE-2026-33672:MEDIUM:ghsa,CVE-2026-104844:MEDIUM:ghsa,CVE-2026-9358:LOW:ghsa,CVE-2026-48815:HIGH:ghsa,CVE-2026-23745:HIGH:ghsa,CVE-2026-23950:HIGH:ghsa,CVE-2026-24842:HIGH:ghsa,CVE-2026-26960:HIGH:ghsa,CVE-2026-29786:HIGH:ghsa,CVE-2026-31802:HIGH:ghsa,CVE-2026-53655:MEDIUM:ghsa,CVE-2026-59871:MEDIUM:ghsa,CVE-2026-59873:CRITICAL:ghsa,CVE-2026-59874:HIGH:ghsa,CVE-2026-59875:MEDIUM:ghsa,CVE-2026-73566:HIGH:ghsa,CVE-2026-23745:HIGH:ghsa,CVE-2026-23950:HIGH:ghsa,CVE-2026-24842:HIGH:ghsa,CVE-2026-26960:HIGH:ghsa,CVE-2026-29786:HIGH:ghsa,CVE-2026-31802:HIGH:ghsa,CVE-2026-53655:MEDIUM:ghsa,CVE-2026-59871:MEDIUM:ghsa,CVE-2026-59873:CRITICAL:ghsa,CVE-2026-59874:HIGH:ghsa,CVE-2026-59875:MEDIUM:ghsa,CVE-2026-73566:HIGH:ghsa,CVE-2026-23745:HIGH:ghsa,CVE-2026-23950:HIGH:ghsa,CVE-2026-24842:HIGH:ghsa,CVE-2026-26960:HIGH:ghsa,CVE-2026-29786:HIGH:ghsa,CVE-2026-31802:HIGH:ghsa,CVE-2026-53655:MEDIUM:ghsa,CVE-2026-59871:MEDIUM:ghsa,CVE-2026-59873:CRITICAL:ghsa,CVE-2026-59874:HIGH:ghsa,CVE-2026-59875:MEDIUM:ghsa,CVE-2026-73566:HIGH:ghsa",
+    "outcome": "eligible with no-fix warnings: CVE-2026-48758:MEDIUM:ghsa,CVE-2026-102276:HIGH:ghsa,CVE-2026-102277:MEDIUM:ghsa,CVE-2026-102278:HIGH:ghsa,CVE-2026-13149:HIGH:ghsa,CVE-2026-14257:HIGH:ghsa,CVE-2026-33750:MEDIUM:ghsa,CVE-2026-69152:HIGH:ghsa,CVE-2026-137199:CRITICAL:ghsa,CVE-2026-24001:LOW:ghsa,CVE-2025-64756:HIGH:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-101911:MEDIUM:ghsa,CVE-2026-101912:MEDIUM:ghsa,CVE-2026-101913:MEDIUM:ghsa,CVE-2026-111997:MEDIUM:ghsa,CVE-2026-42338:MEDIUM:ghsa,CVE-2026-69192:HIGH:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-26996:HIGH:ghsa,CVE-2026-27903:HIGH:ghsa,CVE-2026-27904:HIGH:ghsa,CVE-2026-9496:HIGH:ghsa,CVE-2026-33671:HIGH:ghsa,CVE-2026-33672:MEDIUM:ghsa,CVE-2026-104844:MEDIUM:ghsa,CVE-2026-9358:LOW:ghsa,CVE-2026-48815:HIGH:ghsa,CVE-2026-23745:HIGH:ghsa,CVE-2026-23950:HIGH:ghsa,CVE-2026-24842:HIGH:ghsa,CVE-2026-26960:HIGH:ghsa,CVE-2026-29786:HIGH:ghsa,CVE-2026-31802:HIGH:ghsa,CVE-2026-53655:MEDIUM:ghsa,CVE-2026-59871:MEDIUM:ghsa,CVE-2026-59873:CRITICAL:ghsa,CVE-2026-59874:HIGH:ghsa,CVE-2026-59875:MEDIUM:ghsa,CVE-2026-73566:HIGH:ghsa,CVE-2026-23745:HIGH:ghsa,CVE-2026-23950:HIGH:ghsa,CVE-2026-24842:HIGH:ghsa,CVE-2026-26960:HIGH:ghsa,CVE-2026-29786:HIGH:ghsa,CVE-2026-31802:HIGH:ghsa,CVE-2026-53655:MEDIUM:ghsa,CVE-2026-59871:MEDIUM:ghsa,CVE-2026-59873:CRITICAL:ghsa,CVE-2026-59874:HIGH:ghsa,CVE-2026-59875:MEDIUM:ghsa,CVE-2026-73566:HIGH:ghsa,CVE-2026-23745:HIGH:ghsa,CVE-2026-23950:HIGH:ghsa,CVE-2026-24842:HIGH:ghsa,CVE-2026-26960:HIGH:ghsa,CVE-2026-29786:HIGH:ghsa,CVE-2026-31802:HIGH:ghsa,CVE-2026-53655:MEDIUM:ghsa,CVE-2026-59871:MEDIUM:ghsa,CVE-2026-59873:CRITICAL:ghsa,CVE-2026-59874:HIGH:ghsa,CVE-2026-59875:MEDIUM:ghsa,CVE-2026-73566:HIGH:ghsa",
     "eligible": true,
     "warnings": [
       {
@@ -196,6 +196,20 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:cross-spawn:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fcross-spawn%2Fpackage.json|CVE-2026-137199",
+        "platform": "linux/amd64",
+        "package": "cross-spawn",
+        "cve": "CVE-2026-137199",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.0.6",
+        "fixed_version": "7.1.0, 6.0.7",
+        "severity": "CRITICAL",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:diff:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fdiff%2Fpackage.json|CVE-2026-24001",
         "platform": "linux/amd64",
         "package": "diff",
@@ -232,7 +246,7 @@
         "type": "node-pkg",
         "target": "Node.js",
         "installed_version": "10.4.5",
-        "fixed_version": "14.0.2",
+        "fixed_version": "14.0.2, 13.0.7",
         "severity": "MEDIUM",
         "severity_source": "ghsa"
       },
@@ -995,6 +1009,19 @@
         "severity_source": "nvd"
       },
       {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "lucabecker42/ollama-exporter@sha256:948e06a3e3a94ac9d1a82f3277782da75d5911ff0a1b6ce9f696d29143d5cadd (alpine 3.22.1)",
+        "installed_version": "1.37.0-r18",
+        "fixed_version": "1.37.0-r21",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|busybox|CVE-2024-58251",
         "platform": "linux/amd64",
         "package": "busybox",
@@ -1019,6 +1046,19 @@
         "fixed_version": "1.37.0-r20",
         "severity": "LOW",
         "severity_source": "nvd"
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "lucabecker42/ollama-exporter@sha256:948e06a3e3a94ac9d1a82f3277782da75d5911ff0a1b6ce9f696d29143d5cadd (alpine 3.22.1)",
+        "installed_version": "1.37.0-r18",
+        "fixed_version": "1.37.0-r21",
+        "severity": "UNKNOWN",
+        "severity_source": ""
       },
       {
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:%40sigstore%2Fcore:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2F%40sigstore%2Fcore%2Fpackage.json|CVE-2026-48758",
@@ -1125,6 +1165,19 @@
         "severity_source": "ghsa"
       },
       {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:cross-spawn:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fcross-spawn%2Fpackage.json|CVE-2026-137199",
+        "platform": "linux/amd64",
+        "package": "cross-spawn",
+        "cve": "CVE-2026-137199",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.0.6",
+        "fixed_version": "7.1.0, 6.0.7",
+        "severity": "CRITICAL",
+        "severity_source": "ghsa"
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:diff:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fdiff%2Fpackage.json|CVE-2026-24001",
         "platform": "linux/amd64",
         "package": "diff",
@@ -1159,7 +1212,7 @@
         "type": "node-pkg",
         "target": "Node.js",
         "installed_version": "10.4.5",
-        "fixed_version": "14.0.2",
+        "fixed_version": "14.0.2, 13.0.7",
         "severity": "MEDIUM",
         "severity_source": "ghsa"
       },
@@ -3348,6 +3401,19 @@
         "severity_source": "nvd"
       },
       {
+        "identity": "linux/amd64|ssl_client|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "lucabecker42/ollama-exporter@sha256:948e06a3e3a94ac9d1a82f3277782da75d5911ff0a1b6ce9f696d29143d5cadd (alpine 3.22.1)",
+        "installed_version": "1.37.0-r18",
+        "fixed_version": "1.37.0-r21",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|zlib|CVE-2026-22184",
         "platform": "linux/amd64",
         "package": "zlib",
@@ -3506,6 +3572,19 @@
         "severity_source": "ghsa"
       },
       {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:cross-spawn:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fcross-spawn%2Fpackage.json|CVE-2026-137199",
+        "platform": "linux/amd64",
+        "package": "cross-spawn",
+        "cve": "CVE-2026-137199",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.0.6",
+        "fixed_version": "7.1.0, 6.0.7",
+        "severity": "CRITICAL",
+        "severity_source": "ghsa"
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:diff:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fdiff%2Fpackage.json|CVE-2026-24001",
         "platform": "linux/amd64",
         "package": "diff",
@@ -3540,7 +3619,7 @@
         "type": "node-pkg",
         "target": "Node.js",
         "installed_version": "10.4.5",
-        "fixed_version": "14.0.2",
+        "fixed_version": "14.0.2, 13.0.7",
         "severity": "MEDIUM",
         "severity_source": "ghsa"
       },
@@ -4242,6 +4321,7 @@
         "CVE-2026-107496",
         "CVE-2026-107891",
         "CVE-2026-124709",
+        "CVE-2026-140044",
         "CVE-2026-14456",
         "CVE-2026-14457",
         "CVE-2026-18798",
@@ -4300,6 +4380,7 @@
         "CVE-2026-118764",
         "CVE-2026-118773",
         "CVE-2026-13149",
+        "CVE-2026-137199",
         "CVE-2026-14257",
         "CVE-2026-23745",
         "CVE-2026-23950",
@@ -4353,14 +4434,14 @@
         "name": "busybox",
         "change": "upgraded",
         "before": "1.37.0-r18",
-        "after": "1.37.0-r20"
+        "after": "1.37.0-r21"
       },
       {
         "ecosystem": "alpine",
         "name": "busybox-binsh",
         "change": "upgraded",
         "before": "1.37.0-r18",
-        "after": "1.37.0-r20"
+        "after": "1.37.0-r21"
       },
       {
         "ecosystem": "alpine",
@@ -4381,14 +4462,14 @@
         "name": "libcrypto3",
         "change": "upgraded",
         "before": "3.5.1-r0",
-        "after": "3.5.9-r2"
+        "after": "3.5.10-r0"
       },
       {
         "ecosystem": "alpine",
         "name": "libssl3",
         "change": "upgraded",
         "before": "3.5.1-r0",
-        "after": "3.5.9-r2"
+        "after": "3.5.10-r0"
       },
       {
         "ecosystem": "alpine",
@@ -4409,7 +4490,7 @@
         "name": "ssl_client",
         "change": "upgraded",
         "before": "1.37.0-r18",
-        "after": "1.37.0-r20"
+        "after": "1.37.0-r21"
       },
       {
         "ecosystem": "alpine",
@@ -4443,15 +4524,15 @@
       }
     },
     "timings": {
-      "started_at": "2026-11-26T13:09:21Z",
-      "finished_at": "2026-11-26T13:10:51Z",
+      "started_at": "2026-12-01T21:59:17Z",
+      "finished_at": "2026-12-01T22:00:47Z",
       "duration_seconds": 90.1
     },
     "health": {
       "defined": true,
       "final_status": "healthy"
     },
-    "runner": "GitHub Actions 1000020783",
+    "runner": "GitHub Actions 1000021643",
     "baseline": {
       "entrypoint": [
         "./docker-entrypoint.sh"
@@ -4469,34 +4550,34 @@
       ]
     }
   },
-  "promoted_at": "2026-11-26T13:11:48Z",
+  "promoted_at": "2026-12-01T22:02:19Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "d87a87de7d05e291283631bb421c1464a7d7b8b6eb0e676a3d0239e8c1dcdb43",
-      "attachment_sha256": "ece13cb81802170779e9281236f482cb0a91d19e7647834d5026797fb29313a8",
+      "bundle_sha256": "c6f362f9bbf2e5a50d40ea9c4244387963599f51630049f1417414df7e503beb",
+      "attachment_sha256": "2c544daebbd6d43c8cb16a6801da4d384757b454c1cc3dcf016f96a8f4e8f1d9",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "c518edfdbcbd8c3d98eb5347270abe347c8374a3862d6532c798ed64489df6c3",
-      "bundle_sha256": "7eede4e170a10a135fd2bac5a4bbc916f5a64e31c4bdf5be79eb3607e464724f",
-      "attachment_sha256": "88fb212043fcf3d3fb6d3bc188c7fa8deb17c9a64147968e347c219d485db1cf"
+      "predicate_sha256": "837e67c124c3a73b4f870814260b10329fa789e623374dad5e1099b9b5b6167e",
+      "bundle_sha256": "5afbbaffda5b38e1b7c86f58efcc40d1696a37f841329cab27e4934e27f2f310",
+      "attachment_sha256": "1191a79e5fecae0c0c2608a62bc297f253de9d5e1b93f59e77db8dac0c504b8c"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "ZqUL2afQ3OHj7apUfinkZHjNIJpeAXaMR1QjJdkhfV4=",
+        "inclusion_root_hash": "P+KnE2xXNmLsTR8Snv1q7dGsQRD2HFavcnvfjbgJDoA=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4126658511,
-        "signed_entry_timestamp": "MEQCIAam7CW6+AczA9tBTnOeyVDftyIor436Kq8Aniz60W0sAiB3iRynWx7Sck/hCGse8oIQ5jFESm5eAFeX/9pag+cl0g=="
+        "log_index": 4204328486,
+        "signed_entry_timestamp": "MEYCIQDlUjhcFmOv4qYWlCLmBfqbnQ9EtaJRInELUDN6SycsjQIhALgwnRICTUc2T1loFCvtmFikwovtnrj32GF5y+pArRNd"
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "nOM7AMkMxaquS9pnsJDQPHws6/Cbr9tMEuQY13SrW+w=",
+        "inclusion_root_hash": "jiXKI76strYEPagZpHufV4OWgff+E1VfMpfNkdr145E=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4126659739,
-        "signed_entry_timestamp": "MEUCIQCWvQvY/X7epEcvMuMviU5m2EEncHecNW7QlEnt9ZA9VgIgbwdBbJR5CFmk97c8+yDdHhKXxUPadPKnAtId2Kp7SW0="
+        "log_index": 4204328757,
+        "signed_entry_timestamp": "MEYCIQDJodcM+rz53Cic6V4sgmuoYneQbIXgHO52DZ1HPCrjygIhALsvoND4HuOacGJQ48Wmc5oPByNwAW63rxP0D70tOveD"
       }
     },
     "tools": {
