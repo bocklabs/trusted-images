@@ -12,14 +12,14 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/grafana",
-    "tag": "13.3.2-bocklabs.1",
-    "digest": "sha256:41f655e04263368e30ba4bd88a93fc7b21e51d83f27131371aba4386c3afb084",
+    "tag": "13.3.2-bocklabs.2",
+    "digest": "sha256:10005d62c5778f95586fe1b2594497b670d675523f877ea51bc7a3b834070192",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/45521586801",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/46754438777",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,20 +28,20 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:638c591f8a72f447eb61e2075b6db023f81175839931675f93fbb3b55be27339"
+    "skopeo_image_digest": "sha256:78646de50bbdb79319ac6c4fbea289a5df30d3b2bc6822c8c1d0f2738d8c4517"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:f35f11cb999353b24a0cc1d0ce14978dc8c6246606585bd3ddd436d5c7753138",
-      "updated_at": "2026-11-24 19:04:37.825391144 +0000 UTC"
+      "check_bundle_digest": "sha256:c7252ce57227d0b66c9acf8fb3136cdd8429b0f6e8a5d34f38632654f9fa376e",
+      "updated_at": "2026-12-01 19:01:25.410722442 +0000 UTC"
     },
-    "full_report_sha256": "076bf8231747da020e4a928024a7f0c19c321277273fcc43117d8c1ba661edc1",
-    "copa_report_sha256": "bcd6c192ad8deccae202a54959f1ee63c487830868feafb6e5b27f2aeacef2d3",
-    "decision_sha256": "53f0f62f1ed0408292012910e4786a3ce3af0c3d53d560796c19fe8ef55b1f5f",
+    "full_report_sha256": "d7d4a7a179cc9e5ef1cbdcbc3f3911b4cdbbb486091b958f13e1419d52f3a65f",
+    "copa_report_sha256": "aed4fe2993836da7875a78b61e3c6f9d5321db227ae19bff0e2efe114bc0c53a",
+    "decision_sha256": "1d5a6e1d1a9538ee9ce3ecc834b30fadd0888cc3ef8962611441921604c72899",
     "reports": {
-      "before_sha256": "528ddf55c2dc65738c2d8138819c4fee3a9dde33f482c319b829019ef07f1e60",
-      "final_sha256": "076bf8231747da020e4a928024a7f0c19c321277273fcc43117d8c1ba661edc1",
-      "fixable_sha256": "bcd6c192ad8deccae202a54959f1ee63c487830868feafb6e5b27f2aeacef2d3"
+      "before_sha256": "5f0eb90b08fe05ecf11726e49f91c0b5de07310a41c9fcfbf9b7cf19ef213fa4",
+      "final_sha256": "d7d4a7a179cc9e5ef1cbdcbc3f3911b4cdbbb486091b958f13e1419d52f3a65f",
+      "fixable_sha256": "aed4fe2993836da7875a78b61e3c6f9d5321db227ae19bff0e2efe114bc0c53a"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "17dfaace755c075c10757f20687eaa588181ed9663de80e82936a08ba08e8a1f",
-        "fetched_at": "2026-11-25T00:56:07Z",
-        "catalogVersion": "2026.11.24",
-        "dateReleased": "2026-11-24T17:47:46.199Z"
+        "sha256": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
+        "fetched_at": "2026-12-01T22:00:28Z",
+        "catalogVersion": "2026.11.30",
+        "dateReleased": "2026-11-30T19:44:39.2733Z"
       }
     },
     "acceptance": null,
@@ -72,13 +72,30 @@
       "runtime_digest": "sha256:b20772e7b2ec82d94d5350a2e70f9281ce70fc7296d1f839f3f1cc38d605995b",
       "limitation": null
     },
+    "remediation": {
+      "need_sha256": "9db3e711f64493c061b5a24ddaabb72b67d10beb82f0925ca4686392c20f716c"
+    },
     "supersedes": {
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: GO-2026-5932:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-97054:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,GO-2026-5932:UNKNOWN:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-78663:MEDIUM:,CVE-2026-78669:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97045:MEDIUM:,CVE-2026-111943:HIGH:,CVE-2026-56857:LOW:,CVE-2026-56866:MEDIUM:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78663:MEDIUM:,CVE-2026-78667:HIGH:,CVE-2026-78669:HIGH:,CVE-2026-94439:MEDIUM:,CVE-2026-94440:MEDIUM:,CVE-2026-94448:MEDIUM:,CVE-2026-97030:MEDIUM:,CVE-2026-97031:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-97054:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-21728:HIGH:ghsa,CVE-2026-28377:HIGH:ghsa,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-97054:MEDIUM:",
+    "outcome": "eligible with no-fix warnings: CVE-2026-137181:HIGH:ghsa,GO-2026-5932:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-97054:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,GO-2026-5932:UNKNOWN:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-78663:MEDIUM:,CVE-2026-78669:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97045:MEDIUM:,CVE-2026-111943:HIGH:,CVE-2026-56857:LOW:,CVE-2026-56866:MEDIUM:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78663:MEDIUM:,CVE-2026-78667:HIGH:,CVE-2026-78669:HIGH:,CVE-2026-94439:MEDIUM:,CVE-2026-94440:MEDIUM:,CVE-2026-94448:MEDIUM:,CVE-2026-97030:MEDIUM:,CVE-2026-97031:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-97054:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-21728:HIGH:ghsa,CVE-2026-28377:HIGH:ghsa,CVE-2026-78661:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97054:MEDIUM:,CVE-2026-97054:MEDIUM:",
     "eligible": true,
     "warnings": [
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:github.com%2Fopenfga%2Fopenfga|CVE-2026-137181",
+        "platform": "linux/amd64",
+        "package": "github.com/openfga/openfga",
+        "cve": "CVE-2026-137181",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/share/grafana/bin/grafana",
+        "installed_version": "v1.18.3",
+        "fixed_version": "1.23.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
       {
         "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fcrypto|GO-2026-5932",
@@ -952,6 +969,45 @@
   "cves": {
     "before": [
       {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r32",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r32",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:github.com%2Fopenfga%2Fopenfga|CVE-2026-137181",
+        "platform": "linux/amd64",
+        "package": "github.com/openfga/openfga",
+        "cve": "CVE-2026-137181",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/share/grafana/bin/grafana",
+        "installed_version": "v1.18.3",
+        "fixed_version": "1.23.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fcrypto|GO-2026-5932",
         "platform": "linux/amd64",
         "package": "golang.org/x/crypto",
@@ -1758,6 +1814,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-107493",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-107493",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060 (alpine 3.24.4)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.9-r2",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libcrypto3|CVE-2026-107496",
         "platform": "linux/amd64",
         "package": "libcrypto3",
@@ -1768,6 +1837,19 @@
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-124709",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-124709",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060 (alpine 3.24.4)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.9-r2",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1823,6 +1905,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libssl3|CVE-2026-107493",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-107493",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060 (alpine 3.24.4)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.9-r2",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libssl3|CVE-2026-107496",
         "platform": "linux/amd64",
         "package": "libssl3",
@@ -1833,6 +1928,19 @@
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libssl3|CVE-2026-124709",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-124709",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060 (alpine 3.24.4)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.9-r2",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1888,6 +1996,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|ssl_client|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r32",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|zlib|CVE-2026-4738",
         "platform": "linux/amd64",
         "package": "zlib",
@@ -1902,6 +2023,19 @@
       }
     ],
     "final": [
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:github.com%2Fopenfga%2Fopenfga|CVE-2026-137181",
+        "platform": "linux/amd64",
+        "package": "github.com/openfga/openfga",
+        "cve": "CVE-2026-137181",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/share/grafana/bin/grafana",
+        "installed_version": "v1.18.3",
+        "fixed_version": "1.23.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
       {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fcrypto|GO-2026-5932",
         "platform": "linux/amd64",
@@ -2711,7 +2845,10 @@
     ],
     "summary": {
       "resolved": [
+        "CVE-2026-107493",
         "CVE-2026-107496",
+        "CVE-2026-124709",
+        "CVE-2026-140044",
         "CVE-2026-4738",
         "CVE-2026-88822",
         "CVE-2026-88823",
@@ -2721,6 +2858,7 @@
       "remaining": [
         "CVE-2026-111943",
         "CVE-2026-128085",
+        "CVE-2026-137181",
         "CVE-2026-21728",
         "CVE-2026-28377",
         "CVE-2026-56857",
@@ -2749,17 +2887,52 @@
     "changes": [
       {
         "ecosystem": "alpine",
+        "name": "apk-tools",
+        "change": "upgraded",
+        "before": "3.0.9-r0",
+        "after": "3.0.11-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "busybox",
+        "change": "upgraded",
+        "before": "1.37.0-r31",
+        "after": "1.37.0-r32"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "busybox-binsh",
+        "change": "upgraded",
+        "before": "1.37.0-r31",
+        "after": "1.37.0-r32"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "libapk",
+        "change": "upgraded",
+        "before": "3.0.9-r0",
+        "after": "3.0.11-r0"
+      },
+      {
+        "ecosystem": "alpine",
         "name": "libcrypto3",
         "change": "upgraded",
         "before": "3.5.9-r0",
-        "after": "3.5.9-r1"
+        "after": "3.5.10-r0"
       },
       {
         "ecosystem": "alpine",
         "name": "libssl3",
         "change": "upgraded",
         "before": "3.5.9-r0",
-        "after": "3.5.9-r1"
+        "after": "3.5.10-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "ssl_client",
+        "change": "upgraded",
+        "before": "1.37.0-r31",
+        "after": "1.37.0-r32"
       },
       {
         "ecosystem": "alpine",
@@ -2800,15 +2973,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-11-25T00:56:06Z",
-      "finished_at": "2026-11-25T00:56:07Z",
-      "duration_seconds": 0.4
+      "started_at": "2026-12-01T22:00:27Z",
+      "finished_at": "2026-12-01T22:00:28Z",
+      "duration_seconds": 0.3
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000020526",
+    "runner": "GitHub Actions 1000021645",
     "baseline": {
       "entrypoint": [
         "/run.sh"
@@ -2825,38 +2998,38 @@
       ]
     }
   },
-  "promoted_at": "2026-11-25T00:58:23Z",
+  "promoted_at": "2026-12-01T22:02:10Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "ad0d223c1a26fa65d0fe1ef226a3d61d487532e46147dda3f5e9d096071712d6",
-      "attachment_sha256": "f544c29cd5692c5c9bb8c0b775e9774f4b599535b2bad561e27fcc77ef962356",
+      "bundle_sha256": "b21bec8b7546cda434091522bf7efe552ffad0e515e2767385d7a5e6518f3719",
+      "attachment_sha256": "91e2c44f04256d11aef2a92b0bf71ea068bb5b676d8cbc013a3b9d1f2629ea10",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "367f6948e80cbef69cc27f308d9aa783eb93e1ba16cd08606d5086af4b4fabff",
-      "bundle_sha256": "ac08c3c780297af30fb4d4c4c28c6293a0df3b2e24365204ede8ad2925cb2fd4",
-      "attachment_sha256": "0b28cc3ace783f3a720787828c1ca68c9d8d39a6c2a2d5c19c1c1f6ac26c25e4"
+      "predicate_sha256": "3fe41bc27ec5e2f58c7201b573cd112c3f150eb864ace79c7c69d860228654d1",
+      "bundle_sha256": "93f443a92de78172bd609d7f3d68d20ab015c8b44786425806657c71fd2b7204",
+      "attachment_sha256": "029bbc5aa2515299de9b35b5c137757f805c36a816f078ae154908b0a5ec7352"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "VUNbGdFoFa4MYEyhoFO2h5XvmSOMEDSf8W+KE1eBBTQ=",
+        "inclusion_root_hash": "W566WB/LU4pNIycLDBSlqWtwW9vao/A+8UJ21jthitM=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4089542854,
-        "signed_entry_timestamp": "MEUCIQC78zBNSQZdNagWGLsVAJxwo+cTZBV2JCp7vRU4iJrBhQIgB41ZGj4FQsTunkx2q17xkGGvwDzO6j800ICyrjq1+/o="
+        "log_index": 4204328608,
+        "signed_entry_timestamp": "MEUCIQDOfy6nV/OX3vPrh1NP/5iJ2quVE8WisW7BrkFdYMz1HQIgebVSGflXIbJd5gufJNNw2m26tyxAtuBajDkhPQxTKr0="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "WXbp6BuEDNVX+2FPyeZ70lNnSCJmmjBecnHqiRQ49Ig=",
+        "inclusion_root_hash": "IsiUN/ZuWitnbmNHovt7Y04kk1r8bysjJwFvKm3RMYw=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4089544010,
-        "signed_entry_timestamp": "MEYCIQDYYe9OSktq0KCkWPRUjul1n7V/oIf2PI43QvcAHGm+fgIhALqTWRFcKzilOMLi0pf81Y0yh1UmON6TYdh21vqRZvAZ"
+        "log_index": 4204328756,
+        "signed_entry_timestamp": "MEUCIDC4UwWze94+N1/wuj4wNfGnLfwX+r484CYz8zMNaL54AiEA+W6h84U5MNzUFI1QKNhCkVLmJ1yrLxVOAjm1PvBzAXE="
       }
     },
     "tools": {
-      "cosign": "v3.1.4",
+      "cosign": "v3.1.6",
       "trivy": "0.76.2"
     }
   }
