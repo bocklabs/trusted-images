@@ -12,14 +12,14 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/gluetun",
-    "tag": "v3.41.3-bocklabs.4",
-    "digest": "sha256:441efec33911278ef2f02de9d6bf9fd3a7414082d5557e38d9e451b0b5d51f15",
+    "tag": "v3.41.3-bocklabs.5",
+    "digest": "sha256:ac8b712b2bfd416cc9cdfd35083d31ee207192c9c96d872d0dee31e0190a3974",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/45826080348",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/46754435241",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,20 +28,20 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:4784191278912fc8e8dd914fd28e65540c499798d59f688f97c7e1a22a259d38"
+    "skopeo_image_digest": "sha256:78646de50bbdb79319ac6c4fbea289a5df30d3b2bc6822c8c1d0f2738d8c4517"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:fecd4e9802bd3c69b57207bca78cd3f3003cdd445b5b49f4afd484ec06a33b31",
-      "updated_at": "2026-11-25 19:00:05.492170927 +0000 UTC"
+      "check_bundle_digest": "sha256:c7252ce57227d0b66c9acf8fb3136cdd8429b0f6e8a5d34f38632654f9fa376e",
+      "updated_at": "2026-12-01 19:01:25.410722442 +0000 UTC"
     },
-    "full_report_sha256": "1ff68591d41c556c3700d0d5fde1d45f6eaf5129b8eb4d473dfb4aaab07d5aea",
-    "copa_report_sha256": "80a4aeff0e61240e17660d9aff606052eae472154475bc1aaa61904462f30a40",
-    "decision_sha256": "a1e0a21bb25c66c07f9dd57396254fcb8f0fc80674adcca3875e8ada33bf8316",
+    "full_report_sha256": "aff3da8683f11532c1cb38adea41a492be1cfb6af0e0ee3138642d739347e6db",
+    "copa_report_sha256": "5faba0e864d5e96040aa00e06ad022be06365525eb70c3e28ec2a825545eaeb8",
+    "decision_sha256": "dc33be2ef05af1ebb4360987ee67a78f511d5f2d06073bc81cc12bae907e73dc",
     "reports": {
-      "before_sha256": "76b62b645a60461105ba441228bf246cfab35269fda12b1acb709f05c724206f",
-      "final_sha256": "1ff68591d41c556c3700d0d5fde1d45f6eaf5129b8eb4d473dfb4aaab07d5aea",
-      "fixable_sha256": "80a4aeff0e61240e17660d9aff606052eae472154475bc1aaa61904462f30a40"
+      "before_sha256": "3c9f77113d8ff04e39965dec92ee82a241419f97bdc160239d029bc17cd7a1d3",
+      "final_sha256": "aff3da8683f11532c1cb38adea41a492be1cfb6af0e0ee3138642d739347e6db",
+      "fixable_sha256": "5faba0e864d5e96040aa00e06ad022be06365525eb70c3e28ec2a825545eaeb8"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "a76360009e4a65794a2b8073df5475f7a787a3bb83c3bfad2b0c3434a067631a",
-        "fetched_at": "2026-11-26T13:09:02Z",
-        "catalogVersion": "2026.11.25",
-        "dateReleased": "2026-11-25T19:48:12.4344Z"
+        "sha256": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
+        "fetched_at": "2026-12-01T21:59:04Z",
+        "catalogVersion": "2026.11.30",
+        "dateReleased": "2026-11-30T19:44:39.2733Z"
       }
     },
     "acceptance": null,
@@ -73,7 +73,7 @@
       "limitation": null
     },
     "remediation": {
-      "need_sha256": "1c8e7dbf04f1e9d422a8f0c7c8d42aa5f80fe66f242b6df7d69d8a4022fb7a74"
+      "need_sha256": "daf317a6098462a8ee42d801105813d4781be9e209914c3d613412d118291144"
     },
     "supersedes": {
       "higher_upstream": false,
@@ -940,6 +940,32 @@
   },
   "cves": {
     "before": [
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r21",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r21",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
       {
         "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:github.com%2Fcloudflare%2Fcircl|CVE-2026-1229",
         "platform": "linux/amd64",
@@ -2410,6 +2436,19 @@
         "severity_source": "nvd"
       },
       {
+        "identity": "linux/amd64|ssl_client|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r21",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|zlib|CVE-2026-4738",
         "platform": "linux/amd64",
         "package": "zlib",
@@ -3244,6 +3283,7 @@
         "CVE-2026-13117",
         "CVE-2026-13122",
         "CVE-2026-13698",
+        "CVE-2026-140044",
         "CVE-2026-14456",
         "CVE-2026-14457",
         "CVE-2026-18798",
@@ -3349,6 +3389,20 @@
       },
       {
         "ecosystem": "alpine",
+        "name": "busybox",
+        "change": "upgraded",
+        "before": "1.37.0-r20",
+        "after": "1.37.0-r21"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "busybox-binsh",
+        "change": "upgraded",
+        "before": "1.37.0-r20",
+        "after": "1.37.0-r21"
+      },
+      {
+        "ecosystem": "alpine",
         "name": "ca-certificates",
         "change": "upgraded",
         "before": "20260611-r0",
@@ -3373,14 +3427,14 @@
         "name": "libcrypto3",
         "change": "upgraded",
         "before": "3.5.7-r0",
-        "after": "3.5.9-r2"
+        "after": "3.5.10-r0"
       },
       {
         "ecosystem": "alpine",
         "name": "libssl3",
         "change": "upgraded",
         "before": "3.5.7-r0",
-        "after": "3.5.9-r2"
+        "after": "3.5.10-r0"
       },
       {
         "ecosystem": "alpine",
@@ -3409,6 +3463,13 @@
         "change": "upgraded",
         "before": "10.46-r0",
         "after": "10.46-r1"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "ssl_client",
+        "change": "upgraded",
+        "before": "1.37.0-r20",
+        "after": "1.37.0-r21"
       },
       {
         "ecosystem": "alpine",
@@ -3456,15 +3517,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-11-26T13:09:02Z",
-      "finished_at": "2026-11-26T13:09:02Z",
+      "started_at": "2026-12-01T21:59:04Z",
+      "finished_at": "2026-12-01T21:59:04Z",
       "duration_seconds": 0.3
     },
     "health": {
       "defined": true,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000020781",
+    "runner": "GitHub Actions 1000021642",
     "baseline": {
       "entrypoint": [
         "/gluetun-entrypoint"
@@ -3602,34 +3663,34 @@
       ]
     }
   },
-  "promoted_at": "2026-11-26T13:10:07Z",
+  "promoted_at": "2026-12-01T21:59:59Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "252766751bf324d7a24b73690dc65914da8a735ae0c75155fbff5979baba18ea",
-      "attachment_sha256": "99a29c27ad1048616bf33d67f3249435e982dd3b52db91c2fd1a11a2464a46d7",
+      "bundle_sha256": "5e19e92dc3b859c2bcfe5cf3d613d4aacd81616f9565bd3aaafb6b8e93769a59",
+      "attachment_sha256": "538f3c60110f9aea28c1d24d047ca83826176a0ad93c055e3207730c58b9f28e",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "88597dc6cad463a8f0080a48d59208f240a505207b696d9cc6711a2b827237c0",
-      "bundle_sha256": "40d27bc145e4fbeb0c9cc00270a63e79d1c1291a8fac5f42b76f5f9246175e8b",
-      "attachment_sha256": "faf6a37944daee59d2fde75ee20ae1041a43c98e22998f8264d4a3dc4aa637ba"
+      "predicate_sha256": "5f82d7ef06293da33def134a16339e67886d74e0a59aa2e11e706a03db0c62b7",
+      "bundle_sha256": "1329e65c68bf0b9beb3b663276a80f59588a7bcf8ec4479fc720c916ab357dbb",
+      "attachment_sha256": "c190f7d0efbeac1be5e5c1b63d1c151d8a9d3f34c7260ddf948010aa957439b5"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "TifOJGLi/H11p4SbJO7e8sGl1uJfQQjgRpRTq0kSeeQ=",
+        "inclusion_root_hash": "Gcxvabt9sG2AsvZZpKtsZ1xfxpR6vtfb88tsp13ROxg=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4126643372,
-        "signed_entry_timestamp": "MEUCIHp2N+qvqTdbz0s7qdFC/jrHsw2F6OB7R1cAOz7zzxVOAiEA9k5NAd3GRGWPXwEpYJUimyW84F11gAFWnCmhqHnH43s="
+        "log_index": 4204322657,
+        "signed_entry_timestamp": "MEUCIQDlMEGvEsd+FKzrhZtQImOOmw7X2HWcRQNBsGPZT4QvKgIgNKhSPpDYlY3ib7Snmz9Lt3l16oiZIQMKpFhP4dQVQEY="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "nwi2w/sCDw9EIfPsei0PZZqCh6wzF+jCUqzlucaRmJo=",
+        "inclusion_root_hash": "c0zQOWPJX0ruT/vTnv2FB6X6tjcQHdUfzDP5+B7T1NM=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4126643735,
-        "signed_entry_timestamp": "MEYCIQDiICW/EmkQdCebL3fQQNJ0cTsdCw0xzaredgAKFRloTAIhAMz9lQiOW69XoCRxowYfdfk627TEzvQYlt1v304jNOc5"
+        "log_index": 4204322979,
+        "signed_entry_timestamp": "MEUCIQCVpSf4lmgvqB6nITprlk/VMmlirf59CyXoykSmmwiZlgIgfI7/A/37VNqzvDQ9KpdQiPyxPcZP0h4IHTbqgvfQggU="
       }
     },
     "tools": {
