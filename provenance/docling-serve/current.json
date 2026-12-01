@@ -3,23 +3,23 @@
   "app": "docling-serve",
   "upstream": {
     "ref": "quay.io/docling-project/docling-serve",
-    "tag": "v1.40.0",
-    "digest": "sha256:c4a68d2872170bb06f91a6a9523fc89a2c9ff74c05c69022f8a1e5d23c822c92",
-    "index_digest": "sha256:c4a68d2872170bb06f91a6a9523fc89a2c9ff74c05c69022f8a1e5d23c822c92",
+    "tag": "v1.41.0",
+    "digest": "sha256:77be9c6a9bf12bec31206679358a5fe0f74361cbfbe1b3f013fc2dfe10abb740",
+    "index_digest": "sha256:77be9c6a9bf12bec31206679358a5fe0f74361cbfbe1b3f013fc2dfe10abb740",
     "media_type": "application/vnd.oci.image.index.v1+json",
     "selected_platform": "linux/amd64",
-    "selected_child_digest": "sha256:65d1d25b2cac5ee4ffad53d48fc15e46483030b0ceb47b243e345e8a0dfcd403"
+    "selected_child_digest": "sha256:dc908630e7c6f18073f5879cae3cc295b5b2ce34810c2b3fccd257c568b93a09"
   },
   "internal": {
     "package": "ghcr.io/bocklabs/docling-serve",
-    "tag": "v1.40.0-bocklabs.1",
-    "digest": "sha256:65d1d25b2cac5ee4ffad53d48fc15e46483030b0ceb47b243e345e8a0dfcd403",
+    "tag": "v1.41.0-bocklabs.1",
+    "digest": "sha256:dc908630e7c6f18073f5879cae3cc295b5b2ce34810c2b3fccd257c568b93a09",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/45835661485",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/46767789181",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,24 +28,24 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": null,
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:4784191278912fc8e8dd914fd28e65540c499798d59f688f97c7e1a22a259d38"
+    "skopeo_image_digest": "sha256:78646de50bbdb79319ac6c4fbea289a5df30d3b2bc6822c8c1d0f2738d8c4517"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:12eb51ca2504774d83eaba2368336a977b381e01351ccf96211bba7b0fffefa9",
-      "updated_at": "2026-11-25 19:00:05.492170927 +0000 UTC"
+      "check_bundle_digest": "sha256:c7252ce57227d0b66c9acf8fb3136cdd8429b0f6e8a5d34f38632654f9fa376e",
+      "updated_at": "2026-12-01 19:01:25.410722442 +0000 UTC"
     },
-    "full_report_sha256": "f539b9d70ef2fea54eeca516b60c90bc7cd175c6b2b01fdcc80217ee6e11c687",
-    "copa_report_sha256": "2779bd472262abf2737d377bf475f1f1b92318dccf920f4768c26d075379e1f9",
-    "decision_sha256": "c78db9637485af548812e715e71304169eb9ebdedb009ecf9d654ce9f6b3be13",
+    "full_report_sha256": "dc8d69c3413fc00aac6d20e75e541ab83ed22628eda490fb783b260eb7a888f6",
+    "copa_report_sha256": "589e517014de0ff4bb0e398a773617ae92e6fe849ff8cdffd716d244991d31d3",
+    "decision_sha256": "4b70e4c5b6f6abbdab4b770e77cb7a784ab378bf89bb8c40fc9f95a5be1cb1e6",
     "reports": {
-      "before_sha256": "f539b9d70ef2fea54eeca516b60c90bc7cd175c6b2b01fdcc80217ee6e11c687",
-      "final_sha256": "f539b9d70ef2fea54eeca516b60c90bc7cd175c6b2b01fdcc80217ee6e11c687",
-      "fixable_sha256": "2779bd472262abf2737d377bf475f1f1b92318dccf920f4768c26d075379e1f9"
+      "before_sha256": "dc8d69c3413fc00aac6d20e75e541ab83ed22628eda490fb783b260eb7a888f6",
+      "final_sha256": "dc8d69c3413fc00aac6d20e75e541ab83ed22628eda490fb783b260eb7a888f6",
+      "fixable_sha256": "589e517014de0ff4bb0e398a773617ae92e6fe849ff8cdffd716d244991d31d3"
     },
     "secobserve": {
       "product": "trusted-images",
-      "origin": "quay.io/docling-project/docling-serve:v1.40.0"
+      "origin": "quay.io/docling-project/docling-serve:v1.41.0"
     }
   },
   "policy": {
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "a76360009e4a65794a2b8073df5475f7a787a3bb83c3bfad2b0c3434a067631a",
-        "fetched_at": "2026-11-26T14:11:07Z",
-        "catalogVersion": "2026.11.25",
-        "dateReleased": "2026-11-25T19:48:12.4344Z"
+        "sha256": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
+        "fetched_at": "2026-12-01T23:21:45Z",
+        "catalogVersion": "2026.11.30",
+        "dateReleased": "2026-11-30T19:44:39.2733Z"
       }
     },
     "acceptance": null,
@@ -243,7 +243,7 @@
         "type": "jar",
         "target": "Java",
         "installed_version": "32.0.1-jre",
-        "fixed_version": "33.7.2",
+        "fixed_version": "33.7.2-android",
         "severity": "HIGH",
         "severity_source": "ghsa"
       },
@@ -767,7 +767,7 @@
         "type": "jar",
         "target": "Java",
         "installed_version": "32.0.1-jre",
-        "fixed_version": "33.7.2",
+        "fixed_version": "33.7.2-android",
         "severity": "HIGH",
         "severity_source": "ghsa"
       },
@@ -1263,7 +1263,7 @@
         "type": "jar",
         "target": "Java",
         "installed_version": "32.0.1-jre",
-        "fixed_version": "33.7.2",
+        "fixed_version": "33.7.2-android",
         "severity": "HIGH",
         "severity_source": "ghsa"
       },
@@ -1679,15 +1679,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-11-26T14:11:04Z",
-      "finished_at": "2026-11-26T14:11:07Z",
-      "duration_seconds": 3.5
+      "started_at": "2026-12-01T23:21:38Z",
+      "finished_at": "2026-12-01T23:21:45Z",
+      "duration_seconds": 7.0
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000020913",
+    "runner": "GitHub Actions 1000021918",
     "baseline": {
       "entrypoint": [
         "container-entrypoint"
@@ -1728,34 +1728,34 @@
       ]
     }
   },
-  "promoted_at": "2026-11-26T14:17:28Z",
+  "promoted_at": "2026-12-01T23:32:36Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "7c26d8a1a7eabe8ab5a887f6ffe84ea4cc9c3fc3bb84a5d0fecd3f6b4592279d",
-      "attachment_sha256": "433563ecd6a67071177c9322ed601d2915a73320f0de2d1bce2eea9f9286955d",
+      "bundle_sha256": "863f1f73b3550250e76421422a52cea8d669694c196f875a163795e084061f8e",
+      "attachment_sha256": "788f845c8c709adb500e45f23bd77c80a646a457178e66a1e5861ee1a78402d2",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "1e6beda8cc8bf0f350f1d57bac5de2fedf49928da1d08f8872adcda0d5c2313a",
-      "bundle_sha256": "a49bd1a3d11aae8aa590332f99c39fbbdd665400305698eb99a91f220c95c2ed",
-      "attachment_sha256": "3bafd08451b62cf9d08daff475b962d35e74d9e3eea3ce9a519364e8bb91ad4a"
+      "predicate_sha256": "70902900686c0800ac65f99b9780e3994c5e86fd83b46dad492b4f73f42dee12",
+      "bundle_sha256": "800dc4ef5559d5832699190774700cd5e992bf596f6ae2b1879a147c5477d0a3",
+      "attachment_sha256": "7bd2d96a5db963afbcdfa4044bb1a28778d9d1f02ce66d2b8b1ba968e1f9423c"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "6TRdSacxHZRpAVuRISaIpJR+6gV3seMwctwwqiihSE8=",
+        "inclusion_root_hash": "Rys7Um+jgYKVXbGLmqtMjXsbGDK0rtvKOtVou2deBt0=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4127616244,
-        "signed_entry_timestamp": "MEUCIA3JRIEOGrU5AHV7o5z+pY2id8oEmqGK5uhueDCPN8rUAiEA8JJ1bFcKIp60KLdeW6Bq5yZT2E5aHqklZE5Tyf1kX0Y="
+        "log_index": 4204590598,
+        "signed_entry_timestamp": "MEUCIQCU55z3ePynlf0X/eCfeaFwTYBQpDyW+T/hnIIYcYbhKAIgImXuL6tYozFW9W4HoVgBOr0TfGdIq2wQLq7vCE8peoI="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "90oYxNpZaI7ktVqnEWYvklsqAtb2tntpEOO/oIFNTrw=",
+        "inclusion_root_hash": "hPB9xdnyLzLsW1u/sIJOvCpn23IMGKMqnmUFgb1VMYE=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4127617234,
-        "signed_entry_timestamp": "MEUCIQDIFkoEFdoid57h4/m7adZt/wg44N185bhBxRuedGDxJwIgeqfoBtN06xiMosgEj5QND0ejADOAQQJbeVg5LZ/9pEI="
+        "log_index": 4204590716,
+        "signed_entry_timestamp": "MEUCIQCMfLS2xtTZX3VxmYjvBp+oKcoiGFQqDcx7GIqa7nFMDwIgVosKEvHw0VsrLfk3H4+MpWDxVekaotUbyjNuubupsC8="
       }
     },
     "tools": {
