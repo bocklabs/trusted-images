@@ -12,14 +12,14 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/radarr",
-    "tag": "6.4.4-bocklabs.6",
-    "digest": "sha256:c85d3f64992a2fd75e892c7dd7a7ab8e391f91a3782dd031f4a6233adeb322c4",
+    "tag": "6.4.4-bocklabs.7",
+    "digest": "sha256:fd2602b59c51c3db563337d17782191316a0e2b7da7e6d6d216fc5bcd6f3f493",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/46004219020",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/46754541389",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,20 +28,20 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:9ce297b1309340cb31cf4cd7529a638b912da0bbe30894e210dbf9aae9d8a5d5"
+    "skopeo_image_digest": "sha256:78646de50bbdb79319ac6c4fbea289a5df30d3b2bc6822c8c1d0f2738d8c4517"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:8afa0b943f0e1a95c4e5be786408dd211cc383d599313346b60571bb82c495b7",
-      "updated_at": "2026-11-27 07:06:44.674751291 +0000 UTC"
+      "check_bundle_digest": "sha256:c7252ce57227d0b66c9acf8fb3136cdd8429b0f6e8a5d34f38632654f9fa376e",
+      "updated_at": "2026-12-01 19:01:25.410722442 +0000 UTC"
     },
-    "full_report_sha256": "d8f892a6d83957947025941e0c8b73eb425e351f31f4a15d66c92c07117ee1d8",
-    "copa_report_sha256": "163dfb6b5c7b11a66f0e8e273a7fa67ccac6031cc3189d556e0ff1438e060739",
-    "decision_sha256": "6e61be69799f3bbe13924b1f5ac5dd9d2d5fcc52e2fbf68ecfb4921e3d0d052d",
+    "full_report_sha256": "c923a27ea5b83ed60a1a4bfbc75862e93d2833f86c9dd6c4028b857a3ca670ae",
+    "copa_report_sha256": "68eaac0e389ee4b2f387bfeca8b753450b3140c2934112364bcc705ab9e97490",
+    "decision_sha256": "9a54c0450d89457c5330ec7b055e98d41e7c73a07ed72b10bf4601e86e4a13bf",
     "reports": {
-      "before_sha256": "052540e23c2d726f44b0394001b01ff4aaff0db6fcfd572ac4e401e81d79caa4",
-      "final_sha256": "d8f892a6d83957947025941e0c8b73eb425e351f31f4a15d66c92c07117ee1d8",
-      "fixable_sha256": "163dfb6b5c7b11a66f0e8e273a7fa67ccac6031cc3189d556e0ff1438e060739"
+      "before_sha256": "b4b8b9047707c351506c802078d0c2900d6f0ed194ae05cb1b142bc3fd99828d",
+      "final_sha256": "c923a27ea5b83ed60a1a4bfbc75862e93d2833f86c9dd6c4028b857a3ca670ae",
+      "fixable_sha256": "68eaac0e389ee4b2f387bfeca8b753450b3140c2934112364bcc705ab9e97490"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "a76360009e4a65794a2b8073df5475f7a787a3bb83c3bfad2b0c3434a067631a",
-        "fetched_at": "2026-11-27T13:08:38Z",
-        "catalogVersion": "2026.11.25",
-        "dateReleased": "2026-11-25T19:48:12.4344Z"
+        "sha256": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
+        "fetched_at": "2026-12-01T21:59:44Z",
+        "catalogVersion": "2026.11.30",
+        "dateReleased": "2026-11-30T19:44:39.2733Z"
       }
     },
     "acceptance": null,
@@ -73,7 +73,7 @@
       "limitation": null
     },
     "remediation": {
-      "need_sha256": "bff201710ade6fb0653c6412d5a87f38154156ca013d38e8ab4b4d917832ecd1"
+      "need_sha256": "8bf7aea2fad417c7baca0b6cf12af33d6cdc27a7a0791b6f02acb2891b4756d2"
     },
     "supersedes": {
       "higher_upstream": false,
@@ -3545,6 +3545,32 @@
   "cves": {
     "before": [
       {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/radarr@sha256:6e5f800ae0a330fd739eaac7304e513234664861fd9985e5c7db999ebbe79a6f (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r32",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/radarr@sha256:6e5f800ae0a330fd739eaac7304e513234664861fd9985e5c7db999ebbe79a6f (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r32",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:dotnet-core:app%2Fradarr%2Fbin%2FRadarr.Api.V3.deps.json:Microsoft.AspNetCore.App.Runtime.linux-musl-x64|CVE-2026-109476",
         "platform": "linux/amd64",
         "package": "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
@@ -6756,6 +6782,19 @@
         "severity_source": "ghsa"
       },
       {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-107493",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-107493",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/radarr@sha256:6e5f800ae0a330fd739eaac7304e513234664861fd9985e5c7db999ebbe79a6f (alpine 3.24.4)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.9-r2",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libcrypto3|CVE-2026-107496",
         "platform": "linux/amd64",
         "package": "libcrypto3",
@@ -6766,6 +6805,19 @@
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-124709",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-124709",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/radarr@sha256:6e5f800ae0a330fd739eaac7304e513234664861fd9985e5c7db999ebbe79a6f (alpine 3.24.4)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.9-r2",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6821,6 +6873,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libssl3|CVE-2026-107493",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-107493",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/radarr@sha256:6e5f800ae0a330fd739eaac7304e513234664861fd9985e5c7db999ebbe79a6f (alpine 3.24.4)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.9-r2",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libssl3|CVE-2026-107496",
         "platform": "linux/amd64",
         "package": "libssl3",
@@ -6831,6 +6896,19 @@
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libssl3|CVE-2026-124709",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-124709",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/radarr@sha256:6e5f800ae0a330fd739eaac7304e513234664861fd9985e5c7db999ebbe79a6f (alpine 3.24.4)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.9-r2",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -7053,6 +7131,19 @@
         "fixed_version": "2.13.9-r3",
         "severity": "HIGH",
         "severity_source": "nvd"
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-140044",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-140044",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/radarr@sha256:6e5f800ae0a330fd739eaac7304e513234664861fd9985e5c7db999ebbe79a6f (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r32",
+        "severity": "UNKNOWN",
+        "severity_source": ""
       }
     ],
     "final": [
@@ -10273,8 +10364,11 @@
         "CVE-2026-0989",
         "CVE-2026-0990",
         "CVE-2026-0992",
+        "CVE-2026-107493",
         "CVE-2026-107496",
         "CVE-2026-11979",
+        "CVE-2026-124709",
+        "CVE-2026-140044",
         "CVE-2026-1757",
         "CVE-2026-86137",
         "CVE-2026-86138",
@@ -10337,17 +10431,45 @@
     "changes": [
       {
         "ecosystem": "alpine",
+        "name": "apk-tools",
+        "change": "upgraded",
+        "before": "3.0.9-r0",
+        "after": "3.0.11-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "busybox",
+        "change": "upgraded",
+        "before": "1.37.0-r31",
+        "after": "1.37.0-r32"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "busybox-binsh",
+        "change": "upgraded",
+        "before": "1.37.0-r31",
+        "after": "1.37.0-r32"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "libapk",
+        "change": "upgraded",
+        "before": "3.0.9-r0",
+        "after": "3.0.11-r0"
+      },
+      {
+        "ecosystem": "alpine",
         "name": "libcrypto3",
         "change": "upgraded",
         "before": "3.5.9-r0",
-        "after": "3.5.9-r1"
+        "after": "3.5.10-r0"
       },
       {
         "ecosystem": "alpine",
         "name": "libssl3",
         "change": "upgraded",
         "before": "3.5.9-r0",
-        "after": "3.5.9-r1"
+        "after": "3.5.10-r0"
       },
       {
         "ecosystem": "alpine",
@@ -10362,6 +10484,13 @@
         "change": "upgraded",
         "before": "4.18.0-r1",
         "after": "4.20.4-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "ssl_client",
+        "change": "upgraded",
+        "before": "1.37.0-r31",
+        "after": "1.37.0-r32"
       },
       {
         "ecosystem": "alpine",
@@ -10398,15 +10527,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-11-27T13:08:31Z",
-      "finished_at": "2026-11-27T13:08:38Z",
-      "duration_seconds": 6.8
+      "started_at": "2026-12-01T21:59:37Z",
+      "finished_at": "2026-12-01T21:59:44Z",
+      "duration_seconds": 7.1
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000020987",
+    "runner": "GitHub Actions 1000021646",
     "baseline": {
       "entrypoint": [
         "/init"
@@ -10429,34 +10558,34 @@
       ]
     }
   },
-  "promoted_at": "2026-11-27T13:09:29Z",
+  "promoted_at": "2026-12-01T22:01:05Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "9df8072900a2763f66710ac1f3a7756224adefec349dcc4e3c44f1566b1b812c",
-      "attachment_sha256": "02a56b91e8e5a3c58aafb6365ce922e7fc435097424f00cefaf070ea975f62d1",
+      "bundle_sha256": "03674d7a272d63bda18c5bb2f98a4bad35c620be8fa2425c92db592153aac464",
+      "attachment_sha256": "6d7c758c82f77496db50210db56486e0a3ad46c65747d960767901f8e1eb2965",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "3ae5fd959b83020b5791df1f3b8fb6e9d8dafa3d6fcbd212cd22e0b58363bc4d",
-      "bundle_sha256": "20178541524234c78b5fad44763cbf1201a19468e38de5e9652d9b42b583c2db",
-      "attachment_sha256": "854ded77af19a7c24b4a3f9850dfd1771afc11e0833c86ac934192b63ec80f0f"
+      "predicate_sha256": "6ee0606ce6276ec554330b9da70ce0a04918b9d8d500c28b3219ad532bd31e73",
+      "bundle_sha256": "627ca0d2a1216b638e05321ad427c68e1afc85f2bf03a1c304f16b70d1d40ba8",
+      "attachment_sha256": "8ba2befd22fa34aa3d117ea16c1e8e43f719f370733caa60b56f9cf5441d5ac5"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "xwrsPI7GCuo+5WaCcMfpK6UvsnQjQADuviYDLVIySq4=",
+        "inclusion_root_hash": "uWlK2rU1HoTf07wXDojZK2oKsT0HO9pm7IVme/1a2Z0=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4149058192,
-        "signed_entry_timestamp": "MEUCIQDxlnkew1XSJNAPku1Rq4ES9i4ik5evjVBhAVOvDFW1TQIgI5zUvQXuDfo7IV/BZvVJRiIBB4i2elAvXGqliof+070="
+        "log_index": 4204326135,
+        "signed_entry_timestamp": "MEUCIC9TipkDu+02Y92t72AIMU2P6xukt4YL8kfrfD/bg7CpAiEAq2hpL9oD/e05XJeuFqMe+MlAIh8CmdeAbhB86dgHUJg="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "yWslc7XTnN74XDEVNHp8iLMNUN7+0YFx9A61X+qYU/4=",
+        "inclusion_root_hash": "qEvVDzG/njLTHalWXLap18UFi4co2G0RS7s/CaUlR7M=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4149058485,
-        "signed_entry_timestamp": "MEUCIQCx0zn3g238hYUspGoeXcEFRHzxu3nlqEXJL3NSGUfWZwIgGJMb3VlPjwve7DwFonv+5EvTY2fojWsMHwjn8MyDygs="
+        "log_index": 4204326464,
+        "signed_entry_timestamp": "MEUCIQDkfkpIQNi4nEembxl1B0NGReIUfiRqTCktYcNcLYafsgIgThK6bz35nVvBMTOV31HR4HoMqPF/iBV0Zs5PMBcQI2c="
       }
     },
     "tools": {
