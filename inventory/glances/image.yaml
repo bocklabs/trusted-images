@@ -6,8 +6,8 @@ spec:
   version: 2
   upstream:
     ref: nicolargo/glances
-    tag: 4.5.9-full
-    digest: sha256:0b309652e8a4f2e827b823609044b9976b309765517760c0383d2e4f73f756c5
+    tag: 4.5.10-full
+    digest: sha256:f609e7e0516cf963db8bd45a3c701145b97ed9babb75f9c8412fdea3a83c757f
   destination:
     package: ghcr.io/bocklabs/glances
   patchPolicy: enabled
