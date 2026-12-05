@@ -1,7 +1,7 @@
 {
   "schema": "trusted-images.bocklabs.dev/go-file-build-v1",
-  "ref": "ghcr.io/bocklabs/cadvisor:v0.55.1-bocklabs.4@sha256:f0f6cd9ec602af6a0b15cc793edb4976e70a9484810b77895a6db254d72ddde4",
-  "config_digest": "sha256:f3d160c2ec24424d558e3a5666a432c7a0c4237638b9ea7d3ba76cbd5580a91b",
+  "ref": "ghcr.io/bocklabs/cadvisor:v0.55.1-bocklabs.5@sha256:d99cba39ee4bf0f897e267a04453acdb327ae2f5b538b7b4d7ee2d67e4a87844",
+  "config_digest": "sha256:a0208f1fd646b308ee64ccc34270546ff6997e776cb15676a34f121e22cd29bc",
   "upstream_child_digest": "sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069",
   "target": "usr/bin/cadvisor",
   "module": "../",
@@ -31,6 +31,6 @@
     "versioned_go_package_count": 96,
     "vcs_revision": "f5bec3744d92f01556c6ca528ee52f3a26402d6d"
   },
-  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/46004074323",
+  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/47520438665",
   "limitation": "The scanned package has no version. Coverage is limited to the reviewed binary; vulnerability coverage is not established for the unversioned package."
 }
