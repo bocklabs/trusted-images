@@ -1,7 +1,7 @@
 {
   "schema": "trusted-images.bocklabs.dev/go-file-build-v1",
-  "ref": "ghcr.io/bocklabs/grafana:13.3.2-bocklabs.1@sha256:41f655e04263368e30ba4bd88a93fc7b21e51d83f27131371aba4386c3afb084",
-  "config_digest": "sha256:96d4d6bcb0ba0bce0a4468fef4a32b81bb6930d364cbd96f05de55a2abc26683",
+  "ref": "ghcr.io/bocklabs/grafana:13.3.2-bocklabs.2@sha256:10005d62c5778f95586fe1b2594497b670d675523f877ea51bc7a3b834070192",
+  "config_digest": "sha256:01b41d9b527b86a44da9338c296abcd86dd70adaf4015ff84abdd35c22e9e9fe",
   "upstream_child_digest": "sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060",
   "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
   "module": "./pkg/promlib",
@@ -31,6 +31,6 @@
     "versioned_go_package_count": 103,
     "vcs_revision": "69f620a7ca54c852d3fa8b88084f9e0a12ab4dd0"
   },
-  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/46144073745",
+  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/47520459840",
   "limitation": "The scanned package has no version. Coverage is limited to the reviewed binary; vulnerability coverage is not established for the unversioned package."
 }
