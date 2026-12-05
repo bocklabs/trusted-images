@@ -6,8 +6,8 @@ spec:
   version: 2
   upstream:
     ref: n8nio/n8n
-    tag: 3.5.2
-    digest: sha256:8f5fd6ddf4a23bbec5fb06eca2a590718415b7460642329dc9dfe5497eb94b49
+    tag: 3.5.3
+    digest: sha256:73d85edc6dac487862229d38374895863f83256059500002ecda47114e498636
   destination:
     package: ghcr.io/bocklabs/n8n
   patchPolicy: disabled
