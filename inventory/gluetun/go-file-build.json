@@ -1,7 +1,7 @@
 {
   "schema": "trusted-images.bocklabs.dev/go-file-build-v1",
-  "ref": "ghcr.io/bocklabs/gluetun:v3.41.3-bocklabs.5@sha256:ac8b712b2bfd416cc9cdfd35083d31ee207192c9c96d872d0dee31e0190a3974",
-  "config_digest": "sha256:a85822837a2449e94df89892bde3dd54f85756f2867c2e447d68f9d37a630ce6",
+  "ref": "ghcr.io/bocklabs/gluetun:v3.41.3-bocklabs.6@sha256:653bb465372afc1a3a99bcedd53da6ead5e25d7a990bcfbe309875fe1ec62008",
+  "config_digest": "sha256:86029c2e7df14b4af03334464049e9ac4089431f9d20a132609a963a365c8b50",
   "upstream_child_digest": "sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e",
   "target": "gluetun-entrypoint",
   "module": "github.com/qdm12/gluetun",
@@ -34,6 +34,6 @@
     "go_package_count": 52,
     "versioned_go_package_count": 51
   },
-  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/47269129494",
+  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/47838956829",
   "limitation": "The scanned package has no version. Coverage is limited to the reviewed binary; vulnerability coverage is not established for the unversioned package."
 }
