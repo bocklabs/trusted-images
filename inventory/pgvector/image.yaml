@@ -7,7 +7,7 @@ spec:
   upstream:
     ref: pgvector/pgvector
     tag: pg16
-    digest: sha256:484e838076e04939d27d3e176e91c86eea96236126023be8d3059761122e579f
+    digest: sha256:e6d8e5e37ceb25639628e11ca011b90ff6f2b7beb9c2698b2575f3b0038a4c30
   destination:
     package: ghcr.io/bocklabs/pgvector
   patchPolicy: enabled
