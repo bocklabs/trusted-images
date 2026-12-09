@@ -51,7 +51,7 @@ permissions:
   id-token: write
 
 env:
-  SKOPEO_IMAGE: "quay.io/skopeo/stable:v1.25.1@sha256:63c1d1bde7603fe046f71d9acd453e345108eb78789744f2b54058a6eee9e6cd"
+  SKOPEO_IMAGE: "quay.io/skopeo/stable:v1.25.1@sha256:6bf19d1338db4333162b89ea3506e9a58d6bc5da7a0528cbbf3191d580626e0b"
 
 jobs:
   promote:
