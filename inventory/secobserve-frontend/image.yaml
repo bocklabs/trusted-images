@@ -6,8 +6,8 @@ spec:
   version: 2
   upstream:
     ref: ghcr.io/secobserve/secobserve-frontend
-    tag: 1.68.0
-    digest: sha256:0c2fd64315eeb79e28684c8f7fd9f609f87226d558c9d3c0a6ea1aeffc8c25ea
+    tag: 1.69.0
+    digest: sha256:f148f65bb83369794c5b4b273023586ea06d3d0dc105606b47ba2e06900047ff
   destination:
     package: ghcr.io/bocklabs/secobserve-frontend
   patchPolicy: enabled
