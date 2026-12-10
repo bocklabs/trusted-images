@@ -1,27 +1,27 @@
 {
   "schema": "trusted-images.bocklabs.dev/go-file-build-v1",
-  "ref": "ghcr.io/bocklabs/grafana:13.3.2-bocklabs.2@sha256:10005d62c5778f95586fe1b2594497b670d675523f877ea51bc7a3b834070192",
-  "config_digest": "sha256:01b41d9b527b86a44da9338c296abcd86dd70adaf4015ff84abdd35c22e9e9fe",
-  "upstream_child_digest": "sha256:1b8b4d34bde1e7c95dd639523a0dab6481f4d4e4b9727022c66f28cf3c708060",
+  "ref": "ghcr.io/bocklabs/grafana:13.4.0-bocklabs.1@sha256:dcde9d440edff9212ae5f9d7e02c28e3a19e1b35415e707fe48e917c2172ff60",
+  "config_digest": "sha256:b7b8ae952704eb17d0991918def54d01be8bd738de845f4cc9e8f0fbf060d39d",
+  "upstream_child_digest": "sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5",
   "target": "usr/share/grafana/bin/grafana",
   "module": "github.com/grafana/grafana",
   "layer": {
-    "Digest": "sha256:7eed13b0ab7b7adf8626abe5a25de6ed4623e53a68cb20e8316f2f2e964d2571",
-    "DiffID": "sha256:6ab4a05d2b69d7886af68df09ca0862923d91b5b317b84e213be8a364c261197"
+    "Digest": "sha256:a4122f1c6d42c33d287dfb10a919ca01943120613662532b45ee23747f823367",
+    "DiffID": "sha256:a5662d259ca1902ff641ae4cf60d25b06780482811c980d8a40a5a1049c79226"
   },
-  "binary_sha256": "1e85d8a369efdfccba93c6edc4ac82124b8de9b17303ff2db26a14f94c32f7ed",
+  "binary_sha256": "9416d16f2e4f050f13d2f1ce73e24374c4538e9f4f375e4ad2411e346187bd99",
   "source": {
     "repository": "https://github.com/grafana/grafana",
-    "revision": "b8e90ef2a99c8629339e7233a7a813456d87c075",
-    "tag": "v13.3.2",
+    "revision": "4382f47d9e675888cc1d547a3c6dd559b255a358",
+    "tag": "v13.4.0",
     "files": {
       "Dockerfile": {
-        "url": "https://raw.githubusercontent.com/grafana/grafana/b8e90ef2a99c8629339e7233a7a813456d87c075/Dockerfile",
-        "sha256": "2fd7fa1584f9c0d33d17db282379536d650405dae36fce8df8babe00eec431b0"
+        "url": "https://raw.githubusercontent.com/grafana/grafana/4382f47d9e675888cc1d547a3c6dd559b255a358/Dockerfile",
+        "sha256": "5d079b6bc6c777f9588b7d5e74b881ae6b01130be9c5d7638506d73e188a990d"
       },
       "go.mod": {
-        "url": "https://raw.githubusercontent.com/grafana/grafana/b8e90ef2a99c8629339e7233a7a813456d87c075/go.mod",
-        "sha256": "404d5fa5aa51db78ad7154af23e4bb81076f383a3bde8fde2be4ca699cd07293"
+        "url": "https://raw.githubusercontent.com/grafana/grafana/4382f47d9e675888cc1d547a3c6dd559b255a358/go.mod",
+        "sha256": "232202d5c512a32ba46d008b7a872e9de6cca8e42f3225c383193b9e9fa11d53"
       }
     }
   },
@@ -30,10 +30,10 @@
     "main_module": "github.com/grafana/grafana",
     "module_version": "(devel)",
     "go_version": "go1.27.4",
-    "sha256": "5fef355a83383cc1009c4597f3313d2705a7cd21072018997be86942bc034fe4",
-    "go_package_count": 519,
-    "versioned_go_package_count": 487
+    "sha256": "1f919b47752f21174f2e9c5baec36d678d686b956c7da49e88c79d479c93a901",
+    "go_package_count": 513,
+    "versioned_go_package_count": 476
   },
-  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/47650166803",
+  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/48621691501",
   "limitation": "The scanned package has no version. Coverage is limited to the reviewed binary; vulnerability coverage is not established for the unversioned package."
 }
