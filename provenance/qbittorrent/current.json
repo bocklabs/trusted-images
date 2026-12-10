@@ -12,36 +12,36 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/qbittorrent",
-    "tag": "5.3.1-bocklabs.5",
-    "digest": "sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c",
+    "tag": "5.3.1-bocklabs.6",
+    "digest": "sha256:a196f8a9d83a5c971d3058cff7a6da6e72cb78af702e4a59d9ed75931febdc3a",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/47683656154",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/48360551825",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
   "tools": {
     "trivy": "0.76.2",
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
-    "copa": null,
+    "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:4c137163f3c9b553155b2abef5baa7f0009f7dde2dd05e701826ff50319d8dcb"
+    "skopeo_image_digest": "sha256:6bf19d1338db4333162b89ea3506e9a58d6bc5da7a0528cbbf3191d580626e0b"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:3e88b94fa3d9cac34164b7cc1a897a25d67d6cb40cc2cfe6fa51a088244afa25",
-      "updated_at": "2026-12-06 07:04:57.280119809 +0000 UTC"
+      "check_bundle_digest": "sha256:a73ca179985c419d5fba02577ef7f3402a57e8ba6bea99eba89dd395e219d405",
+      "updated_at": "2026-12-09 13:20:02.076774632 +0000 UTC"
     },
-    "full_report_sha256": "192da15a0d3ff9394cadf19bed66f4c0c999c8db7f2d6324d6fb538a44ce1cf7",
-    "copa_report_sha256": "92c8f0714d75a5cd099331811c672fd345f0b1b8a3e1569ad7e11b6a61700f48",
-    "decision_sha256": "63b8f09e94f25e3a087952455e73fb175943a710017ded05566937fa65ccae7b",
+    "full_report_sha256": "26ea60ecac966d8025e4504c68eb9a15671bda8880d14bf4951bb1854f3bb2bd",
+    "copa_report_sha256": "f2c88f294719c723baa908748064e9a57ff1adb0cb857d429a157e715f0c6f80",
+    "decision_sha256": "9008c1458d235b1fb54212ce757ad45d36f708cf7b393771dcccfc99b32f9f8d",
     "reports": {
-      "before_sha256": "192da15a0d3ff9394cadf19bed66f4c0c999c8db7f2d6324d6fb538a44ce1cf7",
-      "final_sha256": "192da15a0d3ff9394cadf19bed66f4c0c999c8db7f2d6324d6fb538a44ce1cf7",
-      "fixable_sha256": "92c8f0714d75a5cd099331811c672fd345f0b1b8a3e1569ad7e11b6a61700f48"
+      "before_sha256": "bb293e90dcbeb33a7831c8a9ce29e351940f7dcb675fd3185f2b65a95c323e29",
+      "final_sha256": "26ea60ecac966d8025e4504c68eb9a15671bda8880d14bf4951bb1854f3bb2bd",
+      "fixable_sha256": "f2c88f294719c723baa908748064e9a57ff1adb0cb857d429a157e715f0c6f80"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "ae395f250f83324e35fc64c4622d654a16646d6e0de9db652c7c74efc796d7e6",
-        "fetched_at": "2026-12-06T18:12:25Z",
-        "catalogVersion": "2026.12.04",
-        "dateReleased": "2026-12-04T18:49:17.5459Z"
+        "sha256": "9d3982cc8fc0afcd9911e4e17d11277024bd1e8467d2df3d61a71d2442f5c801",
+        "fetched_at": "2026-12-09T17:23:22Z",
+        "catalogVersion": "2026.12.08",
+        "dateReleased": "2026-12-08T17:37:16.9325Z"
       }
     },
     "acceptance": null,
@@ -64,34 +64,229 @@
       "disabled": false
     },
     "copa": {
-      "classification": "not-required",
-      "original_child_input": false,
-      "mode": "not-required",
-      "release": null,
-      "source_sha": null,
-      "runtime_digest": null,
+      "classification": "succeeded",
+      "original_child_input": true,
+      "mode": "comprehensive",
+      "release": "0.15.0",
+      "source_sha": "bce7b4305e378558f20420aa2ca48686cec850d0",
+      "runtime_digest": "sha256:b20772e7b2ec82d94d5350a2e70f9281ce70fc7296d1f839f3f1cc38d605995b",
       "limitation": null
     },
-    "supersedes": {
-      "higher_upstream": true,
-      "original_child_selected": true
+    "remediation": {
+      "need_sha256": "6f9369f5f3e83407297446aa97985fcd086799478cfbe66dd1a0f359f89638c5"
     },
-    "outcome": "clean",
+    "supersedes": {
+      "higher_upstream": false,
+      "original_child_selected": false
+    },
+    "outcome": "patched",
     "eligible": true,
     "warnings": []
   },
   "cves": {
-    "before": [],
+    "before": [
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119371",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119371",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119372",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119372",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119373",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119373",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119374",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119374",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119375",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119375",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119376",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119376",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119377",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119377",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "LOW",
+        "severity_source": "nvd"
+      },
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119378",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119378",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119379",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119379",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|sqlite-libs|CVE-2026-119591",
+        "platform": "linux/amd64",
+        "package": "sqlite-libs",
+        "cve": "CVE-2026-119591",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "linuxserver/qbittorrent@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c (alpine 3.24.4)",
+        "installed_version": "3.53.4-r0",
+        "fixed_version": "3.54.1-r0",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      }
+    ],
     "final": [],
     "summary": {
-      "resolved": [],
+      "resolved": [
+        "CVE-2026-119371",
+        "CVE-2026-119372",
+        "CVE-2026-119373",
+        "CVE-2026-119374",
+        "CVE-2026-119375",
+        "CVE-2026-119376",
+        "CVE-2026-119377",
+        "CVE-2026-119378",
+        "CVE-2026-119379",
+        "CVE-2026-119591"
+      ],
       "remaining": [],
       "introduced": [],
       "unresolved_fixable": []
     }
   },
   "packages": {
-    "changes": [],
+    "changes": [
+      {
+        "ecosystem": "alpine",
+        "name": "libffi",
+        "change": "upgraded",
+        "before": "3.8.2-r0",
+        "after": "3.8.3-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "pyc",
+        "change": "upgraded",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "python3",
+        "change": "upgraded",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "python3-ndbm",
+        "change": "upgraded",
+        "before": "3.14.10-r3",
+        "after": "3.14.11-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "python3-pyc",
+        "change": "upgraded",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "python3-pycache-pyc0",
+        "change": "upgraded",
+        "before": "3.14.10-r2",
+        "after": "3.14.11-r0"
+      },
+      {
+        "ecosystem": "alpine",
+        "name": "sqlite-libs",
+        "change": "upgraded",
+        "before": "3.53.4-r0",
+        "after": "3.54.1-r0"
+      }
+    ],
     "downgrades": [],
     "downgrade_blocked": false
   },
@@ -117,15 +312,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-06T18:12:09Z",
-      "finished_at": "2026-12-06T18:12:25Z",
-      "duration_seconds": 15.6
+      "started_at": "2026-12-09T17:23:14Z",
+      "finished_at": "2026-12-09T17:23:22Z",
+      "duration_seconds": 8.5
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000022692",
+    "runner": "GitHub Actions 1000023308",
     "baseline": {
       "entrypoint": [
         "/init"
@@ -146,34 +341,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-06T18:13:57Z",
+  "promoted_at": "2026-12-09T17:24:58Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "65b3e8e5ffc1fa303bf2dd618057338389d6d1c4344c9ac93c0efda0df7c9846",
-      "attachment_sha256": "64c052216a24a282fe0143caad016b3db7eaf674f55880a1b6016ddd93988eff",
+      "bundle_sha256": "a28e93750817f34634cb31483c65c96713efab38cbdda70cd02ed2e21ae5d858",
+      "attachment_sha256": "a35866c4f2809de372e23f4df4600b4eb031128cc2fa8c0c8f4d59c58cd55af6",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "4dad407b3a078b03f0eec9cd4038704a615eb18e18ab7caca20e540f1130ff97",
-      "bundle_sha256": "5d204db439b6a8ffb4d9f4340520c65854176c7293e44ec917e4fdccfcbf2668",
-      "attachment_sha256": "3e482d1d790b5f7d12618996d03e1e498d1a54348e7cd898a7ff7824a81331ab"
+      "predicate_sha256": "747fb36dc89ce8f9821c4fff3a3fa8820d449725c3baf9078cfb1b170df8b589",
+      "bundle_sha256": "4dac556944c4488ea390c0fa0fe775b8152cd399c32fbcfdcc8a86b6620219fb",
+      "attachment_sha256": "99b4c36b1977daed28d0466a9c9f90ea2233ad8bd70e5d4c5487efc9a9e0a4d1"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "DgQLKybDbs8PsCIhORPB7Q9DdVRE9TB5LvKJNOV477I=",
+        "inclusion_root_hash": "eKoqwDJ9CUUdz2ByjSVGy/wrpzr7har0LD2nj59VS44=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4283134740,
-        "signed_entry_timestamp": "MEUCIQD43Zs89lZfvfeL7MMeDA3CbvkPbETqzyYmsI/7MSZMdQIgHJOGAUUE2zg8Sa5DsTVtZYHli/JNHNQisrNbUW3J7qE="
+        "log_index": 4313141380,
+        "signed_entry_timestamp": "MEYCIQCgACNoBrgfpsO8flOyo1N1kz0Hs80G3/4+Z54OQSSbVQIhAMiZRARcXrlZM/0HkT501ZNQIqX6OvW1bn1FMRQ3omE+"
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "50dXki89ONJwG/c3eDJqJuNHHm3fPkgys6Y7Qsxy4AU=",
+        "inclusion_root_hash": "gUaJDekvLbP6OvVr5C/iKtzxlZAhuaKowGVWLwU5Ccs=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4283135163,
-        "signed_entry_timestamp": "MEQCIA8XYnCwNXVG/eBAX1EvQRRN95mccobI6G6ZS71CFC25AiAHu7wE4zVvWZDhdJ9lojZGp7sERr6OoUyEgwF6pd7WHQ=="
+        "log_index": 4313142412,
+        "signed_entry_timestamp": "MEYCIQDgsEYGv1Jiwdt6zt4Vo9dFXBU6V/6Ee3ntDzDp1LuMAgIhAMBUNYTrDURHOZmFl+r+Rn1yyuUkY8by5VioUX0t2kqp"
       }
     },
     "tools": {
