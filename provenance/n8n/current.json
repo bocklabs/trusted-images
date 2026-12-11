@@ -3,23 +3,23 @@
   "app": "n8n",
   "upstream": {
     "ref": "n8nio/n8n",
-    "tag": "3.5.4",
-    "digest": "sha256:711ef4abc9c40831af146ee4ee462761af299e24b204d05544f1f95acb325da2",
-    "index_digest": "sha256:711ef4abc9c40831af146ee4ee462761af299e24b204d05544f1f95acb325da2",
+    "tag": "3.6.1",
+    "digest": "sha256:5f144f6b0c9c2f3ca5e6b1cd181992d6de6271f03781be7a5e48c638cf6e3aef",
+    "index_digest": "sha256:5f144f6b0c9c2f3ca5e6b1cd181992d6de6271f03781be7a5e48c638cf6e3aef",
     "media_type": "application/vnd.oci.image.index.v1+json",
     "selected_platform": "linux/amd64",
-    "selected_child_digest": "sha256:2d478fc87a2b675685d9ac298f890b85c3f040358acb3ef881bae38d034ea15c"
+    "selected_child_digest": "sha256:3bba34dd39a94cffdc214c38014f8ee46ac4bfafc67522e109effe53856b0e27"
   },
   "internal": {
     "package": "ghcr.io/bocklabs/n8n",
-    "tag": "3.5.4-bocklabs.1",
-    "digest": "sha256:2d478fc87a2b675685d9ac298f890b85c3f040358acb3ef881bae38d034ea15c",
+    "tag": "3.6.1-bocklabs.1",
+    "digest": "sha256:3bba34dd39a94cffdc214c38014f8ee46ac4bfafc67522e109effe53856b0e27",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/47840124478",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/48700047539",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,24 +28,24 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": null,
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:63c1d1bde7603fe046f71d9acd453e345108eb78789744f2b54058a6eee9e6cd"
+    "skopeo_image_digest": "sha256:e1b2cc5bf00afc34574ea002a58b8693eb6e6ed94aac47cfdf22b7d7e477a8ca"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:bdfb9e33927f1f67faa84b2cc94bd16023a80f829a9feef1733d3888aee5ae21",
-      "updated_at": "2026-12-07 13:03:22.937858219 +0000 UTC"
+      "check_bundle_digest": "sha256:15d4a9e1fb3c42acff980064f82fac6b4b082c8f4e4eed1a39ce76cf79423b5b",
+      "updated_at": "2026-12-11 01:20:18.653126441 +0000 UTC"
     },
-    "full_report_sha256": "ff7f46f91884c55e88496101c0768ee3cece59c297a223798b0eccaffb13f9a6",
-    "copa_report_sha256": "1f478a5fe32239ca8ff8206a6ec0459228e005d36b29e3eab376acfc601c0807",
-    "decision_sha256": "9669d0e860ebee59ae2298068e1ffc06b8ad7db214587baae9f144d2b357bbd5",
+    "full_report_sha256": "22b8f81dfd3e74bedab4595567bf41116b1b22af314cbb5e070cc2ef96f81590",
+    "copa_report_sha256": "4d22d4da8eef56af352d87b0ae6378aa6161a4c56deb35a3d7ed1949f7fd3f81",
+    "decision_sha256": "e45e50c65736cbe2f750c93431b4db308625deab7cc5e541c4b164e5071a9b43",
     "reports": {
-      "before_sha256": "ff7f46f91884c55e88496101c0768ee3cece59c297a223798b0eccaffb13f9a6",
-      "final_sha256": "ff7f46f91884c55e88496101c0768ee3cece59c297a223798b0eccaffb13f9a6",
-      "fixable_sha256": "1f478a5fe32239ca8ff8206a6ec0459228e005d36b29e3eab376acfc601c0807"
+      "before_sha256": "22b8f81dfd3e74bedab4595567bf41116b1b22af314cbb5e070cc2ef96f81590",
+      "final_sha256": "22b8f81dfd3e74bedab4595567bf41116b1b22af314cbb5e070cc2ef96f81590",
+      "fixable_sha256": "4d22d4da8eef56af352d87b0ae6378aa6161a4c56deb35a3d7ed1949f7fd3f81"
     },
     "secobserve": {
       "product": "trusted-images",
-      "origin": "n8nio/n8n:3.5.4"
+      "origin": "n8nio/n8n:3.6.1"
     }
   },
   "policy": {
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "ae395f250f83324e35fc64c4622d654a16646d6e0de9db652c7c74efc796d7e6",
-        "fetched_at": "2026-12-07T14:19:18Z",
-        "catalogVersion": "2026.12.04",
-        "dateReleased": "2026-12-04T18:49:17.5459Z"
+        "sha256": "3753f7a53e2c032812b82e8ba137e4be7b97785ac9fa0c7f10cc93a9c2efd97f",
+        "fetched_at": "2026-12-11T02:42:48Z",
+        "catalogVersion": "2026.12.10",
+        "dateReleased": "2026-12-10T20:48:33.5411Z"
       }
     },
     "acceptance": null,
@@ -80,7 +80,7 @@
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with patching disabled (unsupported): Exact n8n Alpine-derived image lacks target APK tooling required for supported stable Copa remediation.; findings: CVE-2026-118663:MEDIUM:ghsa,CVE-2026-126210:MEDIUM:ghsa,CVE-2026-144406:MEDIUM:ghsa,CVE-2026-144407:HIGH:ghsa,CVE-2026-144408:HIGH:ghsa,CVE-2026-144406:MEDIUM:ghsa,CVE-2026-144407:HIGH:ghsa,CVE-2026-144408:HIGH:ghsa,CVE-2026-128080:MEDIUM:ghsa,CVE-2025-57665:MEDIUM:ghsa,CVE-2026-126066:LOW:ghsa,CVE-2026-141469:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-144291:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-144291:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-137196:MEDIUM:ghsa,CVE-2026-144291:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-137196:MEDIUM:ghsa,CVE-2026-144291:MEDIUM:ghsa,CVE-2026-126355:MEDIUM:ghsa,CVE-2026-126356:MEDIUM:ghsa,CVE-2026-126357:MEDIUM:ghsa,CVE-2026-126358:MEDIUM:ghsa,CVE-2026-126359:LOW:ghsa,CVE-2026-140102:HIGH:ghsa,CVE-2026-140103:MEDIUM:ghsa,CVE-2026-101910:MEDIUM:ghsa,CVE-2026-101911:MEDIUM:ghsa,CVE-2026-101912:MEDIUM:ghsa,CVE-2026-101913:MEDIUM:ghsa,CVE-2026-111997:MEDIUM:ghsa,CVE-2026-111759:HIGH:ghsa,CVE-2026-111766:LOW:ghsa,CVE-2026-2327:MEDIUM:ghsa,CVE-2026-48988:MEDIUM:ghsa,GHSA-253c-mchw-3w2r:MEDIUM:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-140006:MEDIUM:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-140006:MEDIUM:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-140006:MEDIUM:ghsa,CVE-2026-17495:MEDIUM:ghsa,CVE-2026-104844:MEDIUM:ghsa,CVE-2026-110816:MEDIUM:ghsa,CVE-2026-113650:MEDIUM:ghsa,CVE-2024-1899:MEDIUM:ghsa,CVE-2026-59710:MEDIUM:ghsa,CVE-2026-59711:MEDIUM:ghsa,CVE-2026-104182:MEDIUM:ghsa,CVE-2026-104183:MEDIUM:ghsa,CVE-2026-71429:MEDIUM:ghsa,CVE-2026-140229:HIGH:ghsa,CVE-2026-140230:HIGH:ghsa,CVE-2026-140231:HIGH:ghsa,CVE-2026-140234:HIGH:ghsa,CVE-2026-140235:HIGH:ghsa,CVE-2026-140236:HIGH:ghsa,CVE-2026-140237:MEDIUM:ghsa,CVE-2026-140238:HIGH:ghsa,CVE-2026-140239:HIGH:ghsa,CVE-2026-140240:HIGH:ghsa,CVE-2026-140242:HIGH:ghsa,CVE-2026-140244:HIGH:ghsa,CVE-2026-140245:HIGH:ghsa,CVE-2026-140246:HIGH:ghsa,CVE-2026-140247:HIGH:ghsa,CVE-2026-140249:HIGH:ghsa,CVE-2026-140250:HIGH:ghsa,CVE-2026-140229:HIGH:ghsa,CVE-2026-140230:HIGH:ghsa,CVE-2026-140231:HIGH:ghsa,CVE-2026-140234:HIGH:ghsa,CVE-2026-140235:HIGH:ghsa,CVE-2026-140236:HIGH:ghsa,CVE-2026-140237:MEDIUM:ghsa,CVE-2026-140238:HIGH:ghsa,CVE-2026-140239:HIGH:ghsa,CVE-2026-140240:HIGH:ghsa,CVE-2026-140241:HIGH:ghsa,CVE-2026-140242:HIGH:ghsa,CVE-2026-140244:HIGH:ghsa,CVE-2026-140245:HIGH:ghsa,CVE-2026-140246:HIGH:ghsa,CVE-2026-140247:HIGH:ghsa,CVE-2026-140248:HIGH:ghsa,CVE-2026-140249:HIGH:ghsa,CVE-2026-140250:HIGH:ghsa,CVE-2026-140251:HIGH:ghsa,CVE-2026-140252:HIGH:ghsa,CVE-2026-109383:HIGH:ghsa,CVE-2026-109869:HIGH:ghsa,CVE-2026-109924:MEDIUM:ghsa,CVE-2026-109932:MEDIUM:ghsa,CVE-2026-18540:LOW:ghsa,CVE-2026-19534:HIGH:ghsa,CVE-2026-85024:MEDIUM:ghsa,CVE-2026-87018:HIGH:ghsa,CVE-2026-144406:MEDIUM:ghsa,CVE-2026-144407:HIGH:ghsa,CVE-2026-144408:HIGH:ghsa",
+    "outcome": "eligible with patching disabled (unsupported): Exact n8n Alpine-derived image lacks target APK tooling required for supported stable Copa remediation.; findings: CVE-2026-118663:MEDIUM:ghsa,CVE-2026-126210:MEDIUM:ghsa,CVE-2026-144406:MEDIUM:ghsa,CVE-2026-144407:HIGH:ghsa,CVE-2026-144408:HIGH:ghsa,CVE-2026-144406:MEDIUM:ghsa,CVE-2026-144407:HIGH:ghsa,CVE-2026-144408:HIGH:ghsa,CVE-2026-128080:MEDIUM:ghsa,CVE-2026-141399:MEDIUM:ghsa,CVE-2026-141400:MEDIUM:ghsa,CVE-2026-141401:MEDIUM:ghsa,CVE-2026-141399:MEDIUM:ghsa,CVE-2026-141400:MEDIUM:ghsa,CVE-2026-141401:MEDIUM:ghsa,CVE-2025-57665:MEDIUM:ghsa,CVE-2026-126066:LOW:ghsa,CVE-2026-141469:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-144291:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-144291:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-137196:MEDIUM:ghsa,CVE-2026-144291:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-137196:MEDIUM:ghsa,CVE-2026-144291:MEDIUM:ghsa,CVE-2026-126355:MEDIUM:ghsa,CVE-2026-126356:MEDIUM:ghsa,CVE-2026-126357:MEDIUM:ghsa,CVE-2026-126358:MEDIUM:ghsa,CVE-2026-126359:LOW:ghsa,CVE-2026-140102:HIGH:ghsa,CVE-2026-140103:MEDIUM:ghsa,CVE-2026-101910:MEDIUM:ghsa,CVE-2026-101911:MEDIUM:ghsa,CVE-2026-101912:MEDIUM:ghsa,CVE-2026-101913:MEDIUM:ghsa,CVE-2026-111997:MEDIUM:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-140006:MEDIUM:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-140006:MEDIUM:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-140006:MEDIUM:ghsa,CVE-2026-17495:MEDIUM:ghsa,CVE-2026-119179:HIGH:ghsa,CVE-2026-126835:MEDIUM:ghsa,CVE-2026-126837:CRITICAL:ghsa,CVE-2026-119179:HIGH:ghsa,CVE-2026-126835:MEDIUM:ghsa,CVE-2026-126837:CRITICAL:ghsa,CVE-2026-104844:MEDIUM:ghsa,CVE-2026-137193:LOW:ghsa,CVE-2026-137194:MEDIUM:ghsa,CVE-2026-110816:MEDIUM:ghsa,CVE-2026-113650:MEDIUM:ghsa,CVE-2024-1899:MEDIUM:ghsa,CVE-2026-59710:MEDIUM:ghsa,CVE-2026-59711:MEDIUM:ghsa,CVE-2026-104182:MEDIUM:ghsa,CVE-2026-104183:MEDIUM:ghsa,CVE-2026-71429:MEDIUM:ghsa,CVE-2026-140118:HIGH:ghsa,CVE-2026-140119:HIGH:ghsa,CVE-2026-140229:HIGH:ghsa,CVE-2026-140230:HIGH:ghsa,CVE-2026-140231:HIGH:ghsa,CVE-2026-140234:HIGH:ghsa,CVE-2026-140235:HIGH:ghsa,CVE-2026-140236:HIGH:ghsa,CVE-2026-140237:MEDIUM:ghsa,CVE-2026-140238:HIGH:ghsa,CVE-2026-140239:HIGH:ghsa,CVE-2026-140240:HIGH:ghsa,CVE-2026-140242:HIGH:ghsa,CVE-2026-140244:HIGH:ghsa,CVE-2026-140245:HIGH:ghsa,CVE-2026-140246:HIGH:ghsa,CVE-2026-140247:HIGH:ghsa,CVE-2026-140249:HIGH:ghsa,CVE-2026-140250:HIGH:ghsa,CVE-2026-140118:HIGH:ghsa,CVE-2026-140119:HIGH:ghsa,CVE-2026-140229:HIGH:ghsa,CVE-2026-140230:HIGH:ghsa,CVE-2026-140231:HIGH:ghsa,CVE-2026-140234:HIGH:ghsa,CVE-2026-140235:HIGH:ghsa,CVE-2026-140236:HIGH:ghsa,CVE-2026-140237:MEDIUM:ghsa,CVE-2026-140238:HIGH:ghsa,CVE-2026-140239:HIGH:ghsa,CVE-2026-140240:HIGH:ghsa,CVE-2026-140241:HIGH:ghsa,CVE-2026-140242:HIGH:ghsa,CVE-2026-140244:HIGH:ghsa,CVE-2026-140245:HIGH:ghsa,CVE-2026-140246:HIGH:ghsa,CVE-2026-140247:HIGH:ghsa,CVE-2026-140248:HIGH:ghsa,CVE-2026-140249:HIGH:ghsa,CVE-2026-140250:HIGH:ghsa,CVE-2026-140251:HIGH:ghsa,CVE-2026-140252:HIGH:ghsa,CVE-2026-109383:HIGH:ghsa,CVE-2026-109869:HIGH:ghsa,CVE-2026-109924:MEDIUM:ghsa,CVE-2026-109932:MEDIUM:ghsa,CVE-2026-18540:LOW:ghsa,CVE-2026-19534:HIGH:ghsa,CVE-2026-85024:MEDIUM:ghsa,CVE-2026-87018:HIGH:ghsa,CVE-2026-144406:MEDIUM:ghsa,CVE-2026-144407:HIGH:ghsa,CVE-2026-144408:HIGH:ghsa",
     "eligible": true,
     "warnings": [
       {
@@ -211,7 +211,91 @@
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:element-plus:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Felement-plus%402.4.3_patch_hash%3D95b9793afc4529bc887bf7dac437131975e133feb7152dce68aa4b3c9_f2e333df73e02df285fe0bca1f85e315%2Fnode_modules%2Felement-plus%2Fpackage.json|CVE-2025-57665",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%406.1.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141399",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141399",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.1.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%406.1.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141400",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141400",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.1.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%406.1.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141401",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141401",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.1.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%408.0.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141399",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141399",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "8.0.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%408.0.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141400",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141400",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "8.0.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%408.0.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141401",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141401",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "8.0.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:element-plus:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Felement-plus%402.4.3_patch_hash%3D95b9793afc4529bc887bf7dac437131975e133feb7152dce68aa4b3c9_91c3b2560f0a16ba555ea9057f5a8484%2Fnode_modules%2Felement-plus%2Fpackage.json|CVE-2025-57665",
         "platform": "linux/amd64",
         "package": "element-plus",
         "cve": "CVE-2025-57665",
@@ -561,76 +645,6 @@
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-111759",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-111759",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "15.0.2, 14.3.2",
-        "severity": "HIGH",
-        "severity_source": "ghsa"
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-111766",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-111766",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "14.3.3, 15.0.3",
-        "severity": "LOW",
-        "severity_source": "ghsa"
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-2327",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-2327",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "14.1.1",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-48988",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-48988",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "14.2.0",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|GHSA-253c-mchw-3w2r",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "GHSA-253c-mchw-3w2r",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "15.0.1, 14.3.1",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
-        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:minimatch:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fminimatch%4010.2.3%2Fnode_modules%2Fminimatch%2Fpackage.json|CVE-2026-118764",
         "platform": "linux/amd64",
         "package": "minimatch",
@@ -729,6 +743,90 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.11.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-119179",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-119179",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.11.0",
+        "fixed_version": "6.22.0, 7.8.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.11.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126835",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126835",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.11.0",
+        "fixed_version": "7.9.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.11.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126837",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126837",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.11.0",
+        "fixed_version": "7.8.0",
+        "severity": "CRITICAL",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.21.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-119179",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-119179",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.21.0",
+        "fixed_version": "6.22.0, 7.8.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.21.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126835",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126835",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.21.0",
+        "fixed_version": "7.9.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.21.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126837",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126837",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.21.0",
+        "fixed_version": "7.8.0",
+        "severity": "CRITICAL",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:postcss-selector-parser:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fpostcss-selector-parser%2Fpackage.json|CVE-2026-104844",
         "platform": "linux/amd64",
         "package": "postcss-selector-parser",
@@ -738,6 +836,34 @@
         "target": "Node.js",
         "installed_version": "7.1.4",
         "fixed_version": "7.1.6, 6.1.5",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:protobufjs:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fprotobufjs%407.6.5%2Fnode_modules%2Fprotobufjs%2Fpackage.json|CVE-2026-137193",
+        "platform": "linux/amd64",
+        "package": "protobufjs",
+        "cve": "CVE-2026-137193",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.6.5",
+        "fixed_version": "8.8.0, 7.6.6",
+        "severity": "LOW",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:protobufjs:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fprotobufjs%407.6.5%2Fnode_modules%2Fprotobufjs%2Fpackage.json|CVE-2026-137194",
+        "platform": "linux/amd64",
+        "package": "protobufjs",
+        "cve": "CVE-2026-137194",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.6.5",
+        "fixed_version": "8.8.0, 7.6.6",
         "severity": "MEDIUM",
         "severity_source": "ghsa"
       },
@@ -851,6 +977,34 @@
         "installed_version": "1.9.1",
         "fixed_version": "3.5.0",
         "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Ftar%407.5.21%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140118",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140118",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.21",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Ftar%407.5.21%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140119",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140119",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.21",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
         "severity_source": "ghsa"
       },
       {
@@ -1087,6 +1241,34 @@
         "type": "node-pkg",
         "target": "Node.js",
         "installed_version": "7.5.21",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140118",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140118",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.22",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140119",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140119",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.22",
         "fixed_version": "8.0.0",
         "severity": "HIGH",
         "severity_source": "ghsa"
@@ -1499,7 +1681,7 @@
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.26_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144406",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.47_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144406",
         "platform": "linux/amd64",
         "package": "vue-i18n",
         "cve": "CVE-2026-144406",
@@ -1513,7 +1695,7 @@
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.26_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144407",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.47_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144407",
         "platform": "linux/amd64",
         "package": "vue-i18n",
         "cve": "CVE-2026-144407",
@@ -1527,7 +1709,7 @@
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.26_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144408",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.47_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144408",
         "platform": "linux/amd64",
         "package": "vue-i18n",
         "cve": "CVE-2026-144408",
@@ -1666,7 +1848,85 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:element-plus:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Felement-plus%402.4.3_patch_hash%3D95b9793afc4529bc887bf7dac437131975e133feb7152dce68aa4b3c9_f2e333df73e02df285fe0bca1f85e315%2Fnode_modules%2Felement-plus%2Fpackage.json|CVE-2025-57665",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%406.1.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141399",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141399",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.1.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%406.1.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141400",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141400",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.1.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%406.1.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141401",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141401",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.1.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%408.0.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141399",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141399",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "8.0.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%408.0.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141400",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141400",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "8.0.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%408.0.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141401",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141401",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "8.0.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:element-plus:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Felement-plus%402.4.3_patch_hash%3D95b9793afc4529bc887bf7dac437131975e133feb7152dce68aa4b3c9_91c3b2560f0a16ba555ea9057f5a8484%2Fnode_modules%2Felement-plus%2Fpackage.json|CVE-2025-57665",
         "platform": "linux/amd64",
         "package": "element-plus",
         "cve": "CVE-2025-57665",
@@ -1991,71 +2251,6 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-111759",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-111759",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "15.0.2, 14.3.2",
-        "severity": "HIGH",
-        "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-111766",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-111766",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "14.3.3, 15.0.3",
-        "severity": "LOW",
-        "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-2327",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-2327",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "14.1.1",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-48988",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-48988",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "14.2.0",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|GHSA-253c-mchw-3w2r",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "GHSA-253c-mchw-3w2r",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "15.0.1, 14.3.1",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:minimatch:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fminimatch%4010.2.3%2Fnode_modules%2Fminimatch%2Fpackage.json|CVE-2026-118764",
         "platform": "linux/amd64",
         "package": "minimatch",
@@ -2147,6 +2342,84 @@
         "severity_source": "ghsa"
       },
       {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.11.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-119179",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-119179",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.11.0",
+        "fixed_version": "6.22.0, 7.8.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.11.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126835",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126835",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.11.0",
+        "fixed_version": "7.9.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.11.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126837",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126837",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.11.0",
+        "fixed_version": "7.8.0",
+        "severity": "CRITICAL",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.21.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-119179",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-119179",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.21.0",
+        "fixed_version": "6.22.0, 7.8.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.21.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126835",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126835",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.21.0",
+        "fixed_version": "7.9.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.21.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126837",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126837",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.21.0",
+        "fixed_version": "7.8.0",
+        "severity": "CRITICAL",
+        "severity_source": "ghsa"
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:postcss-selector-parser:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fpostcss-selector-parser%2Fpackage.json|CVE-2026-104844",
         "platform": "linux/amd64",
         "package": "postcss-selector-parser",
@@ -2156,6 +2429,32 @@
         "target": "Node.js",
         "installed_version": "7.1.4",
         "fixed_version": "7.1.6, 6.1.5",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:protobufjs:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fprotobufjs%407.6.5%2Fnode_modules%2Fprotobufjs%2Fpackage.json|CVE-2026-137193",
+        "platform": "linux/amd64",
+        "package": "protobufjs",
+        "cve": "CVE-2026-137193",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.6.5",
+        "fixed_version": "8.8.0, 7.6.6",
+        "severity": "LOW",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:protobufjs:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fprotobufjs%407.6.5%2Fnode_modules%2Fprotobufjs%2Fpackage.json|CVE-2026-137194",
+        "platform": "linux/amd64",
+        "package": "protobufjs",
+        "cve": "CVE-2026-137194",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.6.5",
+        "fixed_version": "8.8.0, 7.6.6",
         "severity": "MEDIUM",
         "severity_source": "ghsa"
       },
@@ -2261,6 +2560,32 @@
         "installed_version": "1.9.1",
         "fixed_version": "3.5.0",
         "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Ftar%407.5.21%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140118",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140118",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.21",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Ftar%407.5.21%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140119",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140119",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.21",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
         "severity_source": "ghsa"
       },
       {
@@ -2480,6 +2805,32 @@
         "type": "node-pkg",
         "target": "Node.js",
         "installed_version": "7.5.21",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140118",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140118",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.22",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140119",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140119",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.22",
         "fixed_version": "8.0.0",
         "severity": "HIGH",
         "severity_source": "ghsa"
@@ -2862,7 +3213,7 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.26_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144406",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.47_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144406",
         "platform": "linux/amd64",
         "package": "vue-i18n",
         "cve": "CVE-2026-144406",
@@ -2875,7 +3226,7 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.26_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144407",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.47_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144407",
         "platform": "linux/amd64",
         "package": "vue-i18n",
         "cve": "CVE-2026-144407",
@@ -2888,7 +3239,7 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.26_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144408",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.47_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144408",
         "platform": "linux/amd64",
         "package": "vue-i18n",
         "cve": "CVE-2026-144408",
@@ -3020,7 +3371,85 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:element-plus:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Felement-plus%402.4.3_patch_hash%3D95b9793afc4529bc887bf7dac437131975e133feb7152dce68aa4b3c9_f2e333df73e02df285fe0bca1f85e315%2Fnode_modules%2Felement-plus%2Fpackage.json|CVE-2025-57665",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%406.1.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141399",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141399",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.1.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%406.1.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141400",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141400",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.1.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%406.1.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141401",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141401",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.1.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%408.0.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141399",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141399",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "8.0.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%408.0.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141400",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141400",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "8.0.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:css-what:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fcss-what%408.0.0%2Fnode_modules%2Fcss-what%2Fpackage.json|CVE-2026-141401",
+        "platform": "linux/amd64",
+        "package": "css-what",
+        "cve": "CVE-2026-141401",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "8.0.0",
+        "fixed_version": "8.1.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:element-plus:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Felement-plus%402.4.3_patch_hash%3D95b9793afc4529bc887bf7dac437131975e133feb7152dce68aa4b3c9_91c3b2560f0a16ba555ea9057f5a8484%2Fnode_modules%2Felement-plus%2Fpackage.json|CVE-2025-57665",
         "platform": "linux/amd64",
         "package": "element-plus",
         "cve": "CVE-2025-57665",
@@ -3345,71 +3774,6 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-111759",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-111759",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "15.0.2, 14.3.2",
-        "severity": "HIGH",
-        "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-111766",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-111766",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "14.3.3, 15.0.3",
-        "severity": "LOW",
-        "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-2327",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-2327",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "14.1.1",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|CVE-2026-48988",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "CVE-2026-48988",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "14.2.0",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:markdown-it:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmarkdown-it%4013.0.2%2Fnode_modules%2Fmarkdown-it%2Fpackage.json|GHSA-253c-mchw-3w2r",
-        "platform": "linux/amd64",
-        "package": "markdown-it",
-        "cve": "GHSA-253c-mchw-3w2r",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.2",
-        "fixed_version": "15.0.1, 14.3.1",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:minimatch:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fminimatch%4010.2.3%2Fnode_modules%2Fminimatch%2Fpackage.json|CVE-2026-118764",
         "platform": "linux/amd64",
         "package": "minimatch",
@@ -3501,6 +3865,84 @@
         "severity_source": "ghsa"
       },
       {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.11.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-119179",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-119179",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.11.0",
+        "fixed_version": "6.22.0, 7.8.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.11.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126835",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126835",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.11.0",
+        "fixed_version": "7.9.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.11.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126837",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126837",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.11.0",
+        "fixed_version": "7.8.0",
+        "severity": "CRITICAL",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.21.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-119179",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-119179",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.21.0",
+        "fixed_version": "6.22.0, 7.8.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.21.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126835",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126835",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.21.0",
+        "fixed_version": "7.9.0",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:mongodb:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fmongodb%406.21.0_%40aws-sdk%2Bcredential-providers%403.808.0_gcp-metadata%405.3.0_supports-color%408.1.1__socks%402.8.9%2Fnode_modules%2Fmongodb%2Fpackage.json|CVE-2026-126837",
+        "platform": "linux/amd64",
+        "package": "mongodb",
+        "cve": "CVE-2026-126837",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "6.21.0",
+        "fixed_version": "7.8.0",
+        "severity": "CRITICAL",
+        "severity_source": "ghsa"
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:postcss-selector-parser:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fpostcss-selector-parser%2Fpackage.json|CVE-2026-104844",
         "platform": "linux/amd64",
         "package": "postcss-selector-parser",
@@ -3510,6 +3952,32 @@
         "target": "Node.js",
         "installed_version": "7.1.4",
         "fixed_version": "7.1.6, 6.1.5",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:protobufjs:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fprotobufjs%407.6.5%2Fnode_modules%2Fprotobufjs%2Fpackage.json|CVE-2026-137193",
+        "platform": "linux/amd64",
+        "package": "protobufjs",
+        "cve": "CVE-2026-137193",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.6.5",
+        "fixed_version": "8.8.0, 7.6.6",
+        "severity": "LOW",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:protobufjs:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fprotobufjs%407.6.5%2Fnode_modules%2Fprotobufjs%2Fpackage.json|CVE-2026-137194",
+        "platform": "linux/amd64",
+        "package": "protobufjs",
+        "cve": "CVE-2026-137194",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.6.5",
+        "fixed_version": "8.8.0, 7.6.6",
         "severity": "MEDIUM",
         "severity_source": "ghsa"
       },
@@ -3615,6 +4083,32 @@
         "installed_version": "1.9.1",
         "fixed_version": "3.5.0",
         "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Ftar%407.5.21%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140118",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140118",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.21",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Ftar%407.5.21%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140119",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140119",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.21",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
         "severity_source": "ghsa"
       },
       {
@@ -3834,6 +4328,32 @@
         "type": "node-pkg",
         "target": "Node.js",
         "installed_version": "7.5.21",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140118",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140118",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.22",
+        "fixed_version": "8.0.0",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:tar:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Ftar%2Fpackage.json|CVE-2026-140119",
+        "platform": "linux/amd64",
+        "package": "tar",
+        "cve": "CVE-2026-140119",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "7.5.22",
         "fixed_version": "8.0.0",
         "severity": "HIGH",
         "severity_source": "ghsa"
@@ -4216,7 +4736,7 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.26_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144406",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.47_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144406",
         "platform": "linux/amd64",
         "package": "vue-i18n",
         "cve": "CVE-2026-144406",
@@ -4229,7 +4749,7 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.26_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144407",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.47_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144407",
         "platform": "linux/amd64",
         "package": "vue-i18n",
         "cve": "CVE-2026-144407",
@@ -4242,7 +4762,7 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.26_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144408",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:vue-i18n:usr%2Flocal%2Flib%2Fnode_modules%2Fn8n%2Fnode_modules%2F.pnpm%2Fvue-i18n%4011.4.14_vue%403.5.47_typescript%406.0.2_%2Fnode_modules%2Fvue-i18n%2Fpackage.json|CVE-2026-144408",
         "platform": "linux/amd64",
         "package": "vue-i18n",
         "cve": "CVE-2026-144408",
@@ -4272,13 +4792,12 @@
         "CVE-2026-109924",
         "CVE-2026-109932",
         "CVE-2026-110816",
-        "CVE-2026-111759",
-        "CVE-2026-111766",
         "CVE-2026-111997",
         "CVE-2026-113650",
         "CVE-2026-118663",
         "CVE-2026-118764",
         "CVE-2026-118773",
+        "CVE-2026-119179",
         "CVE-2026-126066",
         "CVE-2026-126210",
         "CVE-2026-126355",
@@ -4286,11 +4805,17 @@
         "CVE-2026-126357",
         "CVE-2026-126358",
         "CVE-2026-126359",
+        "CVE-2026-126835",
+        "CVE-2026-126837",
         "CVE-2026-128080",
+        "CVE-2026-137193",
+        "CVE-2026-137194",
         "CVE-2026-137196",
         "CVE-2026-140006",
         "CVE-2026-140102",
         "CVE-2026-140103",
+        "CVE-2026-140118",
+        "CVE-2026-140119",
         "CVE-2026-140229",
         "CVE-2026-140230",
         "CVE-2026-140231",
@@ -4312,6 +4837,9 @@
         "CVE-2026-140250",
         "CVE-2026-140251",
         "CVE-2026-140252",
+        "CVE-2026-141399",
+        "CVE-2026-141400",
+        "CVE-2026-141401",
         "CVE-2026-141469",
         "CVE-2026-144291",
         "CVE-2026-144406",
@@ -4320,14 +4848,11 @@
         "CVE-2026-17495",
         "CVE-2026-18540",
         "CVE-2026-19534",
-        "CVE-2026-2327",
-        "CVE-2026-48988",
         "CVE-2026-59710",
         "CVE-2026-59711",
         "CVE-2026-71429",
         "CVE-2026-85024",
-        "CVE-2026-87018",
-        "GHSA-253c-mchw-3w2r"
+        "CVE-2026-87018"
       ],
       "introduced": [],
       "unresolved_fixable": []
@@ -4359,15 +4884,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-07T14:19:10Z",
-      "finished_at": "2026-12-07T14:19:18Z",
-      "duration_seconds": 7.3
+      "started_at": "2026-12-11T02:42:43Z",
+      "finished_at": "2026-12-11T02:42:48Z",
+      "duration_seconds": 5.0
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000022823",
+    "runner": "GitHub Actions 1000023810",
     "baseline": {
       "entrypoint": [
         "tini",
@@ -4387,34 +4912,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-07T14:21:10Z",
+  "promoted_at": "2026-12-11T02:44:58Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "f1cf4a778914e33cb0d133a2a671d759a971040c6be41628d6619bd27c98ca0d",
-      "attachment_sha256": "a5bc95ae2830f81577056946709b2357c4c8e302aac8403612ebdb4432fb5ad7",
+      "bundle_sha256": "875c3c184f35382c9bf9c5b3b1359968625f84d109c76dc599dc52920b1ceb98",
+      "attachment_sha256": "192aaa6128fcd0bf0f104d210705520b37867080a4a163172102a811bebb3111",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "07d68d96efa8a470f9364bdc0a3e5248a860794b6dd61cbcd3540caa97f63cee",
-      "bundle_sha256": "f15849090e41bdfa63767f2bea7b51eba5ea7fabbc8951962ce9eec23f042bdd",
-      "attachment_sha256": "7d1a0e11afa48226cabc6aa21b90a781e8cc78933f269d1f45100cc672e3d8b7"
+      "predicate_sha256": "8e27dc193b69cafbbdf0644bb2c9d8aaa99c1135ed0071333de637fd5da3ce93",
+      "bundle_sha256": "d5eadd7f3754edb6ef1df3a19472635a127830c5939de366e07df70710e72c3f",
+      "attachment_sha256": "bf496147270a536126d4f0ff56c924a1b13814701ab649c6a29dc8e2d5ef72b8"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "eIxMqGJDYreI9RED5kH1pbL5sYG/YK5W+4mMK6tWeK8=",
+        "inclusion_root_hash": "XPQnW5HHh4Vk9L17pmRzKgrBLGQUK3zXWpLmkWQZ+o0=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4287185369,
-        "signed_entry_timestamp": "MEYCIQCTTo64jPosF7VRD5lIjaoYB0MqYFjYlE90gHn9JxdgWwIhAI7gPdb76jSv5UOlnBUcAcRDPcQz/r3bc37oVQAY2Q2c"
+        "log_index": 4340080702,
+        "signed_entry_timestamp": "MEQCIAt+aknHMh/iisd55eS5DLX2WpS/mpgn0ZYMVS18ssLAAiBfWDdV8GBDt8fRmT0jtcxrzWPTH+NoJR5KIBihRTAxdQ=="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "x24XKPbuE+fj1ELHb/xOpY/oFvrbZgQbwRFxpo841yw=",
+        "inclusion_root_hash": "3ppsls7ya/chwuGD4mE+Q9UrUX6U5slnqyA6Z+JBQu4=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4287185495,
-        "signed_entry_timestamp": "MEQCIHT8zOA9vD+GDpRlqelyZcDXk28nRSW251RV/IcciTsHAiBi2to0Ze+vI8XnXlKr2FbRLfiSkPJzgSpp1go/nh6Kcg=="
+        "log_index": 4340081347,
+        "signed_entry_timestamp": "MEUCIAXwTZZyJMAWUILioAwpGrsmGVMNuZN5TvKeG44aF0zEAiEAgLk/Hilpz2VeZl4hcpDOwPxGizTrUVhk9cc7QtaQSDU="
       }
     },
     "tools": {
