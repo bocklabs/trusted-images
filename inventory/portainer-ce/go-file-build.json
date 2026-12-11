@@ -1,30 +1,30 @@
 {
   "schema": "trusted-images.bocklabs.dev/go-file-build-v1",
-  "ref": "ghcr.io/bocklabs/portainer-ce:2.45.3-bocklabs.1@sha256:1c9fd7e7a19941c15bec2c915298a5c95c7d2fab9882772bdb4dbe57a4d019f1",
-  "config_digest": "sha256:8bfae45f9e7b3359ec4046e6f36cf148c067958a049e6fbbdb77f92d015faa33",
-  "upstream_child_digest": "sha256:1c9fd7e7a19941c15bec2c915298a5c95c7d2fab9882772bdb4dbe57a4d019f1",
+  "ref": "ghcr.io/bocklabs/portainer-ce:2.45.5-bocklabs.1@sha256:3cf45f52872234225eb4c87a1389c9230dfb0f666c166b1e319eb908bef14837",
+  "config_digest": "sha256:73ebb62335255127ffa90911680e4ba2156e6dd006b80037949ce13b63e17caf",
+  "upstream_child_digest": "sha256:3cf45f52872234225eb4c87a1389c9230dfb0f666c166b1e319eb908bef14837",
   "target": "portainer",
   "module": "github.com/portainer/portainer",
   "layer": {
-    "Digest": "sha256:31052075cd93700c07655ec0b90d000aa92d08922f3ace30a0ec00e4f3936195",
-    "DiffID": "sha256:130e7148eba56362cb783374c16419a9b005ef33a2fd0053305a258beddc8392"
+    "Digest": "sha256:3c6282dad7e97b4fd1c5e6ff5b9d5aed0ecbb3d96f59540a67f1191c48b18dab",
+    "DiffID": "sha256:79fc47ef03fa96e658fdcf4598fd29033fe9442d1036eed6576c4fd3b6243358"
   },
-  "binary_sha256": "14826671b11833ab7f3196db5071ffbe7f5b112e67267f6b2f1839ab03651929",
+  "binary_sha256": "fd6258433fcd8dfda838e528159580db95da8c35662b9df6bc8999d4eb757f5d",
   "source": {
     "repository": "https://github.com/portainer/portainer",
-    "revision": "e5a61af591b98f2f9cf0c5c062fbb73694e6784d",
+    "revision": "8a4fb4c60d0ec47ec0175e889f0211163131e41c",
     "files": {}
   },
   "build_info": {
     "program": "github.com/portainer/portainer/api/cmd/portainer",
     "main_module": "github.com/portainer/portainer",
     "module_version": "(devel)",
-    "go_version": "go1.26.10",
-    "sha256": "6558ac152b8076a03741dd7f3780f436a130c3db78bab65f6153859e0ec12a42",
-    "go_package_count": 310,
-    "versioned_go_package_count": 310,
-    "vcs_revision": "e5a61af591b98f2f9cf0c5c062fbb73694e6784d"
+    "go_version": "go1.26.11",
+    "sha256": "bcd4447ea962a89b5da979262a9943af8d6c88161b75e28c7a820be850b79fbb",
+    "go_package_count": 311,
+    "versioned_go_package_count": 311,
+    "vcs_revision": "8a4fb4c60d0ec47ec0175e889f0211163131e41c"
   },
-  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/41232068746",
+  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/48865058720",
   "limitation": "The scanned package has no version. Coverage is limited to the reviewed binary; vulnerability coverage is not established for the unversioned package."
 }
