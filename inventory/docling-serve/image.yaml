@@ -6,8 +6,8 @@ spec:
   version: 2
   upstream:
     ref: quay.io/docling-project/docling-serve
-    tag: v1.41.0
-    digest: sha256:77be9c6a9bf12bec31206679358a5fe0f74361cbfbe1b3f013fc2dfe10abb740
+    tag: v1.42.0
+    digest: sha256:e96f2c3dee00ef6542859b85174a2640c17fd893b84d502c66e91ba699549416
   destination:
     package: ghcr.io/bocklabs/docling-serve
   patchPolicy: enabled
