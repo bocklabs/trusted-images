@@ -4,44 +4,44 @@
   "upstream": {
     "ref": "linuxserver/sonarr",
     "tag": "4.0.20",
-    "digest": "sha256:8f4571cb63ab8f187723a0aa23c9346f5d12b85352e864267e1885ccbafca535",
-    "index_digest": "sha256:8f4571cb63ab8f187723a0aa23c9346f5d12b85352e864267e1885ccbafca535",
+    "digest": "sha256:b1741c12b620ed9345bafd5b0266c28ac8c44b46a3ee8548ab0f15c501d54156",
+    "index_digest": "sha256:b1741c12b620ed9345bafd5b0266c28ac8c44b46a3ee8548ab0f15c501d54156",
     "media_type": "application/vnd.oci.image.index.v1+json",
     "selected_platform": "linux/amd64",
-    "selected_child_digest": "sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf"
+    "selected_child_digest": "sha256:495a861651536eb710e9f7214bf0d3b2fe7829747071bbac49eb8d48537039e3"
   },
   "internal": {
     "package": "ghcr.io/bocklabs/sonarr",
-    "tag": "4.0.20-bocklabs.9",
-    "digest": "sha256:0e66b81dad866600bf1c6de2e31887f75571c8fc9795213a087200d30df36c26",
+    "tag": "4.0.20-bocklabs.10",
+    "digest": "sha256:495a861651536eb710e9f7214bf0d3b2fe7829747071bbac49eb8d48537039e3",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/48360595979",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/48977420091",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
   "tools": {
     "trivy": "0.76.2",
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
-    "copa": "0.15.0",
+    "copa": null,
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:6bf19d1338db4333162b89ea3506e9a58d6bc5da7a0528cbbf3191d580626e0b"
+    "skopeo_image_digest": "sha256:c5902f010284019d678d13c2b2b191a001681667702d27b2a26cd0413457992d"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:a73ca179985c419d5fba02577ef7f3402a57e8ba6bea99eba89dd395e219d405",
-      "updated_at": "2026-12-09 13:20:02.076774632 +0000 UTC"
+      "check_bundle_digest": "sha256:7f2f0a7a34fb617f2abec77431d2199ab1cfb7886361406d054c7cd4057ea0ec",
+      "updated_at": "2026-12-12 01:13:03.771656443 +0000 UTC"
     },
-    "full_report_sha256": "bb2ae811df7b06704714df8347c9de204fdaa4a001dfa828ec5516e11a6cc328",
-    "copa_report_sha256": "621c288cbd493b89e38a76c44f0dcdf7e0ef8d6674d8976cd1b2bba7d45a9655",
-    "decision_sha256": "fa0400eddf952a71d60dcd8a472185bc49df943c9ef7a2b8c060b7bdbcce311e",
+    "full_report_sha256": "191e26328bbb9905864fa6a447c591021210f8a08343c68114c2d1b0b969970f",
+    "copa_report_sha256": "a23b88ad6c6f656896ed3bc3be784fe9e0dca6acdc09d05c0b82b044fad86024",
+    "decision_sha256": "ffedf05efb8bf6ad197627b80579df0767b1ccd8655ebf666a40ec80f29e6eea",
     "reports": {
-      "before_sha256": "fabce390a0f421d3239887556735aacf46fa40ab1ea8841447dff531936d0def",
-      "final_sha256": "bb2ae811df7b06704714df8347c9de204fdaa4a001dfa828ec5516e11a6cc328",
-      "fixable_sha256": "621c288cbd493b89e38a76c44f0dcdf7e0ef8d6674d8976cd1b2bba7d45a9655"
+      "before_sha256": "191e26328bbb9905864fa6a447c591021210f8a08343c68114c2d1b0b969970f",
+      "final_sha256": "191e26328bbb9905864fa6a447c591021210f8a08343c68114c2d1b0b969970f",
+      "fixable_sha256": "a23b88ad6c6f656896ed3bc3be784fe9e0dca6acdc09d05c0b82b044fad86024"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "9d3982cc8fc0afcd9911e4e17d11277024bd1e8467d2df3d61a71d2442f5c801",
-        "fetched_at": "2026-12-09T17:24:33Z",
-        "catalogVersion": "2026.12.08",
-        "dateReleased": "2026-12-08T17:37:16.9325Z"
+        "sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
+        "fetched_at": "2026-12-12T13:03:58Z",
+        "catalogVersion": "2026.12.11",
+        "dateReleased": "2026-12-11T20:18:40.5654Z"
       }
     },
     "acceptance": null,
@@ -64,20 +64,17 @@
       "disabled": false
     },
     "copa": {
-      "classification": "succeeded",
-      "original_child_input": true,
-      "mode": "comprehensive",
-      "release": "0.15.0",
-      "source_sha": "bce7b4305e378558f20420aa2ca48686cec850d0",
-      "runtime_digest": "sha256:b20772e7b2ec82d94d5350a2e70f9281ce70fc7296d1f839f3f1cc38d605995b",
+      "classification": "not-required",
+      "original_child_input": false,
+      "mode": "not-required",
+      "release": null,
+      "source_sha": null,
+      "runtime_digest": null,
       "limitation": null
     },
-    "remediation": {
-      "need_sha256": "6fe90f72e777934662bc54f0a862e8e99c2e835815150d3ddeb4a016dc9723ff"
-    },
     "supersedes": {
-      "higher_upstream": false,
-      "original_child_selected": false
+      "higher_upstream": true,
+      "original_child_selected": true
     },
     "outcome": "eligible with no-fix warnings: CVE-2024-21319:MEDIUM:ghsa,CVE-2026-106110:HIGH:ghsa,CVE-2026-106113:HIGH:ghsa,CVE-2026-106114:MEDIUM:ghsa,CVE-2026-106115:HIGH:ghsa,CVE-2026-106116:MEDIUM:ghsa,CVE-2026-106118:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-70162:MEDIUM:ghsa,CVE-2026-84008:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-106110:HIGH:ghsa,CVE-2026-106113:HIGH:ghsa,CVE-2026-106114:MEDIUM:ghsa,CVE-2026-106115:HIGH:ghsa,CVE-2026-106116:MEDIUM:ghsa,CVE-2026-106118:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-70162:MEDIUM:ghsa,CVE-2026-84008:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-106110:HIGH:ghsa,CVE-2026-106113:HIGH:ghsa,CVE-2026-106114:MEDIUM:ghsa,CVE-2026-106115:HIGH:ghsa,CVE-2026-106116:MEDIUM:ghsa,CVE-2026-106118:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-70162:MEDIUM:ghsa,CVE-2026-84008:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-106110:HIGH:ghsa,CVE-2026-106113:HIGH:ghsa,CVE-2026-106114:MEDIUM:ghsa,CVE-2026-106115:HIGH:ghsa,CVE-2026-106116:MEDIUM:ghsa,CVE-2026-106118:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-70162:MEDIUM:ghsa,CVE-2026-84008:HIGH:ghsa,CVE-2024-43485:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-106110:HIGH:ghsa,CVE-2026-106113:HIGH:ghsa,CVE-2026-106114:MEDIUM:ghsa,CVE-2026-106115:HIGH:ghsa,CVE-2026-106116:MEDIUM:ghsa,CVE-2026-106118:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-70162:MEDIUM:ghsa,CVE-2026-84008:HIGH:ghsa,CVE-2023-33170:HIGH:ghsa,CVE-2024-21386:HIGH:ghsa,CVE-2025-24070:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2023-24936:HIGH:ghsa,CVE-2023-29331:HIGH:ghsa,CVE-2023-36799:MEDIUM:ghsa,CVE-2024-38095:HIGH:ghsa,CVE-2026-106110:HIGH:ghsa,CVE-2026-106113:HIGH:ghsa,CVE-2026-106114:MEDIUM:ghsa,CVE-2026-106115:HIGH:ghsa,CVE-2026-106116:MEDIUM:ghsa,CVE-2026-106118:HIGH:ghsa,CVE-2024-21319:MEDIUM:ghsa,CVE-2026-70162:MEDIUM:ghsa,CVE-2026-84008:HIGH:ghsa",
     "eligible": true,
@@ -1921,136 +1918,6 @@
         "fixed_version": "10.0.13, 11.0.0-rc.2, 8.0.2, 9.0.21",
         "severity": "HIGH",
         "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119371",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119371",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119372",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119372",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119373",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119373",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119374",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119374",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119375",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119375",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119376",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119376",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119377",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119377",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "LOW",
-        "severity_source": "nvd"
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119378",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119378",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119379",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119379",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119591",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119591",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/sonarr@sha256:c36c8bb62f8d935799f49302abe37d5837471db2b0905703cd0eae548fb3a2cf (alpine 3.24.4)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
       }
     ],
     "final": [
@@ -2940,18 +2807,7 @@
       }
     ],
     "summary": {
-      "resolved": [
-        "CVE-2026-119371",
-        "CVE-2026-119372",
-        "CVE-2026-119373",
-        "CVE-2026-119374",
-        "CVE-2026-119375",
-        "CVE-2026-119376",
-        "CVE-2026-119377",
-        "CVE-2026-119378",
-        "CVE-2026-119379",
-        "CVE-2026-119591"
-      ],
+      "resolved": [],
       "remaining": [
         "CVE-2023-24936",
         "CVE-2023-29331",
@@ -2976,22 +2832,7 @@
     }
   },
   "packages": {
-    "changes": [
-      {
-        "ecosystem": "alpine",
-        "name": "sqlite-libs",
-        "change": "upgraded",
-        "before": "3.53.4-r0",
-        "after": "3.54.1-r0"
-      },
-      {
-        "ecosystem": "alpine",
-        "name": "xz-libs",
-        "change": "upgraded",
-        "before": "5.8.4-r0",
-        "after": "5.8.5-r0"
-      }
-    ],
+    "changes": [],
     "downgrades": [],
     "downgrade_blocked": false
   },
@@ -3019,15 +2860,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-09T17:24:25Z",
-      "finished_at": "2026-12-09T17:24:33Z",
-      "duration_seconds": 8.7
+      "started_at": "2026-12-12T13:03:46Z",
+      "finished_at": "2026-12-12T13:03:58Z",
+      "duration_seconds": 11.9
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000023315",
+    "runner": "GitHub Actions 1000024040",
     "baseline": {
       "entrypoint": [
         "/init"
@@ -3052,34 +2893,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-09T17:26:09Z",
+  "promoted_at": "2026-12-12T13:05:14Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "48c8b31767187a692ae9b3659f49381d6dffb1b202fb50f8f565fd2b67e4c446",
-      "attachment_sha256": "0e46d782cb7b6afc97ec003348a55aa51e67a2f472a21fd7e645b5852352213f",
+      "bundle_sha256": "eac6814a499f5daf2d832143074a8a362a7ba4d863c4373132aad479b065168c",
+      "attachment_sha256": "e761c6fe297a4ae7efbeb6efba92c9a4c8e64cfb23533cb2647e33c90f955cf5",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "c227846a5a28911268fb12a2176ab10d25bd123dd3404f16fe477581f81bc4d7",
-      "bundle_sha256": "87620dd68951c03f647351d92ea41a3193e67212adf6b17e95345f67f8f67614",
-      "attachment_sha256": "bcb2a346bf201360a0f30ebcdff63e2804140413a886a4c0ef0c2b9cb2a9ddaa"
+      "predicate_sha256": "c89a46400de9c90e4e4db45e76bed6cbbd8aed8419d2a2abc776eacf0f0775ba",
+      "bundle_sha256": "0f67a93470b8ffd7e773f5baf895c84ec5dcc5c2e84f5f3e3c62e9a9d7cc9428",
+      "attachment_sha256": "1c64954b2659c16f9d791992ad1a20e2c7124d215b43e09dad99230522c880b1"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "1p7mBf0egRP2H96f5G53fsxPUD6WKIqwazugRRv5jXI=",
+        "inclusion_root_hash": "qBzfLXvK++tJGzmPio1CkgUBCziJywwbed0rZWewaGI=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4313163187,
-        "signed_entry_timestamp": "MEQCIBmgSiroVqdydrOJAIe3V/nAUMveh+jPEnai5d9PJI9QAiAWCGFMNmixqWY+qM896ks8O0WXIDHqlJBmi/+fwS4znQ=="
+        "log_index": 4370524823,
+        "signed_entry_timestamp": "MEYCIQD7elWMMdttT1PYOnaGZlyUDo/RU8L9OcsNFVnTVs+d+wIhAITjMrSpQ5EqKxks1R3BAs3WnPnathtVmUzjy2u4pd7l"
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "LJ24LNkL9sovO46i4X/QO+TrJ1RfjNPkzmUXHqnDO8w=",
+        "inclusion_root_hash": "+oOrkfWRaPV4oTinlTu+Nw22ZL6mO117nKU0+b0ZAPE=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4313163921,
-        "signed_entry_timestamp": "MEUCIBDqmWUWnOaRWan/y+wQHfB477bsNbrXfIuBgc95y278AiEAqm6S/eRU6VQ+OWJEEbtsqZ6yqM6uWo4ijjSm7nOvFBE="
+        "log_index": 4370524986,
+        "signed_entry_timestamp": "MEQCIH0zUgBMz7NF07DaNWIJYKEPcrWOIB2iqCePwAkyJ4OOAiAZZS34Kq3dKiYz29ZTiqcrtitKhZP7z0Qw8bSz5CLokA=="
       }
     },
     "tools": {
