@@ -12,14 +12,14 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/pihole",
-    "tag": "2026.11.0-bocklabs.5",
-    "digest": "sha256:6feaba41d0061745eb71c1bdd95aa8c86d2128d8fe8d7b391961b42d6808b2f6",
+    "tag": "2026.11.0-bocklabs.6",
+    "digest": "sha256:9263df1a943b86977079942b080b5a2666309073dd21890ad0b2c93a31af7f30",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/46754499367",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/49824761717",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,20 +28,20 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:78646de50bbdb79319ac6c4fbea289a5df30d3b2bc6822c8c1d0f2738d8c4517"
+    "skopeo_image_digest": "sha256:5056955b2b56eadbbbb62d7adda813926e4060ccaabfca033c91e8d419097ca2"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:c7252ce57227d0b66c9acf8fb3136cdd8429b0f6e8a5d34f38632654f9fa376e",
-      "updated_at": "2026-12-01 19:01:25.410722442 +0000 UTC"
+      "check_bundle_digest": "sha256:30c764d5b589465654dd430f4ae5fc402b037c92a54172eb0e396d60e55043d3",
+      "updated_at": "2026-12-15 19:06:38.998832223 +0000 UTC"
     },
-    "full_report_sha256": "b42f9902970f51d99b5f608de5deb311846cd758483b759a03246391f6fba2b0",
-    "copa_report_sha256": "8d7c36258b1fde3978ad824ba4e140c8a6564cbc58392504f58a0ba215b5d7a4",
-    "decision_sha256": "37334e256855dbb38d1362bc8768008dfe5f0f799b3f7043fca4ce8c4e018e39",
+    "full_report_sha256": "7d1761ac6ef0145c1836e3d930a8a43b63a3e11684dcb573d022f0401996a210",
+    "copa_report_sha256": "dd440f628fe10b1f17d34b75c037ef9f1edb299eb1978ea510412097d852298a",
+    "decision_sha256": "67fcc166f2ea4b49c44c8567aac161138686bfa8b177fbf8781b116c351d25fc",
     "reports": {
-      "before_sha256": "f037a4403be0ddd2c777f73bb01f412ea99a2e898d54e371298a5027405c7abb",
-      "final_sha256": "b42f9902970f51d99b5f608de5deb311846cd758483b759a03246391f6fba2b0",
-      "fixable_sha256": "8d7c36258b1fde3978ad824ba4e140c8a6564cbc58392504f58a0ba215b5d7a4"
+      "before_sha256": "350f7021377cee677d844173e8e012e7b4a1632ef0cd58ed5016785b352f0d6f",
+      "final_sha256": "7d1761ac6ef0145c1836e3d930a8a43b63a3e11684dcb573d022f0401996a210",
+      "fixable_sha256": "dd440f628fe10b1f17d34b75c037ef9f1edb299eb1978ea510412097d852298a"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
-        "fetched_at": "2026-12-01T22:04:17Z",
-        "catalogVersion": "2026.11.30",
-        "dateReleased": "2026-11-30T19:44:39.2733Z"
+        "sha256": "fcc812c1421b90122420d51b05cb6229d1a87cd6f4ca3123b594a1816a66deb0",
+        "fetched_at": "2026-12-16T14:58:09Z",
+        "catalogVersion": "2026.12.15",
+        "dateReleased": "2026-12-15T17:48:53.3599Z"
       }
     },
     "acceptance": null,
@@ -73,7 +73,7 @@
       "limitation": null
     },
     "remediation": {
-      "need_sha256": "50ce7ffd3f18a1496fe0321ab9aee776171ab87e332097153dc8235443563d43"
+      "need_sha256": "3b200967ede17a867167a41f6ce09b2f128f48cbe3eb2425a2d69bfa4fb4e989"
     },
     "supersedes": {
       "higher_upstream": false,
@@ -95,7 +95,7 @@
         "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r32",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -108,6 +108,97 @@
         "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r32",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|krb5-libs|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "krb5-libs",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "1.22.3-r0",
+        "fixed_version": "1.22.4-r0",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|krb5-libs|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "krb5-libs",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "1.22.3-r0",
+        "fixed_version": "1.22.4-r0",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|krb5-libs|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "krb5-libs",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "1.22.3-r0",
+        "fixed_version": "1.22.4-r0",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|krb5-libs|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "krb5-libs",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "1.22.3-r0",
+        "fixed_version": "1.22.4-r0",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|krb5-libs|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "krb5-libs",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "1.22.3-r0",
+        "fixed_version": "1.22.4-r0",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|krb5-libs|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "krb5-libs",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "1.22.3-r0",
+        "fixed_version": "1.22.4-r0",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|krb5-libs|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "krb5-libs",
+        "cve": "CVE-2026-144716",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "1.22.3-r0",
+        "fixed_version": "1.22.4-r0",
         "severity": "UNKNOWN",
         "severity_source": ""
       },
@@ -125,6 +216,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-107494",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-107494",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libcrypto3|CVE-2026-107496",
         "platform": "linux/amd64",
         "package": "libcrypto3",
@@ -134,6 +238,32 @@
         "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-120666",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-120666",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-121482",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-121482",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
         "severity": "MEDIUM",
         "severity_source": ""
       },
@@ -148,6 +278,32 @@
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r2",
         "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-84785",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-84785",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-84786",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-84786",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -255,6 +411,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libssl3|CVE-2026-107494",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-107494",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libssl3|CVE-2026-107496",
         "platform": "linux/amd64",
         "package": "libssl3",
@@ -264,6 +433,32 @@
         "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libssl3|CVE-2026-120666",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-120666",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libssl3|CVE-2026-121482",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-121482",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
         "severity": "MEDIUM",
         "severity_source": ""
       },
@@ -278,6 +473,32 @@
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r2",
         "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libssl3|CVE-2026-84785",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-84785",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libssl3|CVE-2026-84786",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-84786",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
+        "installed_version": "3.5.9-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -511,7 +732,7 @@
         "target": "pihole/pihole@sha256:52762e1620160b1e8cb3e12c585d0d0b0df901395c2bad6b514db379e526a9fb (alpine 3.24.3)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r32",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -535,15 +756,27 @@
         "CVE-2026-0990",
         "CVE-2026-0992",
         "CVE-2026-107493",
+        "CVE-2026-107494",
         "CVE-2026-107496",
         "CVE-2026-11979",
+        "CVE-2026-120666",
+        "CVE-2026-121482",
         "CVE-2026-124317",
         "CVE-2026-124709",
         "CVE-2026-128241",
+        "CVE-2026-131917",
+        "CVE-2026-131918",
         "CVE-2026-134703",
+        "CVE-2026-137717",
+        "CVE-2026-138338",
         "CVE-2026-140044",
+        "CVE-2026-144713",
+        "CVE-2026-144714",
+        "CVE-2026-144716",
         "CVE-2026-1757",
         "CVE-2026-4738",
+        "CVE-2026-84785",
+        "CVE-2026-84786",
         "CVE-2026-86137",
         "CVE-2026-86138",
         "CVE-2026-86139",
@@ -576,14 +809,14 @@
         "name": "apk-tools",
         "change": "upgraded",
         "before": "3.0.8-r0",
-        "after": "3.0.11-r0"
+        "after": "3.0.12-r0"
       },
       {
         "ecosystem": "alpine",
         "name": "apk-tools-bash-completion",
         "change": "added",
         "before": null,
-        "after": "3.0.11-r0"
+        "after": "3.0.12-r0"
       },
       {
         "ecosystem": "alpine",
@@ -601,10 +834,17 @@
       },
       {
         "ecosystem": "alpine",
+        "name": "krb5-libs",
+        "change": "upgraded",
+        "before": "1.22.3-r0",
+        "after": "1.22.4-r0"
+      },
+      {
+        "ecosystem": "alpine",
         "name": "libapk",
         "change": "upgraded",
         "before": "3.0.8-r0",
-        "after": "3.0.11-r0"
+        "after": "3.0.12-r0"
       },
       {
         "ecosystem": "alpine",
@@ -650,6 +890,13 @@
       },
       {
         "ecosystem": "alpine",
+        "name": "xz-libs",
+        "change": "upgraded",
+        "before": "5.8.4-r0",
+        "after": "5.8.5-r0"
+      },
+      {
+        "ecosystem": "alpine",
         "name": "zlib",
         "change": "upgraded",
         "before": "1.3.2-r1",
@@ -685,15 +932,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-01T21:59:17Z",
-      "finished_at": "2026-12-01T22:04:17Z",
-      "duration_seconds": 300.1
+      "started_at": "2026-12-16T14:53:09Z",
+      "finished_at": "2026-12-16T14:58:09Z",
+      "duration_seconds": 300.2
     },
     "health": {
       "defined": true,
       "final_status": "healthy"
     },
-    "runner": "GitHub Actions 1000021644",
+    "runner": "GitHub Actions 1000024613",
     "baseline": {
       "entrypoint": [
         "start.sh"
@@ -706,34 +953,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-01T22:05:41Z",
+  "promoted_at": "2026-12-16T14:59:29Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "83fc283430ecd29a58c1b53047eb23d4442a1425ab0a0f6dd7314319cfc13914",
-      "attachment_sha256": "321438a72f498982b3a1bde30624679d9dca113e9af94dfed2ceefe8eca397ad",
+      "bundle_sha256": "fd0ca13ecb44814e10e2b783842bdefb1e739302e464c6641a747db73c11183c",
+      "attachment_sha256": "56a910c30185142b56d2d71b9c6e0356f5de9295ad717817e6134045027db881",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "26144b7d28a63c4a2af8c8807c19bd4f97b5b3c4ebfee556dd3b4abc33b0bd6d",
-      "bundle_sha256": "6f3f9de784f0e6f50cbb6007582506865313473b981f9c2af68395b4a74822ee",
-      "attachment_sha256": "0ae27502e3d686ed59df0b3421d83cd4399351aaf44968cc2c77c8e79b88174e"
+      "predicate_sha256": "9912a5c928195c37fc4d73f58445e1ebea23fff7dd5f6a1f15d6c7c9e62aa10d",
+      "bundle_sha256": "4cea2451ac3492d8565f00d330573c9aa4fdc2f51c4d6fb626db46b83e321cc4",
+      "attachment_sha256": "0b4b39e9b40179f4d515908ee9c65365b6bba7ea1971ee67c39b2e97dad684d6"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "PG8yAC4febLJyTzyvb8kBEcDHb5waYuOQxiEP/vhUFE=",
+        "inclusion_root_hash": "XGV7oKrb7+61g2nlQYU45062A2gehIcjuqHUSwUA5iw=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4204336903,
-        "signed_entry_timestamp": "MEUCID11aB9B76DU/dmbbjIlwkfW7P5NSYbI/YxwJNCalzk2AiEA39lpTEEj1n7pArcbAIrO3ka5sUe2bWB7vWq3GHmlm+o="
+        "log_index": 4437287711,
+        "signed_entry_timestamp": "MEQCIAjBwgHay76glNufMmJ8DQl09H0lTqJaqkQdfx4pItc6AiAd1Kwk74MJ5sUhOeoCEjPZjWV0jwbmk1nsT6SIL5l5iw=="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "kA/3b++MazSf1AwvfRErojT7xi/jgcSfW6qDRfWcIqY=",
+        "inclusion_root_hash": "Ovz1Kdlbx08qxDXsvUvaP1CbJ+AB85KU/TMqLzvmsN0=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4204337020,
-        "signed_entry_timestamp": "MEUCIQDwWGjmgOpN5et8ai6B18WtxmAy4tFMsgCPlnxqwyP/kwIgYxpFJ0BTtZMGTW6lq+LhHDarJIAAb7xIlXj2tR0aedw="
+        "log_index": 4437291422,
+        "signed_entry_timestamp": "MEUCIQDvfbPH/jTuHPio7YX4M6TBDGTxV315vvY+WZ6VtjO7CwIgUcugwn0CZY2FNmvAxb2EobAjBOaOr3C0/TsTMkyhuw0="
       }
     },
     "tools": {
