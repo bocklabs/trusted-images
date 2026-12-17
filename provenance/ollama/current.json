@@ -3,23 +3,23 @@
   "app": "ollama",
   "upstream": {
     "ref": "docker.io/ollama/ollama",
-    "tag": "0.40.22",
-    "digest": "sha256:d7edb5650ebf7affccf385e66c64dd65c73bb4d49b8d56f9d1250f5873ffcc06",
-    "index_digest": "sha256:d7edb5650ebf7affccf385e66c64dd65c73bb4d49b8d56f9d1250f5873ffcc06",
+    "tag": "0.40.23",
+    "digest": "sha256:fd07cd63f1f4bd2243d7d85d1b1b0ab89404ce29f21ad87128bf5e75426c93d8",
+    "index_digest": "sha256:fd07cd63f1f4bd2243d7d85d1b1b0ab89404ce29f21ad87128bf5e75426c93d8",
     "media_type": "application/vnd.oci.image.index.v1+json",
     "selected_platform": "linux/amd64",
-    "selected_child_digest": "sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd"
+    "selected_child_digest": "sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13"
   },
   "internal": {
     "package": "ghcr.io/bocklabs/ollama",
-    "tag": "0.40.22-bocklabs.1",
-    "digest": "sha256:f5c683014a2017be7a763f0d7c6fb09eb5e30d746dbf28c8339637de0e7ea9ad",
+    "tag": "0.40.23-bocklabs.1",
+    "digest": "sha256:fe15353ec873d6b57f5499c5756305fd2f8cccbbfefffd0b0bd18542a2db9382",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/48870631310",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/49959626121",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,24 +28,24 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:c5902f010284019d678d13c2b2b191a001681667702d27b2a26cd0413457992d"
+    "skopeo_image_digest": "sha256:5056955b2b56eadbbbb62d7adda813926e4060ccaabfca033c91e8d419097ca2"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:53e92d8707fc784a59c5025725cc5e857dc7b802c6174966d011f905c4508d45",
-      "updated_at": "2026-12-11 01:20:18.653126441 +0000 UTC"
+      "check_bundle_digest": "sha256:78dd52d7ff0328859c4d9b6be919451ec0dd8b9987d7c11cab99a836606016ff",
+      "updated_at": "2026-12-17 01:08:52.705384824 +0000 UTC"
     },
-    "full_report_sha256": "f39528f80bd2848284dfff97b5cbfea5981a96bbbba8ad6ec124180d753bd2bb",
-    "copa_report_sha256": "723b465930d2cedef81314f4c74e9be8b6068177a8bd6d8d187660026c2dbb21",
-    "decision_sha256": "12233f3ee65d0ac5fba145e47914fa423a3d7308d1a0c9e0ca6fafbe3a4ec0d2",
+    "full_report_sha256": "4c340e2b46bc5a6676955bec0c7cd9252faece9a9c533896556bd939b40913b6",
+    "copa_report_sha256": "6ed887e7a2b7c4f972a8c6e42be3442b6177896aa5d9781fd7610c8c98ab2eff",
+    "decision_sha256": "f890a05101c79a1df54a65387e722f35131543150f0e3c35a066a074556c6998",
     "reports": {
-      "before_sha256": "c35905002ba4097537373ec2fc7566298ce9a88657929bdf10d470ba266b9eac",
-      "final_sha256": "f39528f80bd2848284dfff97b5cbfea5981a96bbbba8ad6ec124180d753bd2bb",
-      "fixable_sha256": "723b465930d2cedef81314f4c74e9be8b6068177a8bd6d8d187660026c2dbb21"
+      "before_sha256": "d9196f96eee0838f8845ec49453934e47da9c9c4259fa00c627d373541f47c40",
+      "final_sha256": "4c340e2b46bc5a6676955bec0c7cd9252faece9a9c533896556bd939b40913b6",
+      "fixable_sha256": "6ed887e7a2b7c4f972a8c6e42be3442b6177896aa5d9781fd7610c8c98ab2eff"
     },
     "secobserve": {
       "product": "trusted-images",
-      "origin": "docker.io/ollama/ollama:0.40.22"
+      "origin": "docker.io/ollama/ollama:0.40.23"
     }
   },
   "policy": {
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
-        "fetched_at": "2026-12-11T20:45:48Z",
-        "catalogVersion": "2026.12.11",
-        "dateReleased": "2026-12-11T20:18:40.5654Z"
+        "sha256": "e0db6314adf0ad784753d9afb371cf848a98ecd849be06aa226b7de25ec86ffa",
+        "fetched_at": "2026-12-17T02:37:57Z",
+        "catalogVersion": "2026.12.16",
+        "dateReleased": "2026-12-16T20:17:57.528Z"
       }
     },
     "acceptance": null,
@@ -76,7 +76,7 @@
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: CVE-2026-102473:MEDIUM:ubuntu,CVE-2026-102474:MEDIUM:ubuntu,CVE-2026-91094:MEDIUM:ubuntu,CVE-2026-102010:MEDIUM:ubuntu,CVE-2026-114690:MEDIUM:ubuntu,CVE-2026-114691:MEDIUM:ubuntu,CVE-2026-115455:MEDIUM:ubuntu,CVE-2026-115456:MEDIUM:ubuntu,CVE-2026-125709:MEDIUM:ubuntu,CVE-2026-105712:LOW:ubuntu,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-121757:MEDIUM:ubuntu,CVE-2026-121757:MEDIUM:ubuntu,CVE-2025-66382:MEDIUM:ubuntu,CVE-2026-102010:MEDIUM:ubuntu,CVE-2026-114690:MEDIUM:ubuntu,CVE-2026-114691:MEDIUM:ubuntu,CVE-2026-115455:MEDIUM:ubuntu,CVE-2026-115456:MEDIUM:ubuntu,CVE-2026-125709:MEDIUM:ubuntu,CVE-2026-102010:MEDIUM:ubuntu,CVE-2026-114690:MEDIUM:ubuntu,CVE-2026-114691:MEDIUM:ubuntu,CVE-2026-115455:MEDIUM:ubuntu,CVE-2026-115456:MEDIUM:ubuntu,CVE-2026-125709:MEDIUM:ubuntu,CVE-2026-127039:MEDIUM:ubuntu,CVE-2026-127040:MEDIUM:ubuntu,CVE-2026-67693:MEDIUM:ubuntu,CVE-2026-88647:MEDIUM:ubuntu,CVE-2026-88648:MEDIUM:ubuntu,CVE-2026-95184:MEDIUM:ubuntu,CVE-2026-95210:MEDIUM:ubuntu,CVE-2026-137326:MEDIUM:ubuntu,CVE-2026-120666:MEDIUM:ubuntu,CVE-2026-121481:MEDIUM:ubuntu,CVE-2026-95690:MEDIUM:ubuntu,CVE-2026-102010:MEDIUM:ubuntu,CVE-2026-114690:MEDIUM:ubuntu,CVE-2026-114691:MEDIUM:ubuntu,CVE-2026-115455:MEDIUM:ubuntu,CVE-2026-115456:MEDIUM:ubuntu,CVE-2026-125709:MEDIUM:ubuntu,CVE-2026-121876:MEDIUM:ubuntu,CVE-2026-40228:LOW:ubuntu,CVE-2026-121876:MEDIUM:ubuntu,CVE-2026-40228:LOW:ubuntu,CVE-2026-137067:MEDIUM:ubuntu,CVE-2026-137068:MEDIUM:ubuntu,CVE-2026-137069:MEDIUM:ubuntu,CVE-2026-137072:MEDIUM:ubuntu,CVE-2026-137073:MEDIUM:ubuntu,CVE-2026-137074:MEDIUM:ubuntu,CVE-2026-137075:MEDIUM:ubuntu,CVE-2026-137082:MEDIUM:ubuntu,CVE-2024-56433:LOW:ubuntu,CVE-2026-120666:MEDIUM:ubuntu,CVE-2026-121481:MEDIUM:ubuntu,CVE-2026-95690:MEDIUM:ubuntu,CVE-2024-56433:LOW:ubuntu,CVE-2026-40558:MEDIUM:ubuntu",
+    "outcome": "eligible with no-fix warnings: CVE-2026-102473:MEDIUM:ubuntu,CVE-2026-102474:MEDIUM:ubuntu,CVE-2026-114690:MEDIUM:ubuntu,CVE-2026-114691:MEDIUM:ubuntu,CVE-2026-115455:MEDIUM:ubuntu,CVE-2026-115456:MEDIUM:ubuntu,CVE-2026-125709:MEDIUM:ubuntu,CVE-2026-105712:LOW:ubuntu,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-121757:MEDIUM:ubuntu,CVE-2026-145112:MEDIUM:ubuntu,CVE-2026-121757:MEDIUM:ubuntu,CVE-2026-145112:MEDIUM:ubuntu,CVE-2025-66382:MEDIUM:ubuntu,CVE-2026-114690:MEDIUM:ubuntu,CVE-2026-114691:MEDIUM:ubuntu,CVE-2026-115455:MEDIUM:ubuntu,CVE-2026-115456:MEDIUM:ubuntu,CVE-2026-125709:MEDIUM:ubuntu,CVE-2026-114690:MEDIUM:ubuntu,CVE-2026-114691:MEDIUM:ubuntu,CVE-2026-115455:MEDIUM:ubuntu,CVE-2026-115456:MEDIUM:ubuntu,CVE-2026-125709:MEDIUM:ubuntu,CVE-2026-127039:MEDIUM:ubuntu,CVE-2026-127040:MEDIUM:ubuntu,CVE-2026-67693:MEDIUM:ubuntu,CVE-2026-88647:MEDIUM:ubuntu,CVE-2026-88648:MEDIUM:ubuntu,CVE-2026-95184:MEDIUM:ubuntu,CVE-2026-95210:MEDIUM:ubuntu,CVE-2026-137326:MEDIUM:ubuntu,CVE-2026-120666:MEDIUM:ubuntu,CVE-2026-121481:MEDIUM:ubuntu,CVE-2026-95690:MEDIUM:ubuntu,CVE-2026-114690:MEDIUM:ubuntu,CVE-2026-114691:MEDIUM:ubuntu,CVE-2026-115455:MEDIUM:ubuntu,CVE-2026-115456:MEDIUM:ubuntu,CVE-2026-125709:MEDIUM:ubuntu,CVE-2026-121876:MEDIUM:ubuntu,CVE-2026-40228:LOW:ubuntu,CVE-2026-121876:MEDIUM:ubuntu,CVE-2026-40228:LOW:ubuntu,CVE-2026-137067:MEDIUM:ubuntu,CVE-2026-137068:MEDIUM:ubuntu,CVE-2026-137069:MEDIUM:ubuntu,CVE-2026-137072:MEDIUM:ubuntu,CVE-2026-137073:MEDIUM:ubuntu,CVE-2026-137074:MEDIUM:ubuntu,CVE-2026-137075:MEDIUM:ubuntu,CVE-2026-137082:MEDIUM:ubuntu,CVE-2024-56433:LOW:ubuntu,CVE-2026-150246:HIGH:ubuntu,CVE-2026-120666:MEDIUM:ubuntu,CVE-2026-121481:MEDIUM:ubuntu,CVE-2026-95690:MEDIUM:ubuntu,CVE-2024-56433:LOW:ubuntu,CVE-2026-150246:HIGH:ubuntu",
     "eligible": true,
     "warnings": [
       {
@@ -109,34 +109,6 @@
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|dpkg|CVE-2026-91094",
-        "platform": "linux/amd64",
-        "package": "dpkg",
-        "cve": "CVE-2026-91094",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "1.22.6ubuntu6.6",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|gcc-14-base|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "gcc-14-base",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.2",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "kind": "no-fix",
         "identity": "linux/amd64|gcc-14-base|CVE-2026-114690",
         "platform": "linux/amd64",
         "package": "gcc-14-base",
@@ -230,7 +202,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -244,7 +216,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -258,7 +230,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -272,7 +244,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -286,7 +258,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -300,21 +272,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Follama:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/bin/ollama",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -328,7 +286,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -337,6 +295,20 @@
         "platform": "linux/amd64",
         "package": "libc-bin",
         "cve": "CVE-2026-121757",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "target": "candidate-final.tar (ubuntu 24.04)",
+        "installed_version": "2.39-0ubuntu8.13",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": "ubuntu"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libc-bin|CVE-2026-145112",
+        "platform": "linux/amd64",
+        "package": "libc-bin",
+        "cve": "CVE-2026-145112",
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
@@ -361,6 +333,20 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|libc6|CVE-2026-145112",
+        "platform": "linux/amd64",
+        "package": "libc6",
+        "cve": "CVE-2026-145112",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "target": "candidate-final.tar (ubuntu 24.04)",
+        "installed_version": "2.39-0ubuntu8.13",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": "ubuntu"
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|libexpat1|CVE-2025-66382",
         "platform": "linux/amd64",
         "package": "libexpat1",
@@ -369,20 +355,6 @@
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
         "installed_version": "2.6.1-2ubuntu0.9",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|libgcc-s1|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "libgcc-s1",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -449,20 +421,6 @@
         "platform": "linux/amd64",
         "package": "libgcc-s1",
         "cve": "CVE-2026-125709",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.2",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|libgfortran5|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "libgfortran5",
-        "cve": "CVE-2026-102010",
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
@@ -691,20 +649,6 @@
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
         "installed_version": "3.0.13-0ubuntu3.18",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|libstdc++6|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "libstdc++6",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -956,9 +900,23 @@
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.4",
         "fixed_version": "",
         "severity": "LOW",
+        "severity_source": "ubuntu"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|login|CVE-2026-150246",
+        "platform": "linux/amd64",
+        "package": "login",
+        "cve": "CVE-2026-150246",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "target": "candidate-final.tar (ubuntu 24.04)",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.4",
+        "fixed_version": "",
+        "severity": "HIGH",
         "severity_source": "ubuntu"
       },
       {
@@ -1012,23 +970,23 @@
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.4",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "ubuntu"
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|perl-base|CVE-2026-40558",
+        "identity": "linux/amd64|passwd|CVE-2026-150246",
         "platform": "linux/amd64",
-        "package": "perl-base",
-        "cve": "CVE-2026-40558",
+        "package": "passwd",
+        "cve": "CVE-2026-150246",
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "5.38.2-3.2ubuntu0.7",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.4",
         "fixed_version": "",
-        "severity": "MEDIUM",
+        "severity": "HIGH",
         "severity_source": "ubuntu"
       }
     ]
@@ -1036,26 +994,13 @@
   "cves": {
     "before": [
       {
-        "identity": "linux/amd64|bsdutils|CVE-2026-76642",
-        "platform": "linux/amd64",
-        "package": "bsdutils",
-        "cve": "CVE-2026-76642",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "1:2.39.3-9ubuntu6.6",
-        "fixed_version": "2.39.3-9ubuntu6.7",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
         "identity": "linux/amd64|dash|CVE-2026-102473",
         "platform": "linux/amd64",
         "package": "dash",
         "cve": "CVE-2026-102473",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "0.5.12-6ubuntu5",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1068,7 +1013,7 @@
         "cve": "CVE-2026-102474",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "0.5.12-6ubuntu5",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1081,22 +1026,9 @@
         "cve": "CVE-2026-91094",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "1.22.6ubuntu6.6",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|gcc-14-base|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "gcc-14-base",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
-        "fixed_version": "",
+        "fixed_version": "1.22.6ubuntu6.7",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
       },
@@ -1107,8 +1039,8 @@
         "cve": "CVE-2026-114690",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1120,8 +1052,8 @@
         "cve": "CVE-2026-114691",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1133,8 +1065,8 @@
         "cve": "CVE-2026-115455",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1146,8 +1078,8 @@
         "cve": "CVE-2026-115456",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1159,8 +1091,8 @@
         "cve": "CVE-2026-125709",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1172,8 +1104,8 @@
         "cve": "CVE-2026-105712",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.4.4-2ubuntu17.6",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "2.4.4-2ubuntu17.7",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "ubuntu"
@@ -1188,7 +1120,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1201,7 +1133,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1214,7 +1146,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1227,7 +1159,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1240,7 +1172,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1253,20 +1185,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Follama:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/bin/ollama",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1279,47 +1198,8 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|libblkid1|CVE-2026-76642",
-        "platform": "linux/amd64",
-        "package": "libblkid1",
-        "cve": "CVE-2026-76642",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39.3-9ubuntu6.6",
-        "fixed_version": "2.39.3-9ubuntu6.7",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc-bin|CVE-2026-100290",
-        "platform": "linux/amd64",
-        "package": "libc-bin",
-        "cve": "CVE-2026-100290",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc-bin|CVE-2026-115819",
-        "platform": "linux/amd64",
-        "package": "libc-bin",
-        "cve": "CVE-2026-115819",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
       },
       {
         "identity": "linux/amd64|libc-bin|CVE-2026-121757",
@@ -1328,87 +1208,22 @@
         "cve": "CVE-2026-121757",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "2.39-0ubuntu8.13",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
       },
       {
-        "identity": "linux/amd64|libc-bin|CVE-2026-121758",
+        "identity": "linux/amd64|libc-bin|CVE-2026-145112",
         "platform": "linux/amd64",
         "package": "libc-bin",
-        "cve": "CVE-2026-121758",
+        "cve": "CVE-2026-145112",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc-bin|CVE-2026-124024",
-        "platform": "linux/amd64",
-        "package": "libc-bin",
-        "cve": "CVE-2026-124024",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc-bin|CVE-2026-126765",
-        "platform": "linux/amd64",
-        "package": "libc-bin",
-        "cve": "CVE-2026-126765",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc-bin|CVE-2026-136270",
-        "platform": "linux/amd64",
-        "package": "libc-bin",
-        "cve": "CVE-2026-136270",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "HIGH",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc6|CVE-2026-100290",
-        "platform": "linux/amd64",
-        "package": "libc6",
-        "cve": "CVE-2026-100290",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc6|CVE-2026-115819",
-        "platform": "linux/amd64",
-        "package": "libc6",
-        "cve": "CVE-2026-115819",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "2.39-0ubuntu8.13",
+        "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
       },
@@ -1419,62 +1234,23 @@
         "cve": "CVE-2026-121757",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "2.39-0ubuntu8.13",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
       },
       {
-        "identity": "linux/amd64|libc6|CVE-2026-121758",
+        "identity": "linux/amd64|libc6|CVE-2026-145112",
         "platform": "linux/amd64",
         "package": "libc6",
-        "cve": "CVE-2026-121758",
+        "cve": "CVE-2026-145112",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "2.39-0ubuntu8.13",
+        "fixed_version": "",
         "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc6|CVE-2026-124024",
-        "platform": "linux/amd64",
-        "package": "libc6",
-        "cve": "CVE-2026-124024",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc6|CVE-2026-126765",
-        "platform": "linux/amd64",
-        "package": "libc6",
-        "cve": "CVE-2026-126765",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libc6|CVE-2026-136270",
-        "platform": "linux/amd64",
-        "package": "libc6",
-        "cve": "CVE-2026-136270",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39-0ubuntu8.12",
-        "fixed_version": "2.39-0ubuntu8.13",
-        "severity": "HIGH",
         "severity_source": "ubuntu"
       },
       {
@@ -1484,21 +1260,8 @@
         "cve": "CVE-2025-66382",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "2.6.1-2ubuntu0.9",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libgcc-s1|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "libgcc-s1",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1510,8 +1273,8 @@
         "cve": "CVE-2026-114690",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1523,8 +1286,8 @@
         "cve": "CVE-2026-114691",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1536,8 +1299,8 @@
         "cve": "CVE-2026-115455",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1549,8 +1312,8 @@
         "cve": "CVE-2026-115456",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1562,21 +1325,8 @@
         "cve": "CVE-2026-125709",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libgfortran5|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "libgfortran5",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1588,8 +1338,8 @@
         "cve": "CVE-2026-114690",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1601,8 +1351,8 @@
         "cve": "CVE-2026-114691",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1614,8 +1364,8 @@
         "cve": "CVE-2026-115455",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1627,8 +1377,8 @@
         "cve": "CVE-2026-115456",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1640,8 +1390,8 @@
         "cve": "CVE-2026-125709",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1653,7 +1403,7 @@
         "cve": "CVE-2026-127039",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.8.3-1.1ubuntu3.6",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1666,7 +1416,7 @@
         "cve": "CVE-2026-127040",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.8.3-1.1ubuntu3.6",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1679,7 +1429,7 @@
         "cve": "CVE-2026-67693",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.8.3-1.1ubuntu3.6",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1692,7 +1442,7 @@
         "cve": "CVE-2026-88647",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.8.3-1.1ubuntu3.6",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1705,7 +1455,7 @@
         "cve": "CVE-2026-88648",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.8.3-1.1ubuntu3.6",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1718,7 +1468,7 @@
         "cve": "CVE-2026-95184",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.8.3-1.1ubuntu3.6",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1731,7 +1481,7 @@
         "cve": "CVE-2026-95210",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.8.3-1.1ubuntu3.6",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1744,35 +1494,9 @@
         "cve": "CVE-2026-137326",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "74.2-1ubuntu3.3",
         "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libmount1|CVE-2026-76642",
-        "platform": "linux/amd64",
-        "package": "libmount1",
-        "cve": "CVE-2026-76642",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39.3-9ubuntu6.6",
-        "fixed_version": "2.39.3-9ubuntu6.7",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libsmartcols1|CVE-2026-76642",
-        "platform": "linux/amd64",
-        "package": "libsmartcols1",
-        "cve": "CVE-2026-76642",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39.3-9ubuntu6.6",
-        "fixed_version": "2.39.3-9ubuntu6.7",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
       },
@@ -1783,7 +1507,7 @@
         "cve": "CVE-2026-120666",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.0.13-0ubuntu3.18",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1796,7 +1520,7 @@
         "cve": "CVE-2026-121481",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.0.13-0ubuntu3.18",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1809,21 +1533,8 @@
         "cve": "CVE-2026-95690",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.0.13-0ubuntu3.18",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libstdc++6|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "libstdc++6",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1835,8 +1546,8 @@
         "cve": "CVE-2026-114690",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1848,8 +1559,8 @@
         "cve": "CVE-2026-114691",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1861,8 +1572,8 @@
         "cve": "CVE-2026-115455",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1874,8 +1585,8 @@
         "cve": "CVE-2026-115456",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1887,8 +1598,8 @@
         "cve": "CVE-2026-125709",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.1",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -1900,7 +1611,7 @@
         "cve": "CVE-2026-121876",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "255.4-1ubuntu8.19",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1913,7 +1624,7 @@
         "cve": "CVE-2026-40228",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "255.4-1ubuntu8.19",
         "fixed_version": "",
         "severity": "LOW",
@@ -1926,7 +1637,7 @@
         "cve": "CVE-2026-121876",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "255.4-1ubuntu8.19",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1939,23 +1650,10 @@
         "cve": "CVE-2026-40228",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "255.4-1ubuntu8.19",
         "fixed_version": "",
         "severity": "LOW",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libuuid1|CVE-2026-76642",
-        "platform": "linux/amd64",
-        "package": "libuuid1",
-        "cve": "CVE-2026-76642",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39.3-9ubuntu6.6",
-        "fixed_version": "2.39.3-9ubuntu6.7",
-        "severity": "MEDIUM",
         "severity_source": "ubuntu"
       },
       {
@@ -1965,7 +1663,7 @@
         "cve": "CVE-2026-137067",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "2.9.14+dfsg-1.3ubuntu3.10",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1978,7 +1676,7 @@
         "cve": "CVE-2026-137068",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "2.9.14+dfsg-1.3ubuntu3.10",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -1991,7 +1689,7 @@
         "cve": "CVE-2026-137069",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "2.9.14+dfsg-1.3ubuntu3.10",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -2004,7 +1702,7 @@
         "cve": "CVE-2026-137072",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "2.9.14+dfsg-1.3ubuntu3.10",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -2017,7 +1715,7 @@
         "cve": "CVE-2026-137073",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "2.9.14+dfsg-1.3ubuntu3.10",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -2030,7 +1728,7 @@
         "cve": "CVE-2026-137074",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "2.9.14+dfsg-1.3ubuntu3.10",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -2043,7 +1741,7 @@
         "cve": "CVE-2026-137075",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "2.9.14+dfsg-1.3ubuntu3.10",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -2056,22 +1754,9 @@
         "cve": "CVE-2026-137082",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "2.9.14+dfsg-1.3ubuntu3.10",
         "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libzstd1|CVE-2026-124851",
-        "platform": "linux/amd64",
-        "package": "libzstd1",
-        "cve": "CVE-2026-124851",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "1.5.5+dfsg2-2build1.1",
-        "fixed_version": "1.5.5+dfsg2-2ubuntu0.1",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
       },
@@ -2082,23 +1767,23 @@
         "cve": "CVE-2024-56433",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "ubuntu"
       },
       {
-        "identity": "linux/amd64|mount|CVE-2026-76642",
+        "identity": "linux/amd64|login|CVE-2026-150246",
         "platform": "linux/amd64",
-        "package": "mount",
-        "cve": "CVE-2026-76642",
+        "package": "login",
+        "cve": "CVE-2026-150246",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39.3-9ubuntu6.6",
-        "fixed_version": "2.39.3-9ubuntu6.7",
-        "severity": "MEDIUM",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
+        "fixed_version": "",
+        "severity": "HIGH",
         "severity_source": "ubuntu"
       },
       {
@@ -2108,7 +1793,7 @@
         "cve": "CVE-2026-120666",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.0.13-0ubuntu3.18",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -2121,7 +1806,7 @@
         "cve": "CVE-2026-121481",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.0.13-0ubuntu3.18",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -2134,7 +1819,7 @@
         "cve": "CVE-2026-95690",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "3.0.13-0ubuntu3.18",
         "fixed_version": "",
         "severity": "MEDIUM",
@@ -2147,10 +1832,36 @@
         "cve": "CVE-2024-56433",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
         "fixed_version": "",
         "severity": "LOW",
+        "severity_source": "ubuntu"
+      },
+      {
+        "identity": "linux/amd64|passwd|CVE-2026-150246",
+        "platform": "linux/amd64",
+        "package": "passwd",
+        "cve": "CVE-2026-150246",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": "ubuntu"
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-148636",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-148636",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
+        "installed_version": "5.38.2-3.2ubuntu0.7",
+        "fixed_version": "5.38.2-3.2ubuntu0.8",
+        "severity": "MEDIUM",
         "severity_source": "ubuntu"
       },
       {
@@ -2160,48 +1871,9 @@
         "cve": "CVE-2026-40558",
         "class": "os-pkgs",
         "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
+        "target": "docker.io/ollama/ollama@sha256:c7ac3df24a7e3ff8a3c96a9c6cfd421767883abd3a6425138b694d921d55bc13 (ubuntu 24.04)",
         "installed_version": "5.38.2-3.2ubuntu0.7",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|tar|CVE-2026-18477",
-        "platform": "linux/amd64",
-        "package": "tar",
-        "cve": "CVE-2026-18477",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "1.35+dfsg-3ubuntu0.4",
-        "fixed_version": "1.35+dfsg-3ubuntu0.5",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|tar|CVE-2026-18508",
-        "platform": "linux/amd64",
-        "package": "tar",
-        "cve": "CVE-2026-18508",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "1.35+dfsg-3ubuntu0.4",
-        "fixed_version": "1.35+dfsg-3ubuntu0.5",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|util-linux|CVE-2026-76642",
-        "platform": "linux/amd64",
-        "package": "util-linux",
-        "cve": "CVE-2026-76642",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "docker.io/ollama/ollama@sha256:427a038b83452dcc780021326c41efad71d50a025602bb2afa61d7551948a3fd (ubuntu 24.04)",
-        "installed_version": "2.39.3-9ubuntu6.6",
-        "fixed_version": "2.39.3-9ubuntu6.7",
+        "fixed_version": "5.38.2-3.2ubuntu0.8~surge1",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
       }
@@ -2234,32 +1906,6 @@
         "severity_source": "ubuntu"
       },
       {
-        "identity": "linux/amd64|dpkg|CVE-2026-91094",
-        "platform": "linux/amd64",
-        "package": "dpkg",
-        "cve": "CVE-2026-91094",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "1.22.6ubuntu6.6",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|gcc-14-base|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "gcc-14-base",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.2",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
         "identity": "linux/amd64|gcc-14-base|CVE-2026-114690",
         "platform": "linux/amd64",
         "package": "gcc-14-base",
@@ -2347,7 +1993,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2360,7 +2006,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2373,7 +2019,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2386,7 +2032,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2399,7 +2045,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2412,20 +2058,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Follama:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/bin/ollama",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2438,7 +2071,7 @@
         "target": "usr/bin/ollama",
         "installed_version": "v1.26.11",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2446,6 +2079,19 @@
         "platform": "linux/amd64",
         "package": "libc-bin",
         "cve": "CVE-2026-121757",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "target": "candidate-final.tar (ubuntu 24.04)",
+        "installed_version": "2.39-0ubuntu8.13",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": "ubuntu"
+      },
+      {
+        "identity": "linux/amd64|libc-bin|CVE-2026-145112",
+        "platform": "linux/amd64",
+        "package": "libc-bin",
+        "cve": "CVE-2026-145112",
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
@@ -2468,6 +2114,19 @@
         "severity_source": "ubuntu"
       },
       {
+        "identity": "linux/amd64|libc6|CVE-2026-145112",
+        "platform": "linux/amd64",
+        "package": "libc6",
+        "cve": "CVE-2026-145112",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "target": "candidate-final.tar (ubuntu 24.04)",
+        "installed_version": "2.39-0ubuntu8.13",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": "ubuntu"
+      },
+      {
         "identity": "linux/amd64|libexpat1|CVE-2025-66382",
         "platform": "linux/amd64",
         "package": "libexpat1",
@@ -2476,19 +2135,6 @@
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
         "installed_version": "2.6.1-2ubuntu0.9",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libgcc-s1|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "libgcc-s1",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -2550,19 +2196,6 @@
         "platform": "linux/amd64",
         "package": "libgcc-s1",
         "cve": "CVE-2026-125709",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.2",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libgfortran5|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "libgfortran5",
-        "cve": "CVE-2026-102010",
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
@@ -2775,19 +2408,6 @@
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
         "installed_version": "3.0.13-0ubuntu3.18",
-        "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": "ubuntu"
-      },
-      {
-        "identity": "linux/amd64|libstdc++6|CVE-2026-102010",
-        "platform": "linux/amd64",
-        "package": "libstdc++6",
-        "cve": "CVE-2026-102010",
-        "class": "os-pkgs",
-        "type": "ubuntu",
-        "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "14.2.0-4ubuntu2~24.04.2",
         "fixed_version": "",
         "severity": "MEDIUM",
         "severity_source": "ubuntu"
@@ -3021,9 +2641,22 @@
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.4",
         "fixed_version": "",
         "severity": "LOW",
+        "severity_source": "ubuntu"
+      },
+      {
+        "identity": "linux/amd64|login|CVE-2026-150246",
+        "platform": "linux/amd64",
+        "package": "login",
+        "cve": "CVE-2026-150246",
+        "class": "os-pkgs",
+        "type": "ubuntu",
+        "target": "candidate-final.tar (ubuntu 24.04)",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.4",
+        "fixed_version": "",
+        "severity": "HIGH",
         "severity_source": "ubuntu"
       },
       {
@@ -3073,42 +2706,34 @@
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "1:4.13+dfsg1-4ubuntu3.2",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.4",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "ubuntu"
       },
       {
-        "identity": "linux/amd64|perl-base|CVE-2026-40558",
+        "identity": "linux/amd64|passwd|CVE-2026-150246",
         "platform": "linux/amd64",
-        "package": "perl-base",
-        "cve": "CVE-2026-40558",
+        "package": "passwd",
+        "cve": "CVE-2026-150246",
         "class": "os-pkgs",
         "type": "ubuntu",
         "target": "candidate-final.tar (ubuntu 24.04)",
-        "installed_version": "5.38.2-3.2ubuntu0.7",
+        "installed_version": "1:4.13+dfsg1-4ubuntu3.4",
         "fixed_version": "",
-        "severity": "MEDIUM",
+        "severity": "HIGH",
         "severity_source": "ubuntu"
       }
     ],
     "summary": {
       "resolved": [
-        "CVE-2026-100290",
-        "CVE-2026-115819",
-        "CVE-2026-121758",
-        "CVE-2026-124024",
-        "CVE-2026-124851",
-        "CVE-2026-126765",
-        "CVE-2026-136270",
-        "CVE-2026-18477",
-        "CVE-2026-18508",
-        "CVE-2026-76642"
+        "CVE-2026-148636",
+        "CVE-2026-40558",
+        "CVE-2026-91094"
       ],
       "remaining": [
         "CVE-2024-56433",
         "CVE-2025-66382",
-        "CVE-2026-102010",
         "CVE-2026-102473",
         "CVE-2026-102474",
         "CVE-2026-105712",
@@ -3132,12 +2757,12 @@
         "CVE-2026-137075",
         "CVE-2026-137082",
         "CVE-2026-137326",
+        "CVE-2026-145112",
+        "CVE-2026-150246",
         "CVE-2026-40228",
-        "CVE-2026-40558",
         "CVE-2026-67693",
         "CVE-2026-88647",
         "CVE-2026-88648",
-        "CVE-2026-91094",
         "CVE-2026-95184",
         "CVE-2026-95210",
         "CVE-2026-95690",
@@ -3145,7 +2770,6 @@
         "CVE-2026-97047",
         "CVE-2026-97048",
         "CVE-2026-97049",
-        "CVE-2026-97050",
         "CVE-2026-97053"
       ],
       "introduced": [],
@@ -3156,115 +2780,31 @@
     "changes": [
       {
         "ecosystem": "ubuntu",
-        "name": "bsdutils",
+        "name": "dpkg",
         "change": "upgraded",
-        "before": "1:2.39.3-9ubuntu6.6",
-        "after": "1:2.39.3-9ubuntu6.7"
+        "before": "1.22.6ubuntu6.6",
+        "after": "1.22.6ubuntu6.7"
       },
       {
         "ecosystem": "ubuntu",
-        "name": "gcc-14-base",
+        "name": "login",
         "change": "upgraded",
-        "before": "14.2.0-4ubuntu2~24.04.1",
-        "after": "14.2.0-4ubuntu2~24.04.2"
+        "before": "1:4.13+dfsg1-4ubuntu3.2",
+        "after": "1:4.13+dfsg1-4ubuntu3.4"
       },
       {
         "ecosystem": "ubuntu",
-        "name": "gpgv",
+        "name": "passwd",
         "change": "upgraded",
-        "before": "2.4.4-2ubuntu17.6",
-        "after": "2.4.4-2ubuntu17.7"
+        "before": "1:4.13+dfsg1-4ubuntu3.2",
+        "after": "1:4.13+dfsg1-4ubuntu3.4"
       },
       {
         "ecosystem": "ubuntu",
-        "name": "libblkid1",
+        "name": "perl-base",
         "change": "upgraded",
-        "before": "2.39.3-9ubuntu6.6",
-        "after": "2.39.3-9ubuntu6.7"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "libc-bin",
-        "change": "upgraded",
-        "before": "2.39-0ubuntu8.12",
-        "after": "2.39-0ubuntu8.13"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "libc6",
-        "change": "upgraded",
-        "before": "2.39-0ubuntu8.12",
-        "after": "2.39-0ubuntu8.13"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "libgcc-s1",
-        "change": "upgraded",
-        "before": "14.2.0-4ubuntu2~24.04.1",
-        "after": "14.2.0-4ubuntu2~24.04.2"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "libgfortran5",
-        "change": "upgraded",
-        "before": "14.2.0-4ubuntu2~24.04.1",
-        "after": "14.2.0-4ubuntu2~24.04.2"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "libmount1",
-        "change": "upgraded",
-        "before": "2.39.3-9ubuntu6.6",
-        "after": "2.39.3-9ubuntu6.7"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "libsmartcols1",
-        "change": "upgraded",
-        "before": "2.39.3-9ubuntu6.6",
-        "after": "2.39.3-9ubuntu6.7"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "libstdc++6",
-        "change": "upgraded",
-        "before": "14.2.0-4ubuntu2~24.04.1",
-        "after": "14.2.0-4ubuntu2~24.04.2"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "libuuid1",
-        "change": "upgraded",
-        "before": "2.39.3-9ubuntu6.6",
-        "after": "2.39.3-9ubuntu6.7"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "libzstd1",
-        "change": "upgraded",
-        "before": "1.5.5+dfsg2-2build1.1",
-        "after": "1.5.5+dfsg2-2ubuntu0.1"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "mount",
-        "change": "upgraded",
-        "before": "2.39.3-9ubuntu6.6",
-        "after": "2.39.3-9ubuntu6.7"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "tar",
-        "change": "upgraded",
-        "before": "1.35+dfsg-3ubuntu0.4",
-        "after": "1.35+dfsg-3ubuntu0.5"
-      },
-      {
-        "ecosystem": "ubuntu",
-        "name": "util-linux",
-        "change": "upgraded",
-        "before": "2.39.3-9ubuntu6.6",
-        "after": "2.39.3-9ubuntu6.7"
+        "before": "5.38.2-3.2ubuntu0.7",
+        "after": "5.38.2-3.2ubuntu0.8"
       }
     ],
     "downgrades": [],
@@ -3289,15 +2829,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-11T20:45:18Z",
-      "finished_at": "2026-12-11T20:45:48Z",
+      "started_at": "2026-12-17T02:37:27Z",
+      "finished_at": "2026-12-17T02:37:57Z",
       "duration_seconds": 30.1
     },
     "health": {
       "defined": false,
       "final_status": "none-defined"
     },
-    "runner": "GitHub Actions 1000023954",
+    "runner": "GitHub Actions 1000024858",
     "baseline": {
       "entrypoint": [
         "/bin/ollama"
@@ -3314,34 +2854,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-11T20:52:32Z",
+  "promoted_at": "2026-12-17T02:45:04Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "838dc0c29a4c7cb711a5125cb42b1e2099e305068ebe8f0970b6af52be434c41",
-      "attachment_sha256": "f1e2d1325637b8bf1c72f1a8e6e89fcf21b3c64e05bd67acaa4e9532278d70bb",
+      "bundle_sha256": "691fa0697f1b99a35f273a7181984bad2ea64d38e24ef7f8f5caa1ed3ef1430c",
+      "attachment_sha256": "1aed18a8a4f9e2600dc9f1e4d3d1ffa89fa2fe53b296ab5dc49bb58a1bbb90c3",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "54771f7483b4c868bc8121fc611a527dba58c3f4de4c5864a8b5310ba1b57e98",
-      "bundle_sha256": "d7128434fb65d8ef30b11c08af3238a3b7f77ebf6e4d77434975d3b742df8421",
-      "attachment_sha256": "01550f8457baf907bb2828c2826393c5d599e7628dc1094ed9f36f94c18c2ef1"
+      "predicate_sha256": "bebd913eb975d4d4b570b4a9baaf6024cc6fe79cd971a7dfa48c0446bb003849",
+      "bundle_sha256": "cc703e3a750e9d48ff42f011bb0946674ea2c7b203d658d2d2e6210b477b677f",
+      "attachment_sha256": "4e3822bd941762195e379f92336dd3134269096490669e1f46d6d4ef8b33931a"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "AHx1q0dQY+e+tzj1qXaU2SERe9FKHwmeBtbbs2sJ6Ts=",
+        "inclusion_root_hash": "T1LYH1+iLJYwlqYnYgB5InOfCjqdZtgtkQpDcTx06AQ=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4353145486,
-        "signed_entry_timestamp": "MEUCIDC5aNSWNxguAFyz2ht3jI+APTKNXUjbe9BngoFOcvhmAiEAr0gN/yTyoDKaaET3cx7AM1XCK1JqRiXj3ldfbtA6EnQ="
+        "log_index": 4444555466,
+        "signed_entry_timestamp": "MEUCICltoBNbEviMa4btKmkyxcf2Ze1BVu/vxgD81wijP9KlAiEAqVB9mMP62T1FWIcx/S/acuHhJ4JxqwMjRE1VhPcHl9o="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "J1enWyy+48t9tQjGbwUW7bGEVE9BOzJEQmoYSenmEAo=",
+        "inclusion_root_hash": "HcMJ6wdSxolFlNeKrltJVlAImYP97N50mR/1s4mScQ0=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4353147172,
-        "signed_entry_timestamp": "MEUCIDGpVS/nmAApw+LpWknpwD7c3UuiZDmtCZeIZ5Fy7dCRAiEA2mqsC+BfI8KCcqupMhOqsz94BScV4ezSrX1CHOUacsk="
+        "log_index": 4444556137,
+        "signed_entry_timestamp": "MEQCIH/w6LNsdTxDN24zNKuqu9nay67CHdEYbmkwsK6eXQMfAiAQ8Ykn50yTbP6pF6XsI4wNoqSg4L57S5cS0c4kcnfISw=="
       }
     },
     "tools": {
