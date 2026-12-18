@@ -12,14 +12,14 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/grafana",
-    "tag": "13.4.0-bocklabs.1",
-    "digest": "sha256:dcde9d440edff9212ae5f9d7e02c28e3a19e1b35415e707fe48e917c2172ff60",
+    "tag": "13.4.0-bocklabs.2",
+    "digest": "sha256:0db2e5e072e7edc9163adb311e3b26baed0f1e5a48f5b61fea96dc6aa136f850",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/48366820587",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/50271878411",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,20 +28,20 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:6bf19d1338db4333162b89ea3506e9a58d6bc5da7a0528cbbf3191d580626e0b"
+    "skopeo_image_digest": "sha256:467edb06cc8e897bd29d5ea3e8b2bba214b7e78d55c117845b9056c5210b51fd"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:a73ca179985c419d5fba02577ef7f3402a57e8ba6bea99eba89dd395e219d405",
-      "updated_at": "2026-12-09 13:20:02.076774632 +0000 UTC"
+      "check_bundle_digest": "sha256:e25814b3c9f0dc4a33f37e7f5dc1d29745aa5bf526c49222e6378a532bcac393",
+      "updated_at": "2026-12-18 07:06:25.567752794 +0000 UTC"
     },
-    "full_report_sha256": "e194ccac1c960a443092169a3e3a0cd8cbb4d2953b2f4094f488691f01b27210",
-    "copa_report_sha256": "c6cd2ace9287da1a4155563e0e5c2a86629cb44f8c9e6416378e1ea98119763f",
-    "decision_sha256": "82e49f124f624d77434d172831e12e3eb664c8c613b232984789542896a6a377",
+    "full_report_sha256": "dd1c30dc38750eaa815194bdf9262151129f0a6394ef215ae66416cd584e5c4f",
+    "copa_report_sha256": "c11e7b77fca2ccb04f1ad0e2a0f67b6b38918b71817c6b4ee9849ca56e60304e",
+    "decision_sha256": "46d9ae4a75b85024aa19055d3e57c1aee362b39e6dd29400eecfd4d5e1fa8fb4",
     "reports": {
-      "before_sha256": "e01b353514b76e8f4905a7c488142d9353e9be83ab92a64d953d33a71b43afda",
-      "final_sha256": "e194ccac1c960a443092169a3e3a0cd8cbb4d2953b2f4094f488691f01b27210",
-      "fixable_sha256": "c6cd2ace9287da1a4155563e0e5c2a86629cb44f8c9e6416378e1ea98119763f"
+      "before_sha256": "5502c75eef281e0762ed23ae8dd1ac12117f653b03f523dbc48360f10c0b62da",
+      "final_sha256": "dd1c30dc38750eaa815194bdf9262151129f0a6394ef215ae66416cd584e5c4f",
+      "fixable_sha256": "c11e7b77fca2ccb04f1ad0e2a0f67b6b38918b71817c6b4ee9849ca56e60304e"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "c1fef573f1975107c51d76bd40b5ccfa03f08dce4bedb441267257c929676853",
-        "fetched_at": "2026-12-09T17:55:13Z",
-        "catalogVersion": "2026.12.09",
-        "dateReleased": "2026-12-09T17:20:06.1523Z"
+        "sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
+        "fetched_at": "2026-12-18T10:06:29Z",
+        "catalogVersion": "2026.12.17",
+        "dateReleased": "2026-12-17T20:04:47.4534Z"
       }
     },
     "acceptance": null,
@@ -72,11 +72,14 @@
       "runtime_digest": "sha256:b20772e7b2ec82d94d5350a2e70f9281ce70fc7296d1f839f3f1cc38d605995b",
       "limitation": null
     },
+    "remediation": {
+      "need_sha256": "129925603adad03645a7d358a60200f312fbb697a46c7db1b3b7038ea2d8ee54"
+    },
     "supersedes": {
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-21728:HIGH:ghsa,CVE-2026-28377:HIGH:ghsa,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:,CVE-2026-97054:MEDIUM:",
+    "outcome": "eligible with no-fix warnings: CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-21728:HIGH:ghsa,CVE-2026-28377:HIGH:ghsa,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:",
     "eligible": true,
     "warnings": [
       {
@@ -90,7 +93,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -104,7 +107,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -118,7 +121,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -132,7 +135,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -146,7 +149,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -160,7 +163,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -174,7 +177,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -188,7 +191,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -202,7 +205,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -216,7 +219,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -230,7 +233,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -244,7 +247,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -258,7 +261,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -272,7 +275,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -286,7 +289,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -300,7 +303,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -328,7 +331,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -342,7 +345,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -356,7 +359,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -370,7 +373,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -384,7 +387,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -398,7 +401,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -412,7 +415,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -426,7 +429,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -454,7 +457,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -468,7 +471,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -482,7 +485,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -496,7 +499,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -510,7 +513,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -524,7 +527,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -538,7 +541,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -552,7 +555,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -566,7 +569,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -580,7 +583,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -594,7 +597,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -608,7 +611,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -622,7 +625,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -636,7 +639,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -650,7 +653,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -664,7 +667,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -692,7 +695,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -706,7 +709,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -720,7 +723,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -734,7 +737,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -748,7 +751,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -762,7 +765,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -776,7 +779,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -790,7 +793,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -846,7 +849,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -860,7 +863,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -874,7 +877,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -888,7 +891,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -902,7 +905,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -916,7 +919,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -930,7 +933,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -944,7 +947,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -972,7 +975,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -986,7 +989,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1000,7 +1003,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1014,7 +1017,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1028,7 +1031,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1042,7 +1045,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1056,7 +1059,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1070,7 +1073,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1098,7 +1101,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1112,7 +1115,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1126,7 +1129,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1140,7 +1143,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1154,7 +1157,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1168,7 +1171,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1182,7 +1185,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1196,7 +1199,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1224,7 +1227,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1238,7 +1241,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1252,7 +1255,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1266,7 +1269,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1280,7 +1283,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1294,7 +1297,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1308,7 +1311,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1322,7 +1325,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1350,7 +1353,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1364,7 +1367,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1378,7 +1381,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1392,7 +1395,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1406,7 +1409,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1420,7 +1423,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1434,7 +1437,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1448,7 +1451,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1476,7 +1479,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1490,7 +1493,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1504,7 +1507,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1518,7 +1521,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1532,7 +1535,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1546,7 +1549,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1560,7 +1563,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1574,7 +1577,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1602,7 +1605,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1616,7 +1619,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1630,7 +1633,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1644,7 +1647,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1658,7 +1661,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1672,7 +1675,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1686,7 +1689,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1700,7 +1703,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1742,7 +1745,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1756,7 +1759,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1770,7 +1773,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1784,7 +1787,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1798,7 +1801,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1812,7 +1815,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1826,7 +1829,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1840,7 +1843,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1896,7 +1899,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1910,7 +1913,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1924,7 +1927,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1938,7 +1941,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1952,7 +1955,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1966,7 +1969,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1980,7 +1983,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1994,7 +1997,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2022,7 +2025,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2036,7 +2039,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2050,7 +2053,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2064,7 +2067,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2078,7 +2081,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2092,7 +2095,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2106,7 +2109,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2120,7 +2123,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2142,6 +2145,32 @@
   "cves": {
     "before": [
       {
+        "identity": "linux/amd64|busybox-binsh|CVE-2025-60876",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2025-60876",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r35",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-124747",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-124747",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r35",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|busybox-binsh|CVE-2026-140044",
         "platform": "linux/amd64",
         "package": "busybox-binsh",
@@ -2151,6 +2180,71 @@
         "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r32",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-38753",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-38753",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-38754",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-38754",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r33",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-38755",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-38755",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2025-60876",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2025-60876",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r35",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-124747",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-124747",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r35",
         "severity": "HIGH",
         "severity_source": ""
       },
@@ -2168,6 +2262,45 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|busybox|CVE-2026-38753",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-38753",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-38754",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-38754",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r33",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-38755",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-38755",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r35",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fnet|CVE-2026-97044",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -2177,7 +2310,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2190,7 +2323,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2203,7 +2336,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2216,7 +2349,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2229,7 +2362,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2242,7 +2375,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2255,7 +2388,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2268,7 +2401,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2281,7 +2414,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2294,7 +2427,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2307,7 +2440,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2320,7 +2453,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2333,7 +2466,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2346,7 +2479,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2359,7 +2492,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2372,7 +2505,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2398,7 +2531,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2411,7 +2544,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2424,7 +2557,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2437,7 +2570,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2450,7 +2583,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2463,7 +2596,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2476,7 +2609,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2489,7 +2622,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2515,7 +2648,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2528,7 +2661,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2541,7 +2674,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2554,7 +2687,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2567,7 +2700,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2580,7 +2713,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2593,7 +2726,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2606,7 +2739,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2619,7 +2752,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2632,7 +2765,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2645,7 +2778,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2658,7 +2791,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2671,7 +2804,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2684,7 +2817,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2697,7 +2830,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2710,7 +2843,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2736,7 +2869,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2749,7 +2882,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2762,7 +2895,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2775,7 +2908,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2788,7 +2921,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2801,7 +2934,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2814,7 +2947,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2827,7 +2960,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2879,7 +3012,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2892,7 +3025,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2905,7 +3038,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2918,7 +3051,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2931,7 +3064,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2944,7 +3077,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2957,7 +3090,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2970,7 +3103,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2996,7 +3129,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3009,7 +3142,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3022,7 +3155,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3035,7 +3168,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3048,7 +3181,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3061,7 +3194,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3074,7 +3207,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3087,7 +3220,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3113,7 +3246,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3126,7 +3259,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3139,7 +3272,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3152,7 +3285,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3165,7 +3298,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3178,7 +3311,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3191,7 +3324,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3204,7 +3337,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3230,7 +3363,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3243,7 +3376,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3256,7 +3389,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3269,7 +3402,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3282,7 +3415,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3295,7 +3428,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3308,7 +3441,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3321,7 +3454,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3347,7 +3480,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3360,7 +3493,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3373,7 +3506,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3386,7 +3519,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3399,7 +3532,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3412,7 +3545,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3425,7 +3558,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3438,7 +3571,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3464,7 +3597,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3477,7 +3610,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3490,7 +3623,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3503,7 +3636,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3516,7 +3649,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3529,7 +3662,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3542,7 +3675,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3555,7 +3688,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3581,7 +3714,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3594,7 +3727,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3607,7 +3740,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3620,7 +3753,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3633,7 +3766,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3646,7 +3779,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3659,7 +3792,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3672,7 +3805,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3711,7 +3844,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3724,7 +3857,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3737,7 +3870,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3750,7 +3883,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3763,7 +3896,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3776,7 +3909,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3789,7 +3922,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3802,7 +3935,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3854,7 +3987,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3867,7 +4000,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3880,7 +4013,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3893,7 +4026,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3906,7 +4039,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3919,7 +4052,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3932,7 +4065,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3945,7 +4078,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3971,7 +4104,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3984,7 +4117,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3997,7 +4130,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4010,7 +4143,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4023,7 +4156,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4036,7 +4169,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4049,7 +4182,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4062,7 +4195,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4391,6 +4524,32 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|ssl_client|CVE-2025-60876",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2025-60876",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r35",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-124747",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-124747",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r35",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|ssl_client|CVE-2026-140044",
         "platform": "linux/amd64",
         "package": "ssl_client",
@@ -4401,6 +4560,45 @@
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r32",
         "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-38753",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-38753",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r34",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-38754",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-38754",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r33",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-38755",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-38755",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "installed_version": "1.37.0-r31",
+        "fixed_version": "1.37.0-r35",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -4428,7 +4626,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4441,7 +4639,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4454,7 +4652,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4467,7 +4665,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4480,7 +4678,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4493,7 +4691,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4506,7 +4704,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4519,7 +4717,7 @@
         "target": "usr/share/grafana/bin/grafana",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4532,7 +4730,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4545,7 +4743,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4558,7 +4756,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4571,7 +4769,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4584,7 +4782,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4597,7 +4795,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4610,7 +4808,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4623,7 +4821,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4649,7 +4847,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4662,7 +4860,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4675,7 +4873,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4688,7 +4886,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4701,7 +4899,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4714,7 +4912,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4727,7 +4925,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4740,7 +4938,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4766,7 +4964,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4779,7 +4977,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4792,7 +4990,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4805,7 +5003,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4818,7 +5016,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4831,7 +5029,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4844,7 +5042,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4857,7 +5055,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4870,7 +5068,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4883,7 +5081,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4896,7 +5094,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4909,7 +5107,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4922,7 +5120,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4935,7 +5133,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4948,7 +5146,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4961,7 +5159,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -4987,7 +5185,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5000,7 +5198,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5013,7 +5211,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5026,7 +5224,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5039,7 +5237,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5052,7 +5250,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5065,7 +5263,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5078,7 +5276,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5130,7 +5328,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5143,7 +5341,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5156,7 +5354,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5169,7 +5367,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5182,7 +5380,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5195,7 +5393,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5208,7 +5406,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5221,7 +5419,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5247,7 +5445,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5260,7 +5458,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5273,7 +5471,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5286,7 +5484,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5299,7 +5497,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5312,7 +5510,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5325,7 +5523,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5338,7 +5536,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5364,7 +5562,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5377,7 +5575,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5390,7 +5588,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5403,7 +5601,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5416,7 +5614,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5429,7 +5627,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5442,7 +5640,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5455,7 +5653,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5481,7 +5679,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5494,7 +5692,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5507,7 +5705,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5520,7 +5718,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5533,7 +5731,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5546,7 +5744,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5559,7 +5757,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5572,7 +5770,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5598,7 +5796,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5611,7 +5809,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5624,7 +5822,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5637,7 +5835,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5650,7 +5848,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5663,7 +5861,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5676,7 +5874,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5689,7 +5887,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5715,7 +5913,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5728,7 +5926,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5741,7 +5939,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5754,7 +5952,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5767,7 +5965,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5780,7 +5978,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5793,7 +5991,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5806,7 +6004,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5832,7 +6030,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5845,7 +6043,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5858,7 +6056,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5871,7 +6069,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5884,7 +6082,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5897,7 +6095,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5910,7 +6108,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5923,7 +6121,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5962,7 +6160,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5975,7 +6173,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -5988,7 +6186,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6001,7 +6199,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6014,7 +6212,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6027,7 +6225,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6040,7 +6238,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6053,7 +6251,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6105,7 +6303,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6118,7 +6316,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6131,7 +6329,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6144,7 +6342,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6157,7 +6355,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6170,7 +6368,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6183,7 +6381,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6196,7 +6394,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6222,7 +6420,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6235,7 +6433,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6248,7 +6446,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6261,7 +6459,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6274,7 +6472,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6287,7 +6485,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6300,7 +6498,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6313,7 +6511,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -6332,13 +6530,18 @@
     ],
     "summary": {
       "resolved": [
+        "CVE-2025-60876",
         "CVE-2026-107493",
         "CVE-2026-107494",
         "CVE-2026-107496",
         "CVE-2026-120666",
         "CVE-2026-121482",
         "CVE-2026-124709",
+        "CVE-2026-124747",
         "CVE-2026-140044",
+        "CVE-2026-38753",
+        "CVE-2026-38754",
+        "CVE-2026-38755",
         "CVE-2026-4738",
         "CVE-2026-84785",
         "CVE-2026-84786",
@@ -6371,28 +6574,28 @@
         "name": "apk-tools",
         "change": "upgraded",
         "before": "3.0.9-r0",
-        "after": "3.0.11-r0"
+        "after": "3.0.12-r0"
       },
       {
         "ecosystem": "alpine",
         "name": "busybox",
         "change": "upgraded",
         "before": "1.37.0-r31",
-        "after": "1.37.0-r32"
+        "after": "1.37.0-r35"
       },
       {
         "ecosystem": "alpine",
         "name": "busybox-binsh",
         "change": "upgraded",
         "before": "1.37.0-r31",
-        "after": "1.37.0-r32"
+        "after": "1.37.0-r35"
       },
       {
         "ecosystem": "alpine",
         "name": "libapk",
         "change": "upgraded",
         "before": "3.0.9-r0",
-        "after": "3.0.11-r0"
+        "after": "3.0.12-r0"
       },
       {
         "ecosystem": "alpine",
@@ -6413,7 +6616,7 @@
         "name": "ssl_client",
         "change": "upgraded",
         "before": "1.37.0-r31",
-        "after": "1.37.0-r32"
+        "after": "1.37.0-r35"
       },
       {
         "ecosystem": "alpine",
@@ -6447,15 +6650,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-09T17:55:13Z",
-      "finished_at": "2026-12-09T17:55:13Z",
-      "duration_seconds": 0.5
+      "started_at": "2026-12-18T10:06:29Z",
+      "finished_at": "2026-12-18T10:06:29Z",
+      "duration_seconds": 0.4
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000023408",
+    "runner": "GitHub Actions 1000025088",
     "baseline": {
       "entrypoint": [
         "/run.sh"
@@ -6472,34 +6675,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-09T17:58:57Z",
+  "promoted_at": "2026-12-18T10:08:11Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "21c3da6d744e073c6f1af2ce2aaf6467f8de8af53c332dcc3fbde1da58bf5314",
-      "attachment_sha256": "8199a5fb0a39c1eca65683c66054244d86993270c9f213aed47180df91dbf601",
+      "bundle_sha256": "2228193f485162129817d86bd3f3f02675bca3eb0c459b039672455376d4387b",
+      "attachment_sha256": "a48e3fe2d7ee6625132597188a66ff0e54ab6c5d86d049c06671cf9835006eb9",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "8b777c6ea108e36d62a7ef98c27466861221aa0adf94ad34d364b1cb1329be39",
-      "bundle_sha256": "65003a4ed2317e436b697d5ba14b3f4a388cf8b36544137af657268441a39983",
-      "attachment_sha256": "fe891e12ebbc3f4fce92747b12ffe7e53bc6642308f55957b0392ccd0fe62c80"
+      "predicate_sha256": "fb4c1783d0d852e96deb787bb385916c8e3fec1c14b056af7b5b8e9c0f49a200",
+      "bundle_sha256": "b084725d3c6db5872f2cbfdc98dd58b6fc33dcee73e45ee39fdc461e70ee7ea1",
+      "attachment_sha256": "e6466955a26776336fbc37ea71bc6ed94722ecc0a001983b3e24fff4b033bd3b"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "0GgWfj6UNjOP5ELregNjizMx/oxMhYzKfj9Pxug2fm8=",
+        "inclusion_root_hash": "fSyLxkm1zm99FxNH8bNyWyj+VNfLY3/SdvGimtRY7co=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4313904351,
-        "signed_entry_timestamp": "MEYCIQD8bGBMs++D9yH1VDamn/yVbT0rRtfce6QJ6zyc+vOlaQIhAIOYU49ffai0ptuC1tDj2uD9deCSfTHbSm8tg2FtzFqY"
+        "log_index": 4462990426,
+        "signed_entry_timestamp": "MEYCIQCDnyM4ueR5GIEyFZP9xKUzL51X5qCe4uA6xWpMuGYxvgIhANWnRjYeHu1MUK0RK0//GpOLzaNjPbgYXZKshCAON0Y5"
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "/Dpzya4iEP12leUiRz8o37DiajVZgi7Q9sjFVr7RZ7E=",
+        "inclusion_root_hash": "fgAFwf+HMMNneg5uxwz1TdExpxuK9UO8ZK445kmt7Oc=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4313907534,
-        "signed_entry_timestamp": "MEUCIQDdtnwK/f0andcBVCU4sKc/Q+4Q/SH9ti2VA1muA/4z0AIgElHIYRoo3HNKKktPPk3E8b/KLFP96ACNQritmR7+nb4="
+        "log_index": 4462992176,
+        "signed_entry_timestamp": "MEYCIQDQIneeIaC9bjGVpaO7ry730farpjNbHSVSCtHkN8YCGQIhANwYIMzHh4M3/pl3Es2wVagtzUb0j0eTMH/BV4sX8vRd"
       }
     },
     "tools": {
