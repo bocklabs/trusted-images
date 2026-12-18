@@ -12,14 +12,14 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/gluetun",
-    "tag": "v3.41.3-bocklabs.6",
-    "digest": "sha256:653bb465372afc1a3a99bcedd53da6ead5e25d7a990bcfbe309875fe1ec62008",
+    "tag": "v3.41.3-bocklabs.7",
+    "digest": "sha256:e6340df2e029817ed1e957d909825791dfacbb7c03cda8ee4dda32eaadb8c6e1",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/47650164572",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/50271874590",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,20 +28,20 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:4c137163f3c9b553155b2abef5baa7f0009f7dde2dd05e701826ff50319d8dcb"
+    "skopeo_image_digest": "sha256:467edb06cc8e897bd29d5ea3e8b2bba214b7e78d55c117845b9056c5210b51fd"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:47cb0568794c58ce2cf46ccce038c29cb84b63e1e80c6b2d42afd0663a44fac3",
-      "updated_at": "2026-12-06 07:04:57.280119809 +0000 UTC"
+      "check_bundle_digest": "sha256:e25814b3c9f0dc4a33f37e7f5dc1d29745aa5bf526c49222e6378a532bcac393",
+      "updated_at": "2026-12-18 07:06:25.567752794 +0000 UTC"
     },
-    "full_report_sha256": "4b700ad44b48e0ab6c2a86259b6ae2cd942216c44e9209a57f4c901ca99f3196",
-    "copa_report_sha256": "896609465682dd4c0697d9f4f86b9f91dbfb5a6a13c097b231ed138802dd1d85",
-    "decision_sha256": "6cb980c7341665985d9deb40e64331c4968e920ef2c6f6b7ccd46e05816ca382",
+    "full_report_sha256": "74a9773325283562f65b2df187b5454c3ae87bdac11e0f71f06c28b4687cf2b3",
+    "copa_report_sha256": "f1912987f11b5358c939084940f58151b8ffeaf50bf3cbd6e3f329acbb653437",
+    "decision_sha256": "cc3330053b28719fa1e82781baadea8bd6e991ad4c8ada09e16f13a597f69392",
     "reports": {
-      "before_sha256": "443b99a3b48f544fb7fd84476ec4d8661b8269ad88d13ea2312a7532a9f18dbf",
-      "final_sha256": "4b700ad44b48e0ab6c2a86259b6ae2cd942216c44e9209a57f4c901ca99f3196",
-      "fixable_sha256": "896609465682dd4c0697d9f4f86b9f91dbfb5a6a13c097b231ed138802dd1d85"
+      "before_sha256": "e86611f6c7cc1db4236b000d73866fbba0b43e03327fde3cec8972962316dc50",
+      "final_sha256": "74a9773325283562f65b2df187b5454c3ae87bdac11e0f71f06c28b4687cf2b3",
+      "fixable_sha256": "f1912987f11b5358c939084940f58151b8ffeaf50bf3cbd6e3f329acbb653437"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "ae395f250f83324e35fc64c4622d654a16646d6e0de9db652c7c74efc796d7e6",
-        "fetched_at": "2026-12-06T12:38:15Z",
-        "catalogVersion": "2026.12.04",
-        "dateReleased": "2026-12-04T18:49:17.5459Z"
+        "sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
+        "fetched_at": "2026-12-18T10:04:21Z",
+        "catalogVersion": "2026.12.17",
+        "dateReleased": "2026-12-17T20:04:47.4534Z"
       }
     },
     "acceptance": null,
@@ -73,13 +73,13 @@
       "limitation": null
     },
     "remediation": {
-      "need_sha256": "6a69c7d204b9382ac4d7d0a12edc91b1e15c4548796c7d6c84c4d446c6f1c1c3"
+      "need_sha256": "475a32128a3f749ae0a721abd85d72c2a39eb076046d5320ea199deb0c5d6515"
     },
     "supersedes": {
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: CVE-2026-1229:LOW:ghsa,CVE-2026-63209:HIGH:ghsa,CVE-2026-39827:MEDIUM:,CVE-2026-39828:HIGH:,CVE-2026-39829:HIGH:,CVE-2026-39830:HIGH:,CVE-2026-39831:HIGH:,CVE-2026-39832:HIGH:,CVE-2026-39833:MEDIUM:,CVE-2026-39834:MEDIUM:,CVE-2026-39835:HIGH:,CVE-2026-42508:HIGH:,CVE-2026-46595:HIGH:,CVE-2026-46597:HIGH:,CVE-2026-46598:MEDIUM:,CVE-2026-56854:HIGH:,CVE-2026-56855:MEDIUM:,CVE-2026-78662:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-25680:MEDIUM:,CVE-2026-25681:HIGH:,CVE-2026-27136:HIGH:,CVE-2026-33814:HIGH:nvd,CVE-2026-39821:HIGH:,CVE-2026-42502:MEDIUM:,CVE-2026-42506:MEDIUM:,CVE-2026-46600:HIGH:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-78663:MEDIUM:,CVE-2026-78669:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97045:MEDIUM:,CVE-2026-39824:UNKNOWN:,CVE-2026-56851:HIGH:,CVE-2026-56852:HIGH:,CVE-2026-111943:HIGH:,CVE-2026-33818:HIGH:,CVE-2026-39821:HIGH:,CVE-2026-39822:HIGH:,CVE-2026-42505:MEDIUM:,CVE-2026-56853:HIGH:,CVE-2026-56857:LOW:,CVE-2026-56858:HIGH:,CVE-2026-56859:HIGH:,CVE-2026-56860:HIGH:,CVE-2026-56862:HIGH:,CVE-2026-56866:MEDIUM:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78663:MEDIUM:,CVE-2026-78667:HIGH:,CVE-2026-78669:HIGH:,CVE-2026-94439:MEDIUM:,CVE-2026-94440:MEDIUM:,CVE-2026-94448:MEDIUM:,CVE-2026-97030:MEDIUM:,CVE-2026-97031:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97054:MEDIUM:",
+    "outcome": "eligible with no-fix warnings: CVE-2026-1229:LOW:ghsa,CVE-2026-116591:HIGH:ghsa,CVE-2026-63209:HIGH:ghsa,CVE-2026-39827:MEDIUM:,CVE-2026-39828:HIGH:,CVE-2026-39829:HIGH:,CVE-2026-39830:HIGH:,CVE-2026-39831:HIGH:,CVE-2026-39832:HIGH:,CVE-2026-39833:MEDIUM:,CVE-2026-39834:MEDIUM:,CVE-2026-39835:HIGH:,CVE-2026-42508:HIGH:,CVE-2026-46595:HIGH:,CVE-2026-46597:HIGH:,CVE-2026-46598:MEDIUM:,CVE-2026-56854:HIGH:,CVE-2026-56855:MEDIUM:,CVE-2026-78662:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-25680:MEDIUM:,CVE-2026-25681:HIGH:,CVE-2026-27136:HIGH:,CVE-2026-33814:HIGH:nvd,CVE-2026-39821:HIGH:,CVE-2026-42502:MEDIUM:,CVE-2026-42506:MEDIUM:,CVE-2026-46600:HIGH:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-78663:MEDIUM:,CVE-2026-78669:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97047:HIGH:,CVE-2026-39824:LOW:,CVE-2026-56851:HIGH:,CVE-2026-56852:HIGH:,CVE-2026-111943:HIGH:,CVE-2026-33818:HIGH:,CVE-2026-39821:HIGH:,CVE-2026-39822:HIGH:,CVE-2026-42505:MEDIUM:,CVE-2026-56853:HIGH:,CVE-2026-56857:LOW:,CVE-2026-56858:HIGH:,CVE-2026-56859:HIGH:,CVE-2026-56860:HIGH:,CVE-2026-56862:HIGH:,CVE-2026-56866:MEDIUM:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78663:MEDIUM:,CVE-2026-78667:HIGH:,CVE-2026-78669:HIGH:,CVE-2026-94439:MEDIUM:,CVE-2026-94440:MEDIUM:,CVE-2026-94448:MEDIUM:,CVE-2026-97030:MEDIUM:,CVE-2026-97031:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:",
     "eligible": true,
     "warnings": [
       {
@@ -94,6 +94,20 @@
         "installed_version": "v1.6.1",
         "fixed_version": "1.6.3",
         "severity": "LOW",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:github.com%2Fklauspost%2Fcompress|CVE-2026-116591",
+        "platform": "linux/amd64",
+        "package": "github.com/klauspost/compress",
+        "cve": "CVE-2026-116591",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.18.1",
+        "fixed_version": "1.20.2",
+        "severity": "HIGH",
         "severity_source": "ghsa"
       },
       {
@@ -546,6 +560,20 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fnet|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fnet|CVE-2026-97045",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -560,6 +588,20 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fnet|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fsys|CVE-2026-39824",
         "platform": "linux/amd64",
         "package": "golang.org/x/sys",
@@ -569,7 +611,7 @@
         "target": "gluetun-entrypoint",
         "installed_version": "v0.38.0",
         "fixed_version": "0.44.0",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -920,6 +962,76 @@
         "installed_version": "v1.25.11",
         "fixed_version": "1.26.9, 1.27.2",
         "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97048",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97048",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97049",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97049",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97053",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97053",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -941,6 +1053,32 @@
   "cves": {
     "before": [
       {
+        "identity": "linux/amd64|busybox-binsh|CVE-2025-60876",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2025-60876",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r24",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-124747",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-124747",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r24",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|busybox-binsh|CVE-2026-140044",
         "platform": "linux/amd64",
         "package": "busybox-binsh",
@@ -950,6 +1088,71 @@
         "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
         "installed_version": "1.37.0-r20",
         "fixed_version": "1.37.0-r21",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-38753",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-38753",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r23",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-38754",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-38754",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r22",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-38755",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-38755",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r24",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2025-60876",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2025-60876",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r24",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-124747",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-124747",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r24",
         "severity": "HIGH",
         "severity_source": ""
       },
@@ -967,6 +1170,45 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|busybox|CVE-2026-38753",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-38753",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r23",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-38754",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-38754",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r22",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-38755",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-38755",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r24",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:github.com%2Fcloudflare%2Fcircl|CVE-2026-1229",
         "platform": "linux/amd64",
         "package": "github.com/cloudflare/circl",
@@ -977,6 +1219,19 @@
         "installed_version": "v1.6.1",
         "fixed_version": "1.6.3",
         "severity": "LOW",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:github.com%2Fklauspost%2Fcompress|CVE-2026-116591",
+        "platform": "linux/amd64",
+        "package": "github.com/klauspost/compress",
+        "cve": "CVE-2026-116591",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.18.1",
+        "fixed_version": "1.20.2",
+        "severity": "HIGH",
         "severity_source": "ghsa"
       },
       {
@@ -1396,6 +1651,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fnet|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fnet|CVE-2026-97045",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -1409,6 +1677,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fnet|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fsys|CVE-2026-39824",
         "platform": "linux/amd64",
         "package": "golang.org/x/sys",
@@ -1418,7 +1699,7 @@
         "target": "gluetun-entrypoint",
         "installed_version": "v0.38.0",
         "fixed_version": "0.44.0",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -1744,6 +2025,71 @@
         "installed_version": "v1.25.11",
         "fixed_version": "1.26.9, 1.27.2",
         "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97048",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97048",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97049",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97049",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97053",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97053",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2445,7 +2791,7 @@
         "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
         "installed_version": "2.6.20-r0",
         "fixed_version": "2.6.23-r1",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2592,6 +2938,32 @@
         "severity_source": "nvd"
       },
       {
+        "identity": "linux/amd64|ssl_client|CVE-2025-60876",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2025-60876",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r24",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-124747",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-124747",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r24",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|ssl_client|CVE-2026-140044",
         "platform": "linux/amd64",
         "package": "ssl_client",
@@ -2602,6 +2974,45 @@
         "installed_version": "1.37.0-r20",
         "fixed_version": "1.37.0-r21",
         "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-38753",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-38753",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r23",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-38754",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-38754",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r22",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-38755",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-38755",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "qmcgaw/gluetun@sha256:1baa76576dea1dfbafbd62bb635daf40fd87171f63273c2fdfe630418783011e (alpine 3.22.5)",
+        "installed_version": "1.37.0-r20",
+        "fixed_version": "1.37.0-r24",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2643,6 +3054,19 @@
         "installed_version": "v1.6.1",
         "fixed_version": "1.6.3",
         "severity": "LOW",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:github.com%2Fklauspost%2Fcompress|CVE-2026-116591",
+        "platform": "linux/amd64",
+        "package": "github.com/klauspost/compress",
+        "cve": "CVE-2026-116591",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.18.1",
+        "fixed_version": "1.20.2",
+        "severity": "HIGH",
         "severity_source": "ghsa"
       },
       {
@@ -3062,6 +3486,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fnet|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fnet|CVE-2026-97045",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -3075,6 +3512,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fnet|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:golang.org%2Fx%2Fsys|CVE-2026-39824",
         "platform": "linux/amd64",
         "package": "golang.org/x/sys",
@@ -3084,7 +3534,7 @@
         "target": "gluetun-entrypoint",
         "installed_version": "v0.38.0",
         "fixed_version": "0.44.0",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -3413,6 +3863,71 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97048",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97048",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97049",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97049",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97053",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97053",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "gluetun-entrypoint",
+        "installed_version": "v1.25.11",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:gluetun-entrypoint:stdlib|CVE-2026-97054",
         "platform": "linux/amd64",
         "package": "stdlib",
@@ -3428,6 +3943,7 @@
     ],
     "summary": {
       "resolved": [
+        "CVE-2025-60876",
         "CVE-2026-103111",
         "CVE-2026-107493",
         "CVE-2026-107494",
@@ -3437,6 +3953,7 @@
         "CVE-2026-120666",
         "CVE-2026-121482",
         "CVE-2026-124709",
+        "CVE-2026-124747",
         "CVE-2026-12932",
         "CVE-2026-12996",
         "CVE-2026-13117",
@@ -3447,6 +3964,9 @@
         "CVE-2026-14456",
         "CVE-2026-14457",
         "CVE-2026-18798",
+        "CVE-2026-38753",
+        "CVE-2026-38754",
+        "CVE-2026-38755",
         "CVE-2026-4738",
         "CVE-2026-54874",
         "CVE-2026-63072",
@@ -3475,6 +3995,7 @@
       ],
       "remaining": [
         "CVE-2026-111943",
+        "CVE-2026-116591",
         "CVE-2026-1229",
         "CVE-2026-25680",
         "CVE-2026-25681",
@@ -3526,7 +4047,12 @@
         "CVE-2026-97030",
         "CVE-2026-97031",
         "CVE-2026-97032",
+        "CVE-2026-97044",
         "CVE-2026-97045",
+        "CVE-2026-97047",
+        "CVE-2026-97048",
+        "CVE-2026-97049",
+        "CVE-2026-97053",
         "CVE-2026-97054",
         "GO-2026-5932"
       ],
@@ -3548,21 +4074,21 @@
         "name": "apk-tools",
         "change": "upgraded",
         "before": "2.14.10-r0",
-        "after": "2.14.13-r0"
+        "after": "2.14.14-r0"
       },
       {
         "ecosystem": "alpine",
         "name": "busybox",
         "change": "upgraded",
         "before": "1.37.0-r20",
-        "after": "1.37.0-r21"
+        "after": "1.37.0-r24"
       },
       {
         "ecosystem": "alpine",
         "name": "busybox-binsh",
         "change": "upgraded",
         "before": "1.37.0-r20",
-        "after": "1.37.0-r21"
+        "after": "1.37.0-r24"
       },
       {
         "ecosystem": "alpine",
@@ -3583,7 +4109,7 @@
         "name": "libapk2",
         "change": "upgraded",
         "before": "2.14.10-r0",
-        "after": "2.14.13-r0"
+        "after": "2.14.14-r0"
       },
       {
         "ecosystem": "alpine",
@@ -3632,7 +4158,7 @@
         "name": "ssl_client",
         "change": "upgraded",
         "before": "1.37.0-r20",
-        "after": "1.37.0-r21"
+        "after": "1.37.0-r24"
       },
       {
         "ecosystem": "alpine",
@@ -3680,15 +4206,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-06T12:38:15Z",
-      "finished_at": "2026-12-06T12:38:15Z",
+      "started_at": "2026-12-18T10:04:20Z",
+      "finished_at": "2026-12-18T10:04:21Z",
       "duration_seconds": 0.2
     },
     "health": {
       "defined": true,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000022660",
+    "runner": "GitHub Actions 1000025083",
     "baseline": {
       "entrypoint": [
         "/gluetun-entrypoint"
@@ -3826,34 +4352,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-06T12:39:11Z",
+  "promoted_at": "2026-12-18T10:05:16Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "f790c4506ce448331243d7d1e771fd3b6db63011089de008c88c4d91e9294a23",
-      "attachment_sha256": "7e16b577922e6f5c645c6853696b4ad1faf6fd2a302d007ad96a3e858d96064d",
+      "bundle_sha256": "12bdbc848a1b39540d822fd278b347e160e39d3fc53a42a06e4976db00b1c9cf",
+      "attachment_sha256": "488cefac141aadfa695b86e4b959e01c8867714832c801c681bc921bf5106ea4",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "b676338c3cb4d66e4fa0040444241e453cc86c500445ec7c6072354f763a09cd",
-      "bundle_sha256": "ee81e3b390eb092f2307f51b3bc2ab32d3803021fe96a339ee644c8a535a85d7",
-      "attachment_sha256": "cf753eef796d805db9c606ff00a7cf36c5841072f6e73f8a27a3587a1b592993"
+      "predicate_sha256": "128ced1fa6f6edf175a9857ff23f928103002e312a36bb373262dd6106f9527a",
+      "bundle_sha256": "93264a5adc68c2abfdf1b82399e8584781d5b27402a3fe8d95a6d49bdf76479c",
+      "attachment_sha256": "e058d6494216f8473fa6e3246e9400652d11cbea0133aea112beed00e3c0bcf8"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "cfKigqoa2G856cgUg4f5JBTqPqjbhIR7tZi4Nx2+Uw8=",
+        "inclusion_root_hash": "74Ww4weqzpcOmIHjbGD0kJhXKIP8LMXNOe1zXwBy2bM=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4279730366,
-        "signed_entry_timestamp": "MEQCIGlp+9xcoIWOx6SUnbCVoHRqAn2g9pCIMcKeAQsx8ldMAiAaoM2q+pddi5xN00jXnNobKTEwHQO3pQ0RXxRfQhytKA=="
+        "log_index": 4462959831,
+        "signed_entry_timestamp": "MEUCIQDR60Np4JaqixLOI8d3Ha42MSdhBfjPH2zeEY0ZeM53dAIgAjCXtROL3rNf2qEibUhubTcy9d7hxOw+9TyC3iXBCKE="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "FaZeACs9juxUrDrat1IRcQcP34xy4cdYundFll92mtY=",
+        "inclusion_root_hash": "ZosrNl145wpbu3yiRrUBuv/ppFlNVmx1/j9D0akH5bM=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4279731815,
-        "signed_entry_timestamp": "MEYCIQCxMxxm4h2jnD7D20LXJjgPifE3zXy33vyfB/UmxGkwqQIhAP/nwyGfJZixGVzwNceuN3x+Ztx1yYIjFVR4gqsHyoZp"
+        "log_index": 4462960298,
+        "signed_entry_timestamp": "MEUCIQCzfZD4xnk1XYgHrCFiaS+XZQEf4KSu2NTvSviCOi4jxAIgE7JzubF1GejT9PHnGUcIBK/pW9LA1i/AnuSDZGEG8p4="
       }
     },
     "tools": {
