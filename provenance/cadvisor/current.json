@@ -12,14 +12,14 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/cadvisor",
-    "tag": "v0.55.1-bocklabs.5",
-    "digest": "sha256:d99cba39ee4bf0f897e267a04453acdb327ae2f5b538b7b4d7ee2d67e4a87844",
+    "tag": "v0.55.1-bocklabs.6",
+    "digest": "sha256:ccc91a4870b668a57cebc3319187bfbd00c73af85f9bd229736c2f57319328c0",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/46754398477",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/50271843004",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,20 +28,20 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:78646de50bbdb79319ac6c4fbea289a5df30d3b2bc6822c8c1d0f2738d8c4517"
+    "skopeo_image_digest": "sha256:467edb06cc8e897bd29d5ea3e8b2bba214b7e78d55c117845b9056c5210b51fd"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:c7252ce57227d0b66c9acf8fb3136cdd8429b0f6e8a5d34f38632654f9fa376e",
-      "updated_at": "2026-12-01 19:01:25.410722442 +0000 UTC"
+      "check_bundle_digest": "sha256:e25814b3c9f0dc4a33f37e7f5dc1d29745aa5bf526c49222e6378a532bcac393",
+      "updated_at": "2026-12-18 07:06:25.567752794 +0000 UTC"
     },
-    "full_report_sha256": "1e7a38e746d85e6fe0456d1fccc0162600f179b78928fafd360894c5b7f91482",
-    "copa_report_sha256": "b0c2c109fd554736b8fade59fd994f7bbd61556ae66b71b4ad72d8c98793b7fb",
-    "decision_sha256": "90976e54ef92a68bd17d2492d32a13a09403c0faca8ddd4ad59d60544c73a250",
+    "full_report_sha256": "f327bfad25c3f8ddf52b9257767cd88f06c9cfd2a6066a2c5e267f9860df8461",
+    "copa_report_sha256": "02f171cb15bdda0375204d4c1e7efceb3649f3776830327a72446ba71b346b64",
+    "decision_sha256": "f0c625b72035dfcdd1c8e1f07e257f69b68789b48c565122bb159b03accaabd4",
     "reports": {
-      "before_sha256": "e6588a493f05b8d8ad40110fb310b7630060be92fb8c93f5d63137a10d49f964",
-      "final_sha256": "1e7a38e746d85e6fe0456d1fccc0162600f179b78928fafd360894c5b7f91482",
-      "fixable_sha256": "b0c2c109fd554736b8fade59fd994f7bbd61556ae66b71b4ad72d8c98793b7fb"
+      "before_sha256": "171364711e9e42df61af68def4de4b1097fdce3434c9777dd1842e91b76e1c9b",
+      "final_sha256": "f327bfad25c3f8ddf52b9257767cd88f06c9cfd2a6066a2c5e267f9860df8461",
+      "fixable_sha256": "02f171cb15bdda0375204d4c1e7efceb3649f3776830327a72446ba71b346b64"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
-        "fetched_at": "2026-12-01T21:59:04Z",
-        "catalogVersion": "2026.11.30",
-        "dateReleased": "2026-11-30T19:44:39.2733Z"
+        "sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
+        "fetched_at": "2026-12-18T10:04:10Z",
+        "catalogVersion": "2026.12.17",
+        "dateReleased": "2026-12-17T20:04:47.4534Z"
       }
     },
     "acceptance": null,
@@ -73,13 +73,13 @@
       "limitation": null
     },
     "remediation": {
-      "need_sha256": "d3c95c47c7b3d103cf83b3bc5f46ffed0839d216e04bc7cf0d22b72441cac17b"
+      "need_sha256": "81f2ac615d7adf6b5a0c07b54dc3f402706d17d6a53648b287c2893722f3db07"
     },
     "supersedes": {
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: CVE-2026-33997:MEDIUM:ghsa,CVE-2026-41567:HIGH:ghsa,CVE-2026-41568:MEDIUM:ghsa,CVE-2026-42306:HIGH:ghsa,CVE-2026-63209:HIGH:ghsa,CVE-2026-41579:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-29181:HIGH:ghsa,CVE-2026-39827:MEDIUM:,CVE-2026-39828:HIGH:,CVE-2026-39829:HIGH:,CVE-2026-39830:HIGH:,CVE-2026-39831:HIGH:,CVE-2026-39832:HIGH:,CVE-2026-39833:MEDIUM:,CVE-2026-39834:MEDIUM:,CVE-2026-39835:HIGH:,CVE-2026-42508:HIGH:,CVE-2026-46595:HIGH:,CVE-2026-46597:HIGH:,CVE-2026-46598:MEDIUM:,CVE-2026-56854:HIGH:,CVE-2026-56855:MEDIUM:,CVE-2026-78662:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-25680:MEDIUM:,CVE-2026-25681:HIGH:,CVE-2026-27136:HIGH:,CVE-2026-33814:HIGH:nvd,CVE-2026-39821:HIGH:,CVE-2026-42502:MEDIUM:,CVE-2026-42506:MEDIUM:,CVE-2026-46600:HIGH:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-78663:MEDIUM:,CVE-2026-78669:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97045:MEDIUM:,CVE-2026-39824:UNKNOWN:,CVE-2026-56851:HIGH:,CVE-2026-56852:HIGH:,CVE-2026-33186:CRITICAL:ghsa,CVE-2026-84303:MEDIUM:ghsa,CVE-2026-84304:HIGH:ghsa,CVE-2026-84445:HIGH:ghsa,GHSA-hrxh-6v49-42gf:HIGH:ghsa,CVE-2025-61726:HIGH:,CVE-2025-61728:MEDIUM:,CVE-2025-61730:MEDIUM:,CVE-2025-68121:CRITICAL:nvd,CVE-2026-111943:HIGH:,CVE-2026-25679:HIGH:,CVE-2026-27139:LOW:,CVE-2026-27142:MEDIUM:,CVE-2026-27145:HIGH:,CVE-2026-32280:HIGH:,CVE-2026-32281:HIGH:nvd,CVE-2026-32282:MEDIUM:nvd,CVE-2026-32283:HIGH:nvd,CVE-2026-32288:MEDIUM:nvd,CVE-2026-32289:MEDIUM:nvd,CVE-2026-33811:HIGH:nvd,CVE-2026-33814:HIGH:nvd,CVE-2026-33818:HIGH:,CVE-2026-39820:HIGH:nvd,CVE-2026-39821:HIGH:,CVE-2026-39822:HIGH:,CVE-2026-39823:MEDIUM:,CVE-2026-39825:MEDIUM:,CVE-2026-39826:MEDIUM:,CVE-2026-39836:HIGH:nvd,CVE-2026-42499:HIGH:,CVE-2026-42504:HIGH:,CVE-2026-42505:MEDIUM:,CVE-2026-42507:MEDIUM:,CVE-2026-56853:HIGH:,CVE-2026-56857:LOW:,CVE-2026-56858:HIGH:,CVE-2026-56859:HIGH:,CVE-2026-56860:HIGH:,CVE-2026-56862:HIGH:,CVE-2026-56866:MEDIUM:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78663:MEDIUM:,CVE-2026-78667:HIGH:,CVE-2026-78669:HIGH:,CVE-2026-94439:MEDIUM:,CVE-2026-94440:MEDIUM:,CVE-2026-94448:MEDIUM:,CVE-2026-97030:MEDIUM:,CVE-2026-97031:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97054:MEDIUM:",
+    "outcome": "eligible with no-fix warnings: CVE-2026-33997:MEDIUM:ghsa,CVE-2026-41567:HIGH:ghsa,CVE-2026-41568:MEDIUM:ghsa,CVE-2026-42306:HIGH:ghsa,CVE-2026-92542:MEDIUM:ghsa,CVE-2026-116591:HIGH:ghsa,CVE-2026-63209:HIGH:ghsa,CVE-2026-41579:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-29181:HIGH:ghsa,CVE-2026-39827:MEDIUM:,CVE-2026-39828:HIGH:,CVE-2026-39829:HIGH:,CVE-2026-39830:HIGH:,CVE-2026-39831:HIGH:,CVE-2026-39832:HIGH:,CVE-2026-39833:MEDIUM:,CVE-2026-39834:MEDIUM:,CVE-2026-39835:HIGH:,CVE-2026-42508:HIGH:,CVE-2026-46595:HIGH:,CVE-2026-46597:HIGH:,CVE-2026-46598:MEDIUM:,CVE-2026-56854:HIGH:,CVE-2026-56855:MEDIUM:,CVE-2026-78662:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-25680:MEDIUM:,CVE-2026-25681:HIGH:,CVE-2026-27136:HIGH:,CVE-2026-33814:HIGH:nvd,CVE-2026-39821:HIGH:,CVE-2026-42502:MEDIUM:,CVE-2026-42506:MEDIUM:,CVE-2026-46600:HIGH:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78661:HIGH:,CVE-2026-78663:MEDIUM:,CVE-2026-78669:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97045:MEDIUM:,CVE-2026-97047:HIGH:,CVE-2026-39824:LOW:,CVE-2026-56851:HIGH:,CVE-2026-56852:HIGH:,CVE-2026-33186:CRITICAL:ghsa,CVE-2026-84303:MEDIUM:ghsa,CVE-2026-84304:HIGH:ghsa,CVE-2026-84445:HIGH:ghsa,GHSA-hrxh-6v49-42gf:HIGH:ghsa,CVE-2025-61726:HIGH:,CVE-2025-61728:MEDIUM:,CVE-2025-61730:MEDIUM:,CVE-2025-68121:CRITICAL:nvd,CVE-2026-111943:HIGH:,CVE-2026-25679:HIGH:,CVE-2026-27139:LOW:,CVE-2026-27142:MEDIUM:,CVE-2026-27145:HIGH:,CVE-2026-32280:HIGH:,CVE-2026-32281:HIGH:nvd,CVE-2026-32282:MEDIUM:nvd,CVE-2026-32283:HIGH:nvd,CVE-2026-32288:MEDIUM:nvd,CVE-2026-32289:MEDIUM:nvd,CVE-2026-33811:HIGH:nvd,CVE-2026-33814:HIGH:nvd,CVE-2026-33818:HIGH:,CVE-2026-39820:HIGH:nvd,CVE-2026-39821:HIGH:,CVE-2026-39822:HIGH:,CVE-2026-39823:MEDIUM:,CVE-2026-39825:MEDIUM:,CVE-2026-39826:MEDIUM:,CVE-2026-39836:HIGH:nvd,CVE-2026-42499:HIGH:,CVE-2026-42504:HIGH:,CVE-2026-42505:MEDIUM:,CVE-2026-42507:MEDIUM:,CVE-2026-56853:HIGH:,CVE-2026-56857:LOW:,CVE-2026-56858:HIGH:,CVE-2026-56859:HIGH:,CVE-2026-56860:HIGH:,CVE-2026-56862:HIGH:,CVE-2026-56866:MEDIUM:,CVE-2026-78659:MEDIUM:,CVE-2026-78660:MEDIUM:,CVE-2026-78663:MEDIUM:,CVE-2026-78667:HIGH:,CVE-2026-78669:HIGH:,CVE-2026-94439:MEDIUM:,CVE-2026-94440:MEDIUM:,CVE-2026-94448:MEDIUM:,CVE-2026-97030:MEDIUM:,CVE-2026-97031:HIGH:,CVE-2026-97032:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:",
     "eligible": true,
     "warnings": [
       {
@@ -140,6 +140,34 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:github.com%2Fdocker%2Fdocker|CVE-2026-92542",
+        "platform": "linux/amd64",
+        "package": "github.com/docker/docker",
+        "cve": "CVE-2026-92542",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v28.3.3+incompatible",
+        "fixed_version": "25.0.19-0.20260930191804-250d0dd1b699",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:github.com%2Fklauspost%2Fcompress|CVE-2026-116591",
+        "platform": "linux/amd64",
+        "package": "github.com/klauspost/compress",
+        "cve": "CVE-2026-116591",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.18.0",
+        "fixed_version": "1.20.2",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:github.com%2Fklauspost%2Fcompress|CVE-2026-63209",
         "platform": "linux/amd64",
         "package": "github.com/klauspost/compress",
@@ -630,6 +658,20 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fnet|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fnet|CVE-2026-97045",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -644,6 +686,20 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fnet|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fsys|CVE-2026-39824",
         "platform": "linux/amd64",
         "package": "golang.org/x/sys",
@@ -653,7 +709,7 @@
         "target": "usr/bin/cadvisor",
         "installed_version": "v0.39.0",
         "fixed_version": "0.44.0",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -1414,6 +1470,76 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97048",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97048",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97049",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97049",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97053",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97053",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97054",
         "platform": "linux/amd64",
         "package": "stdlib",
@@ -1457,6 +1583,32 @@
         "severity_source": "nvd"
       },
       {
+        "identity": "linux/amd64|busybox-binsh|CVE-2025-60876",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2025-60876",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r24",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-124747",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-124747",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r24",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|busybox-binsh|CVE-2026-140044",
         "platform": "linux/amd64",
         "package": "busybox-binsh",
@@ -1466,7 +1618,46 @@
         "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
         "installed_version": "1.37.0-r19",
         "fixed_version": "1.37.0-r21",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-38753",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-38753",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r23",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-38754",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-38754",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r22",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox-binsh|CVE-2026-38755",
+        "platform": "linux/amd64",
+        "package": "busybox-binsh",
+        "cve": "CVE-2026-38755",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r24",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1496,6 +1687,32 @@
         "severity_source": "nvd"
       },
       {
+        "identity": "linux/amd64|busybox|CVE-2025-60876",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2025-60876",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r24",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-124747",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-124747",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r24",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|busybox|CVE-2026-140044",
         "platform": "linux/amd64",
         "package": "busybox",
@@ -1505,7 +1722,46 @@
         "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
         "installed_version": "1.37.0-r19",
         "fixed_version": "1.37.0-r21",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-38753",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-38753",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r23",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-38754",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-38754",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r22",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|busybox|CVE-2026-38755",
+        "platform": "linux/amd64",
+        "package": "busybox",
+        "cve": "CVE-2026-38755",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r24",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1561,6 +1817,32 @@
         "severity_source": "ghsa"
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:github.com%2Fdocker%2Fdocker|CVE-2026-92542",
+        "platform": "linux/amd64",
+        "package": "github.com/docker/docker",
+        "cve": "CVE-2026-92542",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v28.3.3+incompatible",
+        "fixed_version": "25.0.19-0.20260930191804-250d0dd1b699",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:github.com%2Fklauspost%2Fcompress|CVE-2026-116591",
+        "platform": "linux/amd64",
+        "package": "github.com/klauspost/compress",
+        "cve": "CVE-2026-116591",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.18.0",
+        "fixed_version": "1.20.2",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:github.com%2Fklauspost%2Fcompress|CVE-2026-63209",
         "platform": "linux/amd64",
         "package": "github.com/klauspost/compress",
@@ -2016,6 +2298,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fnet|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fnet|CVE-2026-97045",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -2029,6 +2324,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fnet|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fsys|CVE-2026-39824",
         "platform": "linux/amd64",
         "package": "golang.org/x/sys",
@@ -2038,7 +2346,7 @@
         "target": "usr/bin/cadvisor",
         "installed_version": "v0.39.0",
         "fixed_version": "0.44.0",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -2741,6 +3049,71 @@
         "installed_version": "v1.25.5",
         "fixed_version": "1.26.9, 1.27.2",
         "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97048",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97048",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97049",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97049",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97053",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97053",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -3004,6 +3377,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-107494",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-107494",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libcrypto3|CVE-2026-107496",
         "platform": "linux/amd64",
         "package": "libcrypto3",
@@ -3013,6 +3399,32 @@
         "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
         "installed_version": "3.5.4-r0",
         "fixed_version": "3.5.9-r1",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-120666",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-120666",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-121482",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-121482",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
         "severity": "MEDIUM",
         "severity_source": ""
       },
@@ -3459,6 +3871,32 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-84785",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-84785",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libcrypto3|CVE-2026-84786",
+        "platform": "linux/amd64",
+        "package": "libcrypto3",
+        "cve": "CVE-2026-84786",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libcrypto3|CVE-2026-88822",
         "platform": "linux/amd64",
         "package": "libcrypto3",
@@ -3667,6 +4105,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libssl3|CVE-2026-107494",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-107494",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libssl3|CVE-2026-107496",
         "platform": "linux/amd64",
         "package": "libssl3",
@@ -3676,6 +4127,32 @@
         "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
         "installed_version": "3.5.4-r0",
         "fixed_version": "3.5.9-r1",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libssl3|CVE-2026-120666",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-120666",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libssl3|CVE-2026-121482",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-121482",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
         "severity": "MEDIUM",
         "severity_source": ""
       },
@@ -4122,6 +4599,32 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libssl3|CVE-2026-84785",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-84785",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libssl3|CVE-2026-84786",
+        "platform": "linux/amd64",
+        "package": "libssl3",
+        "cve": "CVE-2026-84786",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "3.5.4-r0",
+        "fixed_version": "3.5.10-r0",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libssl3|CVE-2026-88822",
         "platform": "linux/amd64",
         "package": "libssl3",
@@ -4395,6 +4898,32 @@
         "severity_source": "nvd"
       },
       {
+        "identity": "linux/amd64|ssl_client|CVE-2025-60876",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2025-60876",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r24",
+        "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-124747",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-124747",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r24",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|ssl_client|CVE-2026-140044",
         "platform": "linux/amd64",
         "package": "ssl_client",
@@ -4404,7 +4933,46 @@
         "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
         "installed_version": "1.37.0-r19",
         "fixed_version": "1.37.0-r21",
-        "severity": "UNKNOWN",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-38753",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-38753",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r23",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-38754",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-38754",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r22",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|ssl_client|CVE-2026-38755",
+        "platform": "linux/amd64",
+        "package": "ssl_client",
+        "cve": "CVE-2026-38755",
+        "class": "os-pkgs",
+        "type": "alpine",
+        "target": "gcr.io/cadvisor/cadvisor@sha256:9cc0da1192a4d0cd3597d16cdc3c625b8cc5636cee201f3d122c8331e1a01069 (alpine 3.22.2)",
+        "installed_version": "1.37.0-r19",
+        "fixed_version": "1.37.0-r24",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -4523,6 +5091,32 @@
         "target": "usr/bin/cadvisor",
         "installed_version": "v28.3.3+incompatible",
         "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:github.com%2Fdocker%2Fdocker|CVE-2026-92542",
+        "platform": "linux/amd64",
+        "package": "github.com/docker/docker",
+        "cve": "CVE-2026-92542",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v28.3.3+incompatible",
+        "fixed_version": "25.0.19-0.20260930191804-250d0dd1b699",
+        "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:github.com%2Fklauspost%2Fcompress|CVE-2026-116591",
+        "platform": "linux/amd64",
+        "package": "github.com/klauspost/compress",
+        "cve": "CVE-2026-116591",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.18.0",
+        "fixed_version": "1.20.2",
         "severity": "HIGH",
         "severity_source": "ghsa"
       },
@@ -4982,6 +5576,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fnet|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fnet|CVE-2026-97045",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -4995,6 +5602,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fnet|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "golang.org/x/net",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v0.47.0",
+        "fixed_version": "0.64.0",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:golang.org%2Fx%2Fsys|CVE-2026-39824",
         "platform": "linux/amd64",
         "package": "golang.org/x/sys",
@@ -5004,7 +5624,7 @@
         "target": "usr/bin/cadvisor",
         "installed_version": "v0.39.0",
         "fixed_version": "0.44.0",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -5710,6 +6330,71 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97044",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97044",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97047",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97047",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97048",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97048",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97049",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97049",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97053",
+        "platform": "linux/amd64",
+        "package": "stdlib",
+        "cve": "CVE-2026-97053",
+        "class": "lang-pkgs",
+        "type": "gobinary",
+        "target": "usr/bin/cadvisor",
+        "installed_version": "v1.25.5",
+        "fixed_version": "1.26.12, 1.27.5",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fbin%2Fcadvisor:stdlib|CVE-2026-97054",
         "platform": "linux/amd64",
         "package": "stdlib",
@@ -5732,6 +6417,7 @@
         "CVE-2025-15468",
         "CVE-2025-15469",
         "CVE-2025-46394",
+        "CVE-2025-60876",
         "CVE-2025-66199",
         "CVE-2025-68160",
         "CVE-2025-69418",
@@ -5739,9 +6425,13 @@
         "CVE-2025-69420",
         "CVE-2025-69421",
         "CVE-2026-107493",
+        "CVE-2026-107494",
         "CVE-2026-107496",
         "CVE-2026-107891",
+        "CVE-2026-120666",
+        "CVE-2026-121482",
         "CVE-2026-124709",
+        "CVE-2026-124747",
         "CVE-2026-140044",
         "CVE-2026-14456",
         "CVE-2026-14457",
@@ -5763,6 +6453,9 @@
         "CVE-2026-34182",
         "CVE-2026-34183",
         "CVE-2026-34743",
+        "CVE-2026-38753",
+        "CVE-2026-38754",
+        "CVE-2026-38755",
         "CVE-2026-40200",
         "CVE-2026-42764",
         "CVE-2026-42766",
@@ -5789,6 +6482,8 @@
         "CVE-2026-76642",
         "CVE-2026-78408",
         "CVE-2026-78410",
+        "CVE-2026-84785",
+        "CVE-2026-84786",
         "CVE-2026-85091",
         "CVE-2026-88822",
         "CVE-2026-88823",
@@ -5802,6 +6497,7 @@
         "CVE-2025-61730",
         "CVE-2025-68121",
         "CVE-2026-111943",
+        "CVE-2026-116591",
         "CVE-2026-128085",
         "CVE-2026-25679",
         "CVE-2026-25680",
@@ -5876,13 +6572,19 @@
         "CVE-2026-84303",
         "CVE-2026-84304",
         "CVE-2026-84445",
+        "CVE-2026-92542",
         "CVE-2026-94439",
         "CVE-2026-94440",
         "CVE-2026-94448",
         "CVE-2026-97030",
         "CVE-2026-97031",
         "CVE-2026-97032",
+        "CVE-2026-97044",
         "CVE-2026-97045",
+        "CVE-2026-97047",
+        "CVE-2026-97048",
+        "CVE-2026-97049",
+        "CVE-2026-97053",
         "CVE-2026-97054",
         "GHSA-hrxh-6v49-42gf",
         "GO-2026-5932"
@@ -5905,21 +6607,21 @@
         "name": "apk-tools",
         "change": "upgraded",
         "before": "2.14.9-r3",
-        "after": "2.14.13-r0"
+        "after": "2.14.14-r0"
       },
       {
         "ecosystem": "alpine",
         "name": "busybox",
         "change": "upgraded",
         "before": "1.37.0-r19",
-        "after": "1.37.0-r21"
+        "after": "1.37.0-r24"
       },
       {
         "ecosystem": "alpine",
         "name": "busybox-binsh",
         "change": "upgraded",
         "before": "1.37.0-r19",
-        "after": "1.37.0-r21"
+        "after": "1.37.0-r24"
       },
       {
         "ecosystem": "alpine",
@@ -5933,7 +6635,7 @@
         "name": "libapk2",
         "change": "upgraded",
         "before": "2.14.9-r3",
-        "after": "2.14.13-r0"
+        "after": "2.14.14-r0"
       },
       {
         "ecosystem": "alpine",
@@ -5982,14 +6684,14 @@
         "name": "ssl_client",
         "change": "upgraded",
         "before": "1.37.0-r19",
-        "after": "1.37.0-r21"
+        "after": "1.37.0-r24"
       },
       {
         "ecosystem": "alpine",
         "name": "xz-libs",
         "change": "upgraded",
         "before": "5.8.1-r0",
-        "after": "5.8.4-r0"
+        "after": "5.8.5-r0"
       },
       {
         "ecosystem": "alpine",
@@ -6044,15 +6746,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-01T21:59:04Z",
-      "finished_at": "2026-12-01T21:59:04Z",
+      "started_at": "2026-12-18T10:04:10Z",
+      "finished_at": "2026-12-18T10:04:10Z",
       "duration_seconds": 0.2
     },
     "health": {
       "defined": true,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000021635",
+    "runner": "GitHub Actions 1000025071",
     "baseline": {
       "entrypoint": [
         "/usr/bin/cadvisor",
@@ -6065,34 +6767,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-01T22:00:38Z",
+  "promoted_at": "2026-12-18T10:05:11Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "a9952f36c364e7706fc384f8c22beb501f8490572c39f99b64681977bf040af1",
-      "attachment_sha256": "b0caa6166e2a8de71b73433d9f4146705aa3f15f153c67d4cc9f90a95fa7238e",
+      "bundle_sha256": "6b01822b110a0b0e7b8f914e8e681bd8cc54120027a18b661437e9e051bf94a6",
+      "attachment_sha256": "0ea6c43b6f4a73575c8ff3cc125c72f66a50ffde026b0638d11501e118711194",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "c7195f3cafd0ddad27ee40698a432f72da1c7090c73480861c31568653c0e3bf",
-      "bundle_sha256": "c35dbba01fff0cda1bc76ceb431a506dfea6e8047785724f4121aac0d5664005",
-      "attachment_sha256": "314dc5f9d38ca70848feddcecfd0489ce263e4c41a22a6b6eee20ea0b6a6a8b8"
+      "predicate_sha256": "08bb77af19c34ebb286a838837d1bfdb4979f242bb0227933012156166c912f7",
+      "bundle_sha256": "ab716c8d50406cf2ebb9c56884cc2f7df55bf544d91441dd38d159cf2e9d6b7a",
+      "attachment_sha256": "1019f34581e9e5476f4d541bd764a64f89e8b0a3cd6bcee902335e2645280c45"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "TEnrajCzT9tjtc38tGFzjOJ0flDkPW2Nm338xJiV9Xo=",
+        "inclusion_root_hash": "lhDtkh0lAxpDgjZdU1rRF6n/NTF7/iIUavIcHElu78k=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4204323171,
-        "signed_entry_timestamp": "MEUCIQCS8s+Whpic6oa/ORHPuDnVVYQ2oww5/uzFjPzYTCcIOwIgP0IVdZMPqYoIc8zk2qRjrlJPBqKhBCvquFQSUfxpEvk="
+        "log_index": 4462959322,
+        "signed_entry_timestamp": "MEUCIARjYCQ/kJwyibS2hMyG15j3S2FAMkC2Hv5mzZQJbsJeAiEArJXcjaSvi4Nj2hVFtYUDFPu3IXNtXcFG5eUwiVoKDnk="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "GMnIHpYEFEuSt5p2ZYDFbtxel6TTpA2cW8S4nif6CeA=",
+        "inclusion_root_hash": "jT6kkG/PoCyHtYvgieXUEiEXACnIyDXKeQRyOQQuo1Y=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4204323401,
-        "signed_entry_timestamp": "MEUCIGUBB3wAXC2HyfPtZjXGReDE2dXtCNbYkSa8NqY0MUbVAiEAuSqcy2pvYyJFPLCS6qbkoCM9bXcVdXrUIkItR9shgbc="
+        "log_index": 4462959625,
+        "signed_entry_timestamp": "MEYCIQDyNetIrBIhLAyhZHPLcxwHVCob/mjLmZQ/E/XaBhjDVQIhAIzI/476GoZYLokea2CyHj3QOLiF7eprdgcwTINdjoxq"
       }
     },
     "tools": {
