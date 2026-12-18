@@ -3,23 +3,23 @@
   "app": "portainer-ce",
   "upstream": {
     "ref": "portainer/portainer-ce",
-    "tag": "2.45.5",
-    "digest": "sha256:5511b5ce4f5d40edc4cacb639e1e901cb13483caebbe921fd8b2818bfe556d6a",
-    "index_digest": "sha256:5511b5ce4f5d40edc4cacb639e1e901cb13483caebbe921fd8b2818bfe556d6a",
+    "tag": "2.45.6",
+    "digest": "sha256:5f54937b7cd8db38d917f529153ad77bdd79752fc6beef9b34b45c6ef305ab9f",
+    "index_digest": "sha256:5f54937b7cd8db38d917f529153ad77bdd79752fc6beef9b34b45c6ef305ab9f",
     "media_type": "application/vnd.oci.image.index.v1+json",
     "selected_platform": "linux/amd64",
-    "selected_child_digest": "sha256:3cf45f52872234225eb4c87a1389c9230dfb0f666c166b1e319eb908bef14837"
+    "selected_child_digest": "sha256:3de1d21d3b3198d599504b3098a0b04527a5b8cfa8a97b2149259f7f12d69163"
   },
   "internal": {
     "package": "ghcr.io/bocklabs/portainer-ce",
-    "tag": "2.45.5-bocklabs.1",
-    "digest": "sha256:3cf45f52872234225eb4c87a1389c9230dfb0f666c166b1e319eb908bef14837",
+    "tag": "2.45.6-bocklabs.1",
+    "digest": "sha256:3de1d21d3b3198d599504b3098a0b04527a5b8cfa8a97b2149259f7f12d69163",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/48471141670",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/50282101303",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,24 +28,24 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": null,
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:e1b2cc5bf00afc34574ea002a58b8693eb6e6ed94aac47cfdf22b7d7e477a8ca"
+    "skopeo_image_digest": "sha256:467edb06cc8e897bd29d5ea3e8b2bba214b7e78d55c117845b9056c5210b51fd"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:7d001d8d229983c12bd4e122039e70e41e8ba90ed602e657b07b319aacd5d42e",
-      "updated_at": "2026-12-09 13:20:02.076774632 +0000 UTC"
+      "check_bundle_digest": "sha256:e25814b3c9f0dc4a33f37e7f5dc1d29745aa5bf526c49222e6378a532bcac393",
+      "updated_at": "2026-12-18 07:06:25.567752794 +0000 UTC"
     },
-    "full_report_sha256": "ce058919e4d668b82b65ccd6c03355e7bcd25c8ad5e2e34940d43b96844fd523",
-    "copa_report_sha256": "d976311d1240c357f74ad6a918eb114e0a383907e711a01363a32ac974760f01",
-    "decision_sha256": "2abc1c4bdc3f2bc4a6a49fb734083f2af1dd1d49fdccf26df254eff583857fdd",
+    "full_report_sha256": "e75fa4414795f2d818cca90f56bb7243d494e253d1be516c5885ca4b4f6a96e7",
+    "copa_report_sha256": "3f660858c85044990ff90f4523e7c1484f27646a328f0371c4bf7442f5b83979",
+    "decision_sha256": "9b681adf640c159b752298f06a7fdad41e2cadff6f2af51da067c0cad851f781",
     "reports": {
-      "before_sha256": "ce058919e4d668b82b65ccd6c03355e7bcd25c8ad5e2e34940d43b96844fd523",
-      "final_sha256": "ce058919e4d668b82b65ccd6c03355e7bcd25c8ad5e2e34940d43b96844fd523",
-      "fixable_sha256": "d976311d1240c357f74ad6a918eb114e0a383907e711a01363a32ac974760f01"
+      "before_sha256": "e75fa4414795f2d818cca90f56bb7243d494e253d1be516c5885ca4b4f6a96e7",
+      "final_sha256": "e75fa4414795f2d818cca90f56bb7243d494e253d1be516c5885ca4b4f6a96e7",
+      "fixable_sha256": "3f660858c85044990ff90f4523e7c1484f27646a328f0371c4bf7442f5b83979"
     },
     "secobserve": {
       "product": "trusted-images",
-      "origin": "portainer/portainer-ce:2.45.5"
+      "origin": "portainer/portainer-ce:2.45.6"
     }
   },
   "policy": {
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "7228122a57127d8b3c34851c9b7848351383c3b72fe76664c0be64951e95e55b",
-        "fetched_at": "2026-12-10T04:20:54Z",
-        "catalogVersion": "2026.12.09",
-        "dateReleased": "2026-12-09T20:16:27.4496Z"
+        "sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
+        "fetched_at": "2026-12-18T11:06:24Z",
+        "catalogVersion": "2026.12.17",
+        "dateReleased": "2026-12-17T20:04:47.4534Z"
       }
     },
     "acceptance": null,
@@ -76,7 +76,7 @@
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: CVE-2025-15558:HIGH:ghsa,CVE-2026-85747:MEDIUM:ghsa,CVE-2026-33997:MEDIUM:ghsa,CVE-2026-41567:HIGH:ghsa,CVE-2026-41568:MEDIUM:ghsa,CVE-2026-42306:HIGH:ghsa,CVE-2026-92542:MEDIUM:ghsa,CVE-2026-33747:HIGH:ghsa,CVE-2026-33748:HIGH:ghsa,CVE-2026-61711:MEDIUM:ghsa,CVE-2026-61712:LOW:ghsa,CVE-2026-17106:HIGH:ghsa,GO-2026-5932:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97044:UNKNOWN:,CVE-2026-97047:UNKNOWN:,CVE-2026-97048:UNKNOWN:,CVE-2026-97049:UNKNOWN:,CVE-2026-97050:UNKNOWN:,CVE-2026-97053:UNKNOWN:",
+    "outcome": "eligible with no-fix warnings: CVE-2025-15558:HIGH:ghsa,CVE-2026-85747:MEDIUM:ghsa,CVE-2026-33997:MEDIUM:ghsa,CVE-2026-41567:HIGH:ghsa,CVE-2026-41568:MEDIUM:ghsa,CVE-2026-42306:HIGH:ghsa,CVE-2026-92542:MEDIUM:ghsa,CVE-2026-33747:HIGH:ghsa,CVE-2026-33748:HIGH:ghsa,CVE-2026-61711:MEDIUM:ghsa,CVE-2026-61712:LOW:ghsa,CVE-2026-17106:HIGH:ghsa",
     "eligible": true,
     "warnings": [
       {
@@ -246,132 +246,6 @@
         "fixed_version": "0.3.0",
         "severity": "HIGH",
         "severity_source": "ghsa"
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:golang.org%2Fx%2Fcrypto|GO-2026-5932",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/crypto",
-        "cve": "GO-2026-5932",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v0.58.0",
-        "fixed_version": "0.58.1-0.20261009181718-2f1f834330b2",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97048",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97048",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97049",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97049",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97053",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97053",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
       }
     ]
   },
@@ -532,123 +406,6 @@
         "fixed_version": "0.3.0",
         "severity": "HIGH",
         "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:golang.org%2Fx%2Fcrypto|GO-2026-5932",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/crypto",
-        "cve": "GO-2026-5932",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v0.58.0",
-        "fixed_version": "0.58.1-0.20261009181718-2f1f834330b2",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97048",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97048",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97049",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97049",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97053",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97053",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
       }
     ],
     "final": [
@@ -807,123 +564,6 @@
         "fixed_version": "0.3.0",
         "severity": "HIGH",
         "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:golang.org%2Fx%2Fcrypto|GO-2026-5932",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/crypto",
-        "cve": "GO-2026-5932",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v0.58.0",
-        "fixed_version": "0.58.1-0.20261009181718-2f1f834330b2",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97048",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97048",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97049",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97049",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:portainer:stdlib|CVE-2026-97053",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97053",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "portainer",
-        "installed_version": "v1.26.11",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "UNKNOWN",
-        "severity_source": ""
       }
     ],
     "summary": {
@@ -940,14 +580,7 @@
         "CVE-2026-61711",
         "CVE-2026-61712",
         "CVE-2026-85747",
-        "CVE-2026-92542",
-        "CVE-2026-97044",
-        "CVE-2026-97047",
-        "CVE-2026-97048",
-        "CVE-2026-97049",
-        "CVE-2026-97050",
-        "CVE-2026-97053",
-        "GO-2026-5932"
+        "CVE-2026-92542"
       ],
       "introduced": [],
       "unresolved_fixable": []
@@ -979,15 +612,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-10T04:20:51Z",
-      "finished_at": "2026-12-10T04:20:54Z",
-      "duration_seconds": 3.3
+      "started_at": "2026-12-18T11:06:18Z",
+      "finished_at": "2026-12-18T11:06:24Z",
+      "duration_seconds": 6.0
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000023599",
+    "runner": "GitHub Actions 1000025373",
     "baseline": {
       "entrypoint": [
         "/portainer"
@@ -998,38 +631,38 @@
       ]
     }
   },
-  "promoted_at": "2026-12-10T04:22:21Z",
+  "promoted_at": "2026-12-18T11:07:31Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "c00f377b64207c45163d04c98ad749637e015e39ba25a2f4bd1da22817664e80",
-      "attachment_sha256": "63a26d2a4925c361e2d0ba37a119d5746d3f4a2219157c37c3765e4a82daa75a",
+      "bundle_sha256": "cd4693cbbfe9d1ab9f00fe18489b00465293be482926c9f61145dda59210c081",
+      "attachment_sha256": "8216baa57d91a0d32c0465d799ddd5355a42c6eabc2a12eb64ec94889e8200be",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "3b4aa6e3e3ce63668df242db6e8ded14f93fe69e50a7375044e66df84079abb4",
-      "bundle_sha256": "0c46f6c9cb82d2cd941364709bba7c430da0a573721df12237ded25d5a4231ca",
-      "attachment_sha256": "e68232305c7b4e46430037481b61b76f861b801f39dbd0448bad19246c899a3a"
+      "predicate_sha256": "7d5b67068d6ff99a1b9f69cc8ecbd03b2c61061bed399fe0e61cb72d38e878e6",
+      "bundle_sha256": "1e6024e7c4ce83997eb87ef27ae387dfb4f74a5972aee677bcc8997bb51c2b28",
+      "attachment_sha256": "57291cd42a6107fe6952437e23a72adcb21a5d59b2ae2250703ebcaf82e996c1"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "e+rtTvBYO+SqhL8qlKzunawG7mSh7Zc5M9fne8bYW/I=",
+        "inclusion_root_hash": "2GXSM6EleYy1dmA8J479Hyoal4v/250LfWfAkwWPNEw=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4323416857,
-        "signed_entry_timestamp": "MEYCIQCNrc/UIXag9+mQ3YQC+Yvy44rwZKghD+JZrPoMp06/swIhAInNMIeP9+oi9hvW3RsvEWJduW3fIRrSMhr6ro47Gey8"
+        "log_index": 4463793640,
+        "signed_entry_timestamp": "MEUCIHyBC78W6wraPP3YTjSu4xEyf9CWmEvhHgWqD/sqb9egAiEAgCf+dl+SdaVj/aNxvk5SVtFUdYsZ6OrGMiLDWqQuVCw="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "ieCPa+bv3M853EteqCRNGQTadvZE2StUalJHXNDPYnE=",
+        "inclusion_root_hash": "UkLKHZegP+7ln9Ci0Pu+V5+5o3Y2fOpgZofVLzwE7q8=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4323417291,
-        "signed_entry_timestamp": "MEQCICO+7W7cHc8iYp/u+YLpg4ennKRH7CSS6BZforBmT11IAiA5pPQkZmHxWnY4ZuhVaSoRjNNM/mkJYJmaL8cOaZ5qzQ=="
+        "log_index": 4463793753,
+        "signed_entry_timestamp": "MEYCIQCC4GOCy+8dd7bGFOoC4kD8IjN2hSR/odGtjqQ86F5nXQIhAIgMk+MY8ZTfkCuloSoCTUu9VWSWTaPA9GdfnkvGLRib"
       }
     },
     "tools": {
-      "cosign": "v3.1.6",
+      "cosign": "v3.1.7",
       "trivy": "0.76.2"
     }
   }
