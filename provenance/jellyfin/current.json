@@ -12,14 +12,14 @@
   },
   "internal": {
     "package": "ghcr.io/bocklabs/jellyfin",
-    "tag": "10.11.11-bocklabs.9",
-    "digest": "sha256:7c00f799e68910ef5df331ab6d5da54e71651f197d80f0ff7edbb567d452da39",
+    "tag": "10.11.11-bocklabs.10",
+    "digest": "sha256:7733acb952e4eafedf6c5badd7d12b5c46cc2728e2ec2ccf2810a812a96f6c6f",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/48360440935",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/50271891400",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,20 +28,20 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:6bf19d1338db4333162b89ea3506e9a58d6bc5da7a0528cbbf3191d580626e0b"
+    "skopeo_image_digest": "sha256:467edb06cc8e897bd29d5ea3e8b2bba214b7e78d55c117845b9056c5210b51fd"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:a73ca179985c419d5fba02577ef7f3402a57e8ba6bea99eba89dd395e219d405",
-      "updated_at": "2026-12-09 13:20:02.076774632 +0000 UTC"
+      "check_bundle_digest": "sha256:e25814b3c9f0dc4a33f37e7f5dc1d29745aa5bf526c49222e6378a532bcac393",
+      "updated_at": "2026-12-18 07:06:25.567752794 +0000 UTC"
     },
-    "full_report_sha256": "5b3bccdbbb21ec8decf047129ea1f1687e20d91f9c9799c13a32774a581ac59a",
-    "copa_report_sha256": "c3054ac688f0ad89f5bbe90a3c7cb1b78041b24d2f82a9efb67910949d0f4111",
-    "decision_sha256": "3dff86ee4d418bdaadcff5b020af4322f2358d8eb56587b9970e12d956172c18",
+    "full_report_sha256": "f37dc82a0543288d91ef96ba7e7b1ee7dd031678cd7a0ed1d7d226b5b10b80e8",
+    "copa_report_sha256": "9f0637af4368da67360476cde20e208763048929cbeeaab7bdd0e4cbf34cbd18",
+    "decision_sha256": "ce7fdd78f2d9b4074b087c936a3dfff7798f7e2c4e6968888a4c84a5110076d6",
     "reports": {
-      "before_sha256": "a2987a9c0f4dd232a8e5be0b4af62663762aced5ac41b3bec13eecd1c37191a7",
-      "final_sha256": "5b3bccdbbb21ec8decf047129ea1f1687e20d91f9c9799c13a32774a581ac59a",
-      "fixable_sha256": "c3054ac688f0ad89f5bbe90a3c7cb1b78041b24d2f82a9efb67910949d0f4111"
+      "before_sha256": "7727efe4a664bea062c425f3cdb363779013c01c63c3abac319b0638efc87d2e",
+      "final_sha256": "f37dc82a0543288d91ef96ba7e7b1ee7dd031678cd7a0ed1d7d226b5b10b80e8",
+      "fixable_sha256": "9f0637af4368da67360476cde20e208763048929cbeeaab7bdd0e4cbf34cbd18"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "2772fdc73df81b32296918973ecf797ed865dfbafd96398d99ad4060a964b474",
-        "fetched_at": "2026-12-09T17:26:59Z",
-        "catalogVersion": "2026.12.09",
-        "dateReleased": "2026-12-09T16:44:15.9719Z"
+        "sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
+        "fetched_at": "2026-12-18T10:08:41Z",
+        "catalogVersion": "2026.12.17",
+        "dateReleased": "2026-12-17T20:04:47.4534Z"
       }
     },
     "acceptance": null,
@@ -73,13 +73,13 @@
       "limitation": null
     },
     "remediation": {
-      "need_sha256": "e90cdeb798478f10ec3ee4c24bb484f58e64e59e5a3f9abc0b60de344bab6a16"
+      "need_sha256": "652649493f0825ddc4e179e1d63de806012bd78801d3fdba99dee26448f4edd0"
     },
     "supersedes": {
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: CVE-2011-3374:LOW:debian,TEMP-0841856-B18BAF:LOW:debian,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2017-18018:LOW:debian,CVE-2025-5278:LOW:debian,CVE-2026-56391:LOW:debian,CVE-2026-56392:LOW:debian,CVE-2025-10966:LOW:debian,CVE-2025-14017:LOW:debian,CVE-2025-15079:LOW:debian,CVE-2025-15224:LOW:debian,CVE-2026-10536:MEDIUM:,CVE-2026-107928:LOW:,CVE-2026-107929:LOW:,CVE-2026-111480:UNKNOWN:,CVE-2026-111481:UNKNOWN:,CVE-2026-111482:UNKNOWN:,CVE-2026-111878:UNKNOWN:,CVE-2026-111950:UNKNOWN:,CVE-2026-111951:UNKNOWN:,CVE-2026-111952:UNKNOWN:,CVE-2026-111954:UNKNOWN:,CVE-2026-115528:LOW:debian,CVE-2026-11856:MEDIUM:,CVE-2026-12064:HIGH:,CVE-2026-124333:UNKNOWN:,CVE-2026-124334:UNKNOWN:,CVE-2026-124335:UNKNOWN:,CVE-2026-125700:UNKNOWN:,CVE-2026-13608:LOW:,CVE-2026-18924:LOW:,CVE-2026-19931:MEDIUM:,CVE-2026-80229:LOW:,CVE-2026-80230:LOW:,CVE-2026-80255:LOW:,CVE-2026-82208:LOW:debian,CVE-2026-82209:LOW:,CVE-2026-8458:HIGH:,CVE-2026-86409:LOW:,CVE-2026-86410:LOW:,CVE-2026-86414:LOW:,CVE-2026-87862:LOW:,CVE-2026-87863:LOW:,CVE-2026-87864:LOW:,CVE-2026-87865:LOW:,CVE-2026-87866:LOW:debian,CVE-2026-8926:MEDIUM:,CVE-2026-8932:MEDIUM:,CVE-2026-9079:MEDIUM:,CVE-2026-9080:MEDIUM:,CVE-2026-92386:LOW:,CVE-2026-92387:LOW:,CVE-2026-92388:MEDIUM:,CVE-2026-92389:LOW:,CVE-2026-92390:LOW:,CVE-2026-92391:LOW:,CVE-2026-94266:LOW:,CVE-2026-9545:MEDIUM:,CVE-2026-9547:LOW:debian,CVE-2026-102473:LOW:debian,CVE-2026-102474:LOW:debian,CVE-2026-53910:LOW:debian,CVE-2026-91094:MEDIUM:,CVE-2026-102010:MEDIUM:,CVE-2026-114690:MEDIUM:,CVE-2026-114691:MEDIUM:,CVE-2026-115455:MEDIUM:,CVE-2026-115456:LOW:,CVE-2026-125709:MEDIUM:,CVE-2026-95619:MEDIUM:,CVE-2026-109476:MEDIUM:ghsa,CVE-2026-114146:HIGH:ghsa,CVE-2026-114147:HIGH:ghsa,CVE-2026-114149:HIGH:ghsa,CVE-2026-45591:HIGH:ghsa,CVE-2026-70175:HIGH:ghsa,CVE-2026-70181:HIGH:ghsa,CVE-2026-70183:HIGH:ghsa,CVE-2026-70186:HIGH:ghsa,CVE-2026-70188:CRITICAL:ghsa,CVE-2026-70196:MEDIUM:ghsa,CVE-2026-88092:CRITICAL:ghsa,CVE-2026-96236:HIGH:ghsa,CVE-2026-109475:MEDIUM:ghsa,CVE-2026-45491:MEDIUM:ghsa,CVE-2026-47302:HIGH:ghsa,CVE-2026-50524:HIGH:ghsa,CVE-2026-50528:HIGH:ghsa,CVE-2026-50651:HIGH:ghsa,CVE-2026-50659:MEDIUM:ghsa,CVE-2026-57108:HIGH:ghsa,CVE-2026-58280:HIGH:ghsa,CVE-2026-62899:MEDIUM:ghsa,CVE-2026-62901:HIGH:ghsa,CVE-2026-62909:MEDIUM:ghsa,CVE-2026-66822:MEDIUM:ghsa,CVE-2026-69651:HIGH:ghsa,CVE-2026-96225:HIGH:ghsa,CVE-2026-96231:HIGH:ghsa,CVE-2026-96233:HIGH:ghsa,GHSA-p3jp-9v83-76w9:HIGH:ghsa,CVE-2025-6965:HIGH:ghsa,GHSA-qrmm-w75w-3wpx:MEDIUM:ghsa,CVE-2026-54369:HIGH:,CVE-2026-54370:MEDIUM:,CVE-2011-3374:LOW:debian,CVE-2026-54371:MEDIUM:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2026-42250:MEDIUM:,CVE-2010-4756:LOW:debian,CVE-2018-20796:LOW:debian,CVE-2019-1010022:LOW:debian,CVE-2019-1010023:LOW:debian,CVE-2019-1010024:LOW:debian,CVE-2019-1010025:LOW:debian,CVE-2019-9192:LOW:debian,CVE-2026-145112:UNKNOWN:,CVE-2026-146837:UNKNOWN:,CVE-2026-146838:UNKNOWN:,CVE-2010-4756:LOW:debian,CVE-2018-20796:LOW:debian,CVE-2019-1010022:LOW:debian,CVE-2019-1010023:LOW:debian,CVE-2019-1010024:LOW:debian,CVE-2019-1010025:LOW:debian,CVE-2019-9192:LOW:debian,CVE-2026-145112:UNKNOWN:,CVE-2026-146837:UNKNOWN:,CVE-2026-146838:UNKNOWN:,CVE-2010-4756:LOW:debian,CVE-2018-20796:LOW:debian,CVE-2019-1010022:LOW:debian,CVE-2019-1010023:LOW:debian,CVE-2019-1010024:LOW:debian,CVE-2019-1010025:LOW:debian,CVE-2019-9192:LOW:debian,CVE-2026-145112:UNKNOWN:,CVE-2026-146837:UNKNOWN:,CVE-2026-146838:UNKNOWN:,CVE-2017-7475:LOW:debian,CVE-2018-18064:LOW:debian,CVE-2025-50422:LOW:,CVE-2025-10966:LOW:debian,CVE-2025-14017:LOW:debian,CVE-2025-15079:LOW:debian,CVE-2025-15224:LOW:debian,CVE-2026-10536:MEDIUM:,CVE-2026-107928:LOW:,CVE-2026-107929:LOW:,CVE-2026-111480:UNKNOWN:,CVE-2026-111481:UNKNOWN:,CVE-2026-111482:UNKNOWN:,CVE-2026-111878:UNKNOWN:,CVE-2026-111950:UNKNOWN:,CVE-2026-111951:UNKNOWN:,CVE-2026-111952:UNKNOWN:,CVE-2026-111954:UNKNOWN:,CVE-2026-115528:LOW:debian,CVE-2026-11856:MEDIUM:,CVE-2026-12064:HIGH:,CVE-2026-124333:UNKNOWN:,CVE-2026-124334:UNKNOWN:,CVE-2026-124335:UNKNOWN:,CVE-2026-125700:UNKNOWN:,CVE-2026-13608:LOW:,CVE-2026-18924:LOW:,CVE-2026-19931:MEDIUM:,CVE-2026-80229:LOW:,CVE-2026-80230:LOW:,CVE-2026-80255:LOW:,CVE-2026-82208:LOW:debian,CVE-2026-82209:LOW:,CVE-2026-8458:HIGH:,CVE-2026-86409:LOW:,CVE-2026-86410:LOW:,CVE-2026-86414:LOW:,CVE-2026-87862:LOW:,CVE-2026-87863:LOW:,CVE-2026-87864:LOW:,CVE-2026-87865:LOW:,CVE-2026-87866:LOW:debian,CVE-2026-8926:MEDIUM:,CVE-2026-8932:MEDIUM:,CVE-2026-9079:MEDIUM:,CVE-2026-9080:MEDIUM:,CVE-2026-92386:LOW:,CVE-2026-92387:LOW:,CVE-2026-92388:MEDIUM:,CVE-2026-92389:LOW:,CVE-2026-92390:LOW:,CVE-2026-92391:LOW:,CVE-2026-94266:LOW:,CVE-2026-9545:MEDIUM:,CVE-2026-9547:LOW:debian,CVE-2024-25260:LOW:debian,CVE-2025-1352:LOW:debian,CVE-2025-1365:LOW:debian,CVE-2025-1371:LOW:debian,CVE-2025-1372:LOW:debian,CVE-2025-1376:LOW:debian,CVE-2025-1377:LOW:debian,CVE-2025-66382:MEDIUM:nvd,CVE-2026-113351:HIGH:nvd,CVE-2026-115506:HIGH:,CVE-2026-117610:HIGH:nvd,CVE-2026-118370:HIGH:nvd,CVE-2026-124317:MEDIUM:,CVE-2026-128241:MEDIUM:,CVE-2026-134703:MEDIUM:,CVE-2026-137951:UNKNOWN:,CVE-2026-137992:HIGH:,CVE-2026-139881:MEDIUM:,CVE-2026-141595:MEDIUM:,CVE-2026-141596:MEDIUM:,CVE-2026-102010:MEDIUM:,CVE-2026-114690:MEDIUM:,CVE-2026-114691:MEDIUM:,CVE-2026-115455:MEDIUM:,CVE-2026-115456:LOW:,CVE-2026-125709:MEDIUM:,CVE-2026-95619:MEDIUM:,CVE-2011-3389:LOW:debian,CVE-2026-127039:MEDIUM:,CVE-2026-127040:MEDIUM:,CVE-2026-127231:MEDIUM:,CVE-2026-67693:LOW:debian,CVE-2026-88647:LOW:debian,CVE-2026-88648:LOW:debian,CVE-2026-95184:LOW:debian,CVE-2026-95210:LOW:debian,CVE-2018-5709:LOW:debian,CVE-2024-26458:LOW:debian,CVE-2024-26461:LOW:debian,CVE-2026-107708:MEDIUM:,CVE-2026-107778:MEDIUM:,CVE-2018-5709:LOW:debian,CVE-2024-26458:LOW:debian,CVE-2024-26461:LOW:debian,CVE-2026-107708:MEDIUM:,CVE-2026-107778:MEDIUM:,CVE-2018-5709:LOW:debian,CVE-2024-26458:LOW:debian,CVE-2024-26461:LOW:debian,CVE-2026-107708:MEDIUM:,CVE-2026-107778:MEDIUM:,CVE-2018-5709:LOW:debian,CVE-2024-26458:LOW:debian,CVE-2024-26461:LOW:debian,CVE-2026-107708:MEDIUM:,CVE-2026-107778:MEDIUM:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2015-3276:LOW:debian,CVE-2017-14159:LOW:debian,CVE-2017-17740:LOW:debian,CVE-2020-15719:LOW:debian,CVE-2026-22185:LOW:debian,TEMP-0000000-071C74:UNKNOWN:,TEMP-0000000-6EAC3E:UNKNOWN:,TEMP-0000000-BA0480:UNKNOWN:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2026-13757:MEDIUM:,CVE-2026-18938:MEDIUM:,CVE-2026-137898:LOW:debian,CVE-2026-54411:MEDIUM:,CVE-2026-137898:LOW:debian,CVE-2026-54411:MEDIUM:,CVE-2026-137898:LOW:debian,CVE-2026-54411:MEDIUM:,CVE-2026-137898:LOW:debian,CVE-2026-54411:MEDIUM:,CVE-2023-37769:LOW:debian,CVE-2021-4214:LOW:debian,CVE-2026-3713:LOW:debian,CVE-2026-107161:MEDIUM:,CVE-2026-129483:LOW:debian,CVE-2026-107161:MEDIUM:,CVE-2026-129483:LOW:debian,TEMP-0000000-402D17:UNKNOWN:,TEMP-0000000-414660:UNKNOWN:,TEMP-0000000-43231F:UNKNOWN:,TEMP-0000000-AE2C66:UNKNOWN:,TEMP-0000000-ED49F3:UNKNOWN:,TEMP-0000000-F88C7E:UNKNOWN:,TEMP-0000000-FCA4C0:UNKNOWN:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2021-45346:LOW:debian,CVE-2025-70873:LOW:debian,CVE-2026-119371:MEDIUM:,CVE-2026-119372:MEDIUM:,CVE-2026-119373:HIGH:,CVE-2026-119374:HIGH:,CVE-2026-119375:MEDIUM:,CVE-2026-119376:MEDIUM:,CVE-2026-119377:LOW:nvd,CVE-2026-119378:MEDIUM:,CVE-2026-119379:HIGH:,CVE-2026-119591:MEDIUM:,CVE-2026-145576:MEDIUM:,CVE-2026-145577:UNKNOWN:,CVE-2026-50812:MEDIUM:,CVE-2026-50813:MEDIUM:,CVE-2026-121481:LOW:,CVE-2026-95690:MEDIUM:,CVE-2026-102010:MEDIUM:,CVE-2026-114690:MEDIUM:,CVE-2026-114691:MEDIUM:,CVE-2026-115455:MEDIUM:,CVE-2026-115456:LOW:,CVE-2026-125709:MEDIUM:,CVE-2026-95619:MEDIUM:,CVE-2013-4392:LOW:debian,CVE-2023-31437:LOW:debian,CVE-2023-31438:LOW:debian,CVE-2023-31439:LOW:debian,CVE-2026-15059:MEDIUM:,CVE-2026-16742:HIGH:,CVE-2026-5673:LOW:debian,CVE-2026-5673:LOW:debian,CVE-2025-6141:LOW:,CVE-2025-69720:HIGH:nvd,CVE-2013-4392:LOW:debian,CVE-2023-31437:LOW:debian,CVE-2023-31438:LOW:debian,CVE-2023-31439:LOW:debian,CVE-2026-15059:MEDIUM:,CVE-2026-16742:HIGH:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2026-137078:MEDIUM:,CVE-2026-137079:MEDIUM:,CVE-2026-137078:MEDIUM:,CVE-2026-137079:MEDIUM:,CVE-2026-137078:MEDIUM:,CVE-2026-137079:MEDIUM:,CVE-2026-88806:HIGH:,CVE-2026-94283:MEDIUM:,CVE-2026-94284:MEDIUM:,CVE-2026-94285:MEDIUM:,CVE-2026-88806:HIGH:,CVE-2026-94283:MEDIUM:,CVE-2026-94284:MEDIUM:,CVE-2026-94285:MEDIUM:,CVE-2026-88806:HIGH:,CVE-2026-94283:MEDIUM:,CVE-2026-94284:MEDIUM:,CVE-2026-94285:MEDIUM:,CVE-2025-25467:LOW:debian,CVE-2026-11979:LOW:debian,CVE-2026-137067:MEDIUM:,CVE-2026-137068:MEDIUM:,CVE-2026-137069:MEDIUM:,CVE-2026-137072:MEDIUM:,CVE-2026-137073:MEDIUM:,CVE-2026-137074:MEDIUM:,CVE-2026-137075:MEDIUM:,CVE-2026-137082:MEDIUM:,CVE-2026-6653:CRITICAL:nvd,CVE-2026-74860:HIGH:,CVE-2026-76781:MEDIUM:,CVE-2026-86138:HIGH:nvd,CVE-2026-86140:HIGH:nvd,CVE-2026-86141:LOW:nvd,CVE-2026-86142:HIGH:nvd,CVE-2026-86143:HIGH:nvd,CVE-2026-86144:HIGH:nvd,CVE-2026-88807:HIGH:,CVE-2026-110654:LOW:debian,CVE-2026-110654:LOW:debian,CVE-2010-4756:LOW:debian,CVE-2018-20796:LOW:debian,CVE-2019-1010022:LOW:debian,CVE-2019-1010023:LOW:debian,CVE-2019-1010024:LOW:debian,CVE-2019-1010025:LOW:debian,CVE-2019-9192:LOW:debian,CVE-2026-145112:UNKNOWN:,CVE-2026-146837:UNKNOWN:,CVE-2026-146838:UNKNOWN:,CVE-2007-5686:LOW:debian,CVE-2024-56433:LOW:,TEMP-0628843-DBAD28:LOW:debian,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2025-6141:LOW:,CVE-2025-69720:HIGH:nvd,CVE-2025-6141:LOW:,CVE-2025-69720:HIGH:nvd,CVE-2026-121481:LOW:,CVE-2026-95690:MEDIUM:,CVE-2026-121481:LOW:,CVE-2026-95690:MEDIUM:,CVE-2007-5686:LOW:debian,CVE-2024-56433:LOW:,TEMP-0628843-DBAD28:LOW:debian,CVE-2011-4116:LOW:debian,CVE-2026-15534:MEDIUM:,CVE-2026-40558:MEDIUM:,CVE-2026-82560:MEDIUM:,CVE-2026-9538:HIGH:nvd,TEMP-0517018-A83CE6:LOW:debian,CVE-2005-2541:LOW:debian,CVE-2026-18477:MEDIUM:,CVE-2026-18508:MEDIUM:,CVE-2026-5704:MEDIUM:nvd,TEMP-0290435-0B57B5:LOW:debian,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:",
+    "outcome": "eligible with no-fix warnings: CVE-2011-3374:LOW:debian,TEMP-0841856-B18BAF:LOW:debian,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2017-18018:LOW:debian,CVE-2025-5278:LOW:debian,CVE-2026-56391:LOW:debian,CVE-2026-56392:LOW:debian,CVE-2025-10966:LOW:debian,CVE-2025-14017:LOW:debian,CVE-2025-15079:LOW:debian,CVE-2025-15224:LOW:debian,CVE-2026-10536:MEDIUM:,CVE-2026-107928:LOW:,CVE-2026-107929:LOW:,CVE-2026-111480:MEDIUM:,CVE-2026-111481:LOW:,CVE-2026-111482:LOW:,CVE-2026-111878:MEDIUM:,CVE-2026-111950:LOW:,CVE-2026-111951:LOW:,CVE-2026-111952:MEDIUM:,CVE-2026-111954:MEDIUM:,CVE-2026-115528:LOW:debian,CVE-2026-11856:MEDIUM:,CVE-2026-12064:HIGH:,CVE-2026-124333:LOW:,CVE-2026-124334:LOW:,CVE-2026-124335:LOW:,CVE-2026-125700:MEDIUM:,CVE-2026-13608:LOW:,CVE-2026-18924:LOW:,CVE-2026-19931:MEDIUM:,CVE-2026-80229:LOW:,CVE-2026-80230:LOW:,CVE-2026-80255:LOW:,CVE-2026-82208:LOW:debian,CVE-2026-82209:LOW:,CVE-2026-8458:HIGH:,CVE-2026-86409:LOW:,CVE-2026-86410:LOW:,CVE-2026-86414:LOW:,CVE-2026-87862:LOW:,CVE-2026-87863:LOW:,CVE-2026-87864:LOW:,CVE-2026-87865:LOW:,CVE-2026-87866:LOW:debian,CVE-2026-8926:MEDIUM:,CVE-2026-8932:MEDIUM:,CVE-2026-9079:MEDIUM:,CVE-2026-9080:MEDIUM:,CVE-2026-92386:LOW:,CVE-2026-92387:LOW:,CVE-2026-92388:MEDIUM:,CVE-2026-92389:LOW:,CVE-2026-92390:LOW:,CVE-2026-92391:LOW:,CVE-2026-94266:LOW:,CVE-2026-9545:MEDIUM:,CVE-2026-9547:LOW:debian,CVE-2026-102473:LOW:debian,CVE-2026-102474:LOW:debian,CVE-2026-53910:LOW:debian,CVE-2026-91094:HIGH:,CVE-2026-102010:MEDIUM:,CVE-2026-114690:MEDIUM:,CVE-2026-114691:MEDIUM:,CVE-2026-115455:MEDIUM:,CVE-2026-115456:LOW:,CVE-2026-125709:MEDIUM:,CVE-2026-95619:MEDIUM:,CVE-2026-109476:MEDIUM:ghsa,CVE-2026-114146:HIGH:ghsa,CVE-2026-114147:HIGH:ghsa,CVE-2026-114149:HIGH:ghsa,CVE-2026-45591:HIGH:ghsa,CVE-2026-70175:HIGH:ghsa,CVE-2026-70181:HIGH:ghsa,CVE-2026-70183:HIGH:ghsa,CVE-2026-70186:HIGH:ghsa,CVE-2026-70188:CRITICAL:ghsa,CVE-2026-70196:MEDIUM:ghsa,CVE-2026-88092:CRITICAL:ghsa,CVE-2026-96236:HIGH:ghsa,CVE-2026-109475:MEDIUM:ghsa,CVE-2026-45491:MEDIUM:ghsa,CVE-2026-47302:HIGH:ghsa,CVE-2026-50524:HIGH:ghsa,CVE-2026-50528:HIGH:ghsa,CVE-2026-50651:HIGH:ghsa,CVE-2026-50659:MEDIUM:ghsa,CVE-2026-57108:HIGH:ghsa,CVE-2026-58280:HIGH:ghsa,CVE-2026-62899:MEDIUM:ghsa,CVE-2026-62901:HIGH:ghsa,CVE-2026-62909:MEDIUM:ghsa,CVE-2026-66822:MEDIUM:ghsa,CVE-2026-69651:HIGH:ghsa,CVE-2026-96225:HIGH:ghsa,CVE-2026-96231:HIGH:ghsa,CVE-2026-96233:HIGH:ghsa,GHSA-p3jp-9v83-76w9:HIGH:ghsa,CVE-2025-6965:HIGH:ghsa,GHSA-qrmm-w75w-3wpx:MEDIUM:ghsa,CVE-2026-54369:HIGH:,CVE-2026-54370:MEDIUM:,CVE-2011-3374:LOW:debian,CVE-2026-54371:MEDIUM:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2026-42250:MEDIUM:,CVE-2010-4756:LOW:debian,CVE-2018-20796:LOW:debian,CVE-2019-1010022:LOW:debian,CVE-2019-1010023:LOW:debian,CVE-2019-1010024:LOW:debian,CVE-2019-1010025:LOW:debian,CVE-2019-9192:LOW:debian,CVE-2026-145112:MEDIUM:,CVE-2026-146837:UNKNOWN:,CVE-2026-146838:UNKNOWN:,CVE-2026-148716:MEDIUM:,CVE-2010-4756:LOW:debian,CVE-2018-20796:LOW:debian,CVE-2019-1010022:LOW:debian,CVE-2019-1010023:LOW:debian,CVE-2019-1010024:LOW:debian,CVE-2019-1010025:LOW:debian,CVE-2019-9192:LOW:debian,CVE-2026-145112:MEDIUM:,CVE-2026-146837:UNKNOWN:,CVE-2026-146838:UNKNOWN:,CVE-2026-148716:MEDIUM:,CVE-2010-4756:LOW:debian,CVE-2018-20796:LOW:debian,CVE-2019-1010022:LOW:debian,CVE-2019-1010023:LOW:debian,CVE-2019-1010024:LOW:debian,CVE-2019-1010025:LOW:debian,CVE-2019-9192:LOW:debian,CVE-2026-145112:MEDIUM:,CVE-2026-146837:UNKNOWN:,CVE-2026-146838:UNKNOWN:,CVE-2026-148716:MEDIUM:,CVE-2017-7475:LOW:debian,CVE-2018-18064:LOW:debian,CVE-2025-50422:LOW:,CVE-2025-10966:LOW:debian,CVE-2025-14017:LOW:debian,CVE-2025-15079:LOW:debian,CVE-2025-15224:LOW:debian,CVE-2026-10536:MEDIUM:,CVE-2026-107928:LOW:,CVE-2026-107929:LOW:,CVE-2026-111480:MEDIUM:,CVE-2026-111481:LOW:,CVE-2026-111482:LOW:,CVE-2026-111878:MEDIUM:,CVE-2026-111950:LOW:,CVE-2026-111951:LOW:,CVE-2026-111952:MEDIUM:,CVE-2026-111954:MEDIUM:,CVE-2026-115528:LOW:debian,CVE-2026-11856:MEDIUM:,CVE-2026-12064:HIGH:,CVE-2026-124333:LOW:,CVE-2026-124334:LOW:,CVE-2026-124335:LOW:,CVE-2026-125700:MEDIUM:,CVE-2026-13608:LOW:,CVE-2026-18924:LOW:,CVE-2026-19931:MEDIUM:,CVE-2026-80229:LOW:,CVE-2026-80230:LOW:,CVE-2026-80255:LOW:,CVE-2026-82208:LOW:debian,CVE-2026-82209:LOW:,CVE-2026-8458:HIGH:,CVE-2026-86409:LOW:,CVE-2026-86410:LOW:,CVE-2026-86414:LOW:,CVE-2026-87862:LOW:,CVE-2026-87863:LOW:,CVE-2026-87864:LOW:,CVE-2026-87865:LOW:,CVE-2026-87866:LOW:debian,CVE-2026-8926:MEDIUM:,CVE-2026-8932:MEDIUM:,CVE-2026-9079:MEDIUM:,CVE-2026-9080:MEDIUM:,CVE-2026-92386:LOW:,CVE-2026-92387:LOW:,CVE-2026-92388:MEDIUM:,CVE-2026-92389:LOW:,CVE-2026-92390:LOW:,CVE-2026-92391:LOW:,CVE-2026-94266:LOW:,CVE-2026-9545:MEDIUM:,CVE-2026-9547:LOW:debian,CVE-2024-25260:LOW:debian,CVE-2025-1352:LOW:debian,CVE-2025-1365:LOW:debian,CVE-2025-1371:LOW:debian,CVE-2025-1372:LOW:debian,CVE-2025-1376:LOW:debian,CVE-2025-1377:LOW:debian,CVE-2025-66382:MEDIUM:nvd,CVE-2026-113351:HIGH:nvd,CVE-2026-115506:HIGH:,CVE-2026-117610:HIGH:nvd,CVE-2026-118370:HIGH:nvd,CVE-2026-124317:MEDIUM:,CVE-2026-128241:MEDIUM:,CVE-2026-134703:MEDIUM:,CVE-2026-137951:MEDIUM:,CVE-2026-137992:HIGH:,CVE-2026-139881:MEDIUM:,CVE-2026-141595:MEDIUM:,CVE-2026-141596:MEDIUM:,CVE-2026-102010:MEDIUM:,CVE-2026-114690:MEDIUM:,CVE-2026-114691:MEDIUM:,CVE-2026-115455:MEDIUM:,CVE-2026-115456:LOW:,CVE-2026-125709:MEDIUM:,CVE-2026-95619:MEDIUM:,CVE-2011-3389:LOW:debian,CVE-2026-127039:MEDIUM:,CVE-2026-127040:MEDIUM:,CVE-2026-127231:MEDIUM:,CVE-2026-67693:LOW:debian,CVE-2026-88647:LOW:debian,CVE-2026-88648:LOW:debian,CVE-2026-95184:LOW:debian,CVE-2026-95210:LOW:debian,CVE-2018-5709:LOW:debian,CVE-2024-26458:LOW:debian,CVE-2024-26461:LOW:debian,CVE-2026-107708:MEDIUM:,CVE-2026-107778:MEDIUM:,CVE-2026-131917:MEDIUM:,CVE-2026-131918:MEDIUM:,CVE-2026-137717:HIGH:,CVE-2026-138338:MEDIUM:,CVE-2026-144713:UNKNOWN:,CVE-2026-144714:MEDIUM:,CVE-2026-144716:MEDIUM:,CVE-2018-5709:LOW:debian,CVE-2024-26458:LOW:debian,CVE-2024-26461:LOW:debian,CVE-2026-107708:MEDIUM:,CVE-2026-107778:MEDIUM:,CVE-2026-131917:MEDIUM:,CVE-2026-131918:MEDIUM:,CVE-2026-137717:HIGH:,CVE-2026-138338:MEDIUM:,CVE-2026-144713:UNKNOWN:,CVE-2026-144714:MEDIUM:,CVE-2026-144716:MEDIUM:,CVE-2018-5709:LOW:debian,CVE-2024-26458:LOW:debian,CVE-2024-26461:LOW:debian,CVE-2026-107708:MEDIUM:,CVE-2026-107778:MEDIUM:,CVE-2026-131917:MEDIUM:,CVE-2026-131918:MEDIUM:,CVE-2026-137717:HIGH:,CVE-2026-138338:MEDIUM:,CVE-2026-144713:UNKNOWN:,CVE-2026-144714:MEDIUM:,CVE-2026-144716:MEDIUM:,CVE-2018-5709:LOW:debian,CVE-2024-26458:LOW:debian,CVE-2024-26461:LOW:debian,CVE-2026-107708:MEDIUM:,CVE-2026-107778:MEDIUM:,CVE-2026-131917:MEDIUM:,CVE-2026-131918:MEDIUM:,CVE-2026-137717:HIGH:,CVE-2026-138338:MEDIUM:,CVE-2026-144713:UNKNOWN:,CVE-2026-144714:MEDIUM:,CVE-2026-144716:MEDIUM:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2015-3276:LOW:debian,CVE-2017-14159:LOW:debian,CVE-2017-17740:LOW:debian,CVE-2020-15719:LOW:debian,CVE-2026-22185:LOW:debian,TEMP-0000000-071C74:UNKNOWN:,TEMP-0000000-6EAC3E:UNKNOWN:,TEMP-0000000-BA0480:UNKNOWN:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2026-13757:MEDIUM:,CVE-2026-18938:MEDIUM:,CVE-2026-137898:LOW:debian,CVE-2026-54411:MEDIUM:,CVE-2026-137898:LOW:debian,CVE-2026-54411:MEDIUM:,CVE-2026-137898:LOW:debian,CVE-2026-54411:MEDIUM:,CVE-2026-137898:LOW:debian,CVE-2026-54411:MEDIUM:,CVE-2023-37769:LOW:debian,CVE-2021-4214:LOW:debian,CVE-2026-3713:LOW:debian,CVE-2026-107161:MEDIUM:,CVE-2026-129483:LOW:debian,CVE-2026-107161:MEDIUM:,CVE-2026-129483:LOW:debian,TEMP-0000000-402D17:UNKNOWN:,TEMP-0000000-414660:UNKNOWN:,TEMP-0000000-43231F:UNKNOWN:,TEMP-0000000-AE2C66:UNKNOWN:,TEMP-0000000-ED49F3:UNKNOWN:,TEMP-0000000-F88C7E:UNKNOWN:,TEMP-0000000-FCA4C0:UNKNOWN:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2021-45346:LOW:debian,CVE-2025-70873:LOW:debian,CVE-2026-119371:MEDIUM:,CVE-2026-119372:MEDIUM:,CVE-2026-119373:HIGH:,CVE-2026-119374:HIGH:,CVE-2026-119375:MEDIUM:,CVE-2026-119376:MEDIUM:,CVE-2026-119377:LOW:nvd,CVE-2026-119378:MEDIUM:,CVE-2026-119379:HIGH:,CVE-2026-119586:HIGH:,CVE-2026-119591:MEDIUM:,CVE-2026-145576:MEDIUM:,CVE-2026-145577:MEDIUM:,CVE-2026-152923:UNKNOWN:,CVE-2026-50812:MEDIUM:,CVE-2026-50813:MEDIUM:,CVE-2026-121481:LOW:,CVE-2026-95690:MEDIUM:,CVE-2026-102010:MEDIUM:,CVE-2026-114690:MEDIUM:,CVE-2026-114691:MEDIUM:,CVE-2026-115455:MEDIUM:,CVE-2026-115456:LOW:,CVE-2026-125709:MEDIUM:,CVE-2026-95619:MEDIUM:,CVE-2013-4392:LOW:debian,CVE-2023-31437:LOW:debian,CVE-2023-31438:LOW:debian,CVE-2023-31439:LOW:debian,CVE-2026-15059:MEDIUM:,CVE-2026-16742:HIGH:,CVE-2026-5673:LOW:debian,CVE-2026-5673:LOW:debian,CVE-2025-6141:LOW:,CVE-2025-69720:HIGH:nvd,CVE-2013-4392:LOW:debian,CVE-2023-31437:LOW:debian,CVE-2023-31438:LOW:debian,CVE-2023-31439:LOW:debian,CVE-2026-15059:MEDIUM:,CVE-2026-16742:HIGH:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2026-137078:MEDIUM:,CVE-2026-137079:MEDIUM:,CVE-2026-137078:MEDIUM:,CVE-2026-137079:MEDIUM:,CVE-2026-137078:MEDIUM:,CVE-2026-137079:MEDIUM:,CVE-2026-88806:HIGH:,CVE-2026-94283:MEDIUM:,CVE-2026-94284:MEDIUM:,CVE-2026-94285:MEDIUM:,CVE-2026-88806:HIGH:,CVE-2026-94283:MEDIUM:,CVE-2026-94284:MEDIUM:,CVE-2026-94285:MEDIUM:,CVE-2026-88806:HIGH:,CVE-2026-94283:MEDIUM:,CVE-2026-94284:MEDIUM:,CVE-2026-94285:MEDIUM:,CVE-2025-25467:LOW:debian,CVE-2026-11979:LOW:debian,CVE-2026-137067:MEDIUM:,CVE-2026-137068:MEDIUM:,CVE-2026-137069:MEDIUM:,CVE-2026-137072:MEDIUM:,CVE-2026-137073:LOW:debian,CVE-2026-137074:LOW:debian,CVE-2026-137075:MEDIUM:,CVE-2026-137082:MEDIUM:,CVE-2026-6653:CRITICAL:nvd,CVE-2026-74860:HIGH:,CVE-2026-76781:MEDIUM:,CVE-2026-86138:HIGH:nvd,CVE-2026-86140:HIGH:nvd,CVE-2026-86141:LOW:nvd,CVE-2026-86142:HIGH:nvd,CVE-2026-86143:HIGH:nvd,CVE-2026-86144:HIGH:nvd,CVE-2026-88807:HIGH:,CVE-2026-110654:LOW:debian,CVE-2026-110654:LOW:debian,CVE-2010-4756:LOW:debian,CVE-2018-20796:LOW:debian,CVE-2019-1010022:LOW:debian,CVE-2019-1010023:LOW:debian,CVE-2019-1010024:LOW:debian,CVE-2019-1010025:LOW:debian,CVE-2019-9192:LOW:debian,CVE-2026-145112:MEDIUM:,CVE-2026-146837:UNKNOWN:,CVE-2026-146838:UNKNOWN:,CVE-2026-148716:MEDIUM:,CVE-2007-5686:LOW:debian,CVE-2024-56433:LOW:,TEMP-0628843-DBAD28:LOW:debian,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:,CVE-2025-6141:LOW:,CVE-2025-69720:HIGH:nvd,CVE-2025-6141:LOW:,CVE-2025-69720:HIGH:nvd,CVE-2026-121481:LOW:,CVE-2026-95690:MEDIUM:,CVE-2026-121481:LOW:,CVE-2026-95690:MEDIUM:,CVE-2007-5686:LOW:debian,CVE-2024-56433:LOW:,TEMP-0628843-DBAD28:LOW:debian,CVE-2011-4116:LOW:debian,CVE-2026-139841:MEDIUM:,CVE-2026-139842:MEDIUM:,CVE-2026-139843:MEDIUM:,CVE-2026-139845:MEDIUM:,CVE-2026-148636:MEDIUM:,CVE-2026-151128:MEDIUM:,CVE-2026-151129:MEDIUM:,CVE-2026-15534:MEDIUM:,CVE-2026-40558:MEDIUM:,CVE-2026-82560:MEDIUM:,CVE-2026-9538:HIGH:nvd,TEMP-0517018-A83CE6:LOW:debian,CVE-2005-2541:LOW:debian,CVE-2026-18477:MEDIUM:,CVE-2026-18508:MEDIUM:,CVE-2026-5704:MEDIUM:nvd,TEMP-0290435-0B57B5:LOW:debian,CVE-2022-0563:LOW:debian,CVE-2026-3184:MEDIUM:nvd,CVE-2026-76642:HIGH:,CVE-2026-78408:HIGH:,CVE-2026-78409:HIGH:,CVE-2026-78410:HIGH:",
     "eligible": true,
     "warnings": [
       {
@@ -359,7 +359,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -373,7 +373,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -387,7 +387,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -401,7 +401,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -415,7 +415,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -429,7 +429,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -443,7 +443,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -457,7 +457,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -513,7 +513,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -527,7 +527,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -541,7 +541,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -555,7 +555,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1031,7 +1031,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "1.22.22",
         "fixed_version": "",
-        "severity": "MEDIUM",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -1857,7 +1857,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1886,6 +1886,20 @@
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libc-bin|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "libc-bin",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "2.41-12+deb13u6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1997,7 +2011,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2026,6 +2040,20 @@
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libc-l10n|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "libc-l10n",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "2.41-12+deb13u6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2137,7 +2165,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2166,6 +2194,20 @@
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libc6|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "libc6",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "2.41-12+deb13u6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2319,7 +2361,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2333,7 +2375,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -2347,7 +2389,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -2361,7 +2403,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2375,7 +2417,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -2389,7 +2431,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -2403,7 +2445,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2417,7 +2459,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2473,7 +2515,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -2487,7 +2529,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -2501,7 +2543,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -2515,7 +2557,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3159,7 +3201,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.9.0-1~deb13u1",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3514,6 +3556,104 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-144716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|libk5crypto3|CVE-2018-5709",
         "platform": "linux/amd64",
         "package": "libk5crypto3",
@@ -3574,6 +3714,104 @@
         "platform": "linux/amd64",
         "package": "libk5crypto3",
         "cve": "CVE-2026-107778",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-144716",
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
@@ -3654,6 +3892,104 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-144716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|libkrb5support0|CVE-2018-5709",
         "platform": "linux/amd64",
         "package": "libkrb5support0",
@@ -3714,6 +4050,104 @@
         "platform": "linux/amd64",
         "package": "libkrb5support0",
         "cve": "CVE-2026-107778",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-144716",
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
@@ -4578,6 +5012,20 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|libsqlite3-0|CVE-2026-119586",
+        "platform": "linux/amd64",
+        "package": "libsqlite3-0",
+        "cve": "CVE-2026-119586",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "3.46.1-7+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|libsqlite3-0|CVE-2026-119591",
         "platform": "linux/amd64",
         "package": "libsqlite3-0",
@@ -4610,6 +5058,20 @@
         "platform": "linux/amd64",
         "package": "libsqlite3-0",
         "cve": "CVE-2026-145577",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "3.46.1-7+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|libsqlite3-0|CVE-2026-152923",
+        "platform": "linux/amd64",
+        "package": "libsqlite3-0",
+        "cve": "CVE-2026-152923",
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
@@ -5427,8 +5889,8 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
         "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": ""
+        "severity": "LOW",
+        "severity_source": "debian"
       },
       {
         "kind": "no-fix",
@@ -5441,8 +5903,8 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
         "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": ""
+        "severity": "LOW",
+        "severity_source": "debian"
       },
       {
         "kind": "no-fix",
@@ -5749,7 +6211,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5782,6 +6244,20 @@
       },
       {
         "kind": "no-fix",
+        "identity": "linux/amd64|locales|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "locales",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "2.41-12+deb13u6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
         "identity": "linux/amd64|login.defs|CVE-2007-5686",
         "platform": "linux/amd64",
         "package": "login.defs",
@@ -5789,7 +6265,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
@@ -5803,7 +6279,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": ""
@@ -5817,7 +6293,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
@@ -6111,7 +6587,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
@@ -6125,7 +6601,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": ""
@@ -6139,7 +6615,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
@@ -6157,6 +6633,104 @@
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|perl-base|CVE-2026-139841",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139841",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|perl-base|CVE-2026-139842",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139842",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|perl-base|CVE-2026-139843",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139843",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|perl-base|CVE-2026-139845",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139845",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|perl-base|CVE-2026-148636",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-148636",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|perl-base|CVE-2026-151128",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-151128",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|perl-base|CVE-2026-151129",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-151129",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
       },
       {
         "kind": "no-fix",
@@ -6786,7 +7360,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6799,7 +7373,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -6812,7 +7386,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -6825,7 +7399,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6838,7 +7412,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -6851,7 +7425,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -6864,7 +7438,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6877,7 +7451,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6929,7 +7503,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -6942,7 +7516,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -6955,7 +7529,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -6968,7 +7542,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -7605,7 +8179,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "1.22.22",
         "fixed_version": "",
-        "severity": "MEDIUM",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -8606,7 +9180,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "2.41-12+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -8633,6 +9207,19 @@
         "installed_version": "2.41-12+deb13u3",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libc-bin|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "libc-bin",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "2.41-12+deb13u3",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -9048,7 +9635,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "2.41-12+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -9075,6 +9662,19 @@
         "installed_version": "2.41-12+deb13u3",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libc-l10n|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "libc-l10n",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "2.41-12+deb13u3",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -9490,7 +10090,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "2.41-12+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -9517,6 +10117,19 @@
         "installed_version": "2.41-12+deb13u3",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libc6|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "libc6",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "2.41-12+deb13u3",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -9906,7 +10519,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -9919,7 +10532,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -9932,7 +10545,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -9945,7 +10558,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -9958,7 +10571,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -9971,7 +10584,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -9984,7 +10597,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -9997,7 +10610,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -10049,7 +10662,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -10062,7 +10675,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -10075,7 +10688,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -10088,7 +10701,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "8.14.1-2+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -10907,7 +11520,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "2.7.1-2",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -11795,6 +12408,97 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-144716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-71199",
         "platform": "linux/amd64",
         "package": "libgssapi-krb5-2",
@@ -12091,6 +12795,97 @@
         "installed_version": "1.21.3-5+deb13u1",
         "fixed_version": "1.21.3-5+deb13u2",
         "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-144716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -12393,6 +13188,97 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-144716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libkrb5-3|CVE-2026-71199",
         "platform": "linux/amd64",
         "package": "libkrb5-3",
@@ -12689,6 +13575,97 @@
         "installed_version": "1.21.3-5+deb13u1",
         "fixed_version": "1.21.3-5+deb13u2",
         "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-144716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1.21.3-5+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -13979,6 +14956,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libsqlite3-0|CVE-2026-119586",
+        "platform": "linux/amd64",
+        "package": "libsqlite3-0",
+        "cve": "CVE-2026-119586",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "3.46.1-7+deb13u1",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libsqlite3-0|CVE-2026-119591",
         "platform": "linux/amd64",
         "package": "libsqlite3-0",
@@ -14009,6 +14999,19 @@
         "platform": "linux/amd64",
         "package": "libsqlite3-0",
         "cve": "CVE-2026-145577",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "3.46.1-7+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libsqlite3-0|CVE-2026-152923",
+        "platform": "linux/amd64",
+        "package": "libsqlite3-0",
+        "cve": "CVE-2026-152923",
         "class": "os-pkgs",
         "type": "debian",
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
@@ -15717,8 +16720,8 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "2.12.7+dfsg+really2.9.14-2.1+deb13u2",
         "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": ""
+        "severity": "LOW",
+        "severity_source": "debian"
       },
       {
         "identity": "linux/amd64|libxml2|CVE-2026-137074",
@@ -15730,8 +16733,8 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "2.12.7+dfsg+really2.9.14-2.1+deb13u2",
         "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": ""
+        "severity": "LOW",
+        "severity_source": "debian"
       },
       {
         "identity": "linux/amd64|libxml2|CVE-2026-137075",
@@ -16133,7 +17136,7 @@
         "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
         "installed_version": "2.41-12+deb13u3",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -16160,6 +17163,19 @@
         "installed_version": "2.41-12+deb13u3",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|locales|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "locales",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "2.41-12+deb13u3",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -16420,6 +17436,19 @@
         "installed_version": "1:4.17.4-2",
         "fixed_version": "1:4.17.4-2+deb13u1",
         "severity": "LOW",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|login.defs|CVE-2026-150246",
+        "platform": "linux/amd64",
+        "package": "login.defs",
+        "cve": "CVE-2026-150246",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1:4.17.4-2",
+        "fixed_version": "1:4.17.5-0+deb13u1",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -18243,6 +19272,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|passwd|CVE-2026-150246",
+        "platform": "linux/amd64",
+        "package": "passwd",
+        "cve": "CVE-2026-150246",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "1:4.17.4-2",
+        "fixed_version": "1:4.17.5-0+deb13u1",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|passwd|TEMP-0628843-DBAD28",
         "platform": "linux/amd64",
         "package": "passwd",
@@ -18306,6 +19348,97 @@
         "fixed_version": "5.40.1-6+deb13u1",
         "severity": "CRITICAL",
         "severity_source": "nvd"
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-139841",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139841",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "5.40.1-6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-139842",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139842",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "5.40.1-6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-139843",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139843",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "5.40.1-6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-139845",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139845",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "5.40.1-6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-148636",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-148636",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "5.40.1-6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-151128",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-151128",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "5.40.1-6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-151129",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-151129",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "jellyfin/jellyfin@sha256:0b901391a662862eddb5dc55d244d7883cbb6236ef5b9a6ea82abc78a89819f0 (debian 13.5)",
+        "installed_version": "5.40.1-6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
       },
       {
         "identity": "linux/amd64|perl-base|CVE-2026-15534",
@@ -19034,7 +20167,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -19047,7 +20180,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -19060,7 +20193,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -19073,7 +20206,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -19086,7 +20219,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -19099,7 +20232,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -19112,7 +20245,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -19125,7 +20258,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -19177,7 +20310,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -19190,7 +20323,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -19203,7 +20336,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -19216,7 +20349,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -19658,7 +20791,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "1.22.22",
         "fixed_version": "",
-        "severity": "MEDIUM",
+        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -20425,7 +21558,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20452,6 +21585,19 @@
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libc-bin|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "libc-bin",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "2.41-12+deb13u6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20555,7 +21701,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20582,6 +21728,19 @@
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libc-l10n|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "libc-l10n",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "2.41-12+deb13u6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20685,7 +21844,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20712,6 +21871,19 @@
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
         "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libc6|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "libc6",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "2.41-12+deb13u6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20854,7 +22026,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20867,7 +22039,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -20880,7 +22052,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -20893,7 +22065,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20906,7 +22078,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -20919,7 +22091,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -20932,7 +22104,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20945,7 +22117,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -20997,7 +22169,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -21010,7 +22182,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -21023,7 +22195,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "LOW",
         "severity_source": ""
       },
       {
@@ -21036,7 +22208,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "8.14.1-2+deb13u7",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -21634,7 +22806,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.9.0-1~deb13u1",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -21963,6 +23135,97 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libgssapi-krb5-2|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libgssapi-krb5-2",
+        "cve": "CVE-2026-144716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libk5crypto3|CVE-2018-5709",
         "platform": "linux/amd64",
         "package": "libk5crypto3",
@@ -22019,6 +23282,97 @@
         "platform": "linux/amd64",
         "package": "libk5crypto3",
         "cve": "CVE-2026-107778",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libk5crypto3|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libk5crypto3",
+        "cve": "CVE-2026-144716",
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
@@ -22093,6 +23447,97 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5-3|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libkrb5-3",
+        "cve": "CVE-2026-144716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libkrb5support0|CVE-2018-5709",
         "platform": "linux/amd64",
         "package": "libkrb5support0",
@@ -22149,6 +23594,97 @@
         "platform": "linux/amd64",
         "package": "libkrb5support0",
         "cve": "CVE-2026-107778",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-131917",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-131917",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-131918",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-131918",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-137717",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-137717",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-138338",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-138338",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-144713",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-144713",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "UNKNOWN",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-144714",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-144714",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "1.21.3-5+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libkrb5support0|CVE-2026-144716",
+        "platform": "linux/amd64",
+        "package": "libkrb5support0",
+        "cve": "CVE-2026-144716",
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
@@ -22951,6 +24487,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|libsqlite3-0|CVE-2026-119586",
+        "platform": "linux/amd64",
+        "package": "libsqlite3-0",
+        "cve": "CVE-2026-119586",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "3.46.1-7+deb13u2",
+        "fixed_version": "",
+        "severity": "HIGH",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|libsqlite3-0|CVE-2026-119591",
         "platform": "linux/amd64",
         "package": "libsqlite3-0",
@@ -22981,6 +24530,19 @@
         "platform": "linux/amd64",
         "package": "libsqlite3-0",
         "cve": "CVE-2026-145577",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "3.46.1-7+deb13u2",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|libsqlite3-0|CVE-2026-152923",
+        "platform": "linux/amd64",
+        "package": "libsqlite3-0",
+        "cve": "CVE-2026-152923",
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
@@ -23740,8 +25302,8 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
         "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": ""
+        "severity": "LOW",
+        "severity_source": "debian"
       },
       {
         "identity": "linux/amd64|libxml2|CVE-2026-137074",
@@ -23753,8 +25315,8 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
         "fixed_version": "",
-        "severity": "MEDIUM",
-        "severity_source": ""
+        "severity": "LOW",
+        "severity_source": "debian"
       },
       {
         "identity": "linux/amd64|libxml2|CVE-2026-137075",
@@ -24039,7 +25601,7 @@
         "target": "candidate-final.tar (debian 13.8)",
         "installed_version": "2.41-12+deb13u6",
         "fixed_version": "",
-        "severity": "UNKNOWN",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -24069,6 +25631,19 @@
         "severity_source": ""
       },
       {
+        "identity": "linux/amd64|locales|CVE-2026-148716",
+        "platform": "linux/amd64",
+        "package": "locales",
+        "cve": "CVE-2026-148716",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "2.41-12+deb13u6",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
         "identity": "linux/amd64|login.defs|CVE-2007-5686",
         "platform": "linux/amd64",
         "package": "login.defs",
@@ -24076,7 +25651,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
@@ -24089,7 +25664,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": ""
@@ -24102,7 +25677,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
@@ -24375,7 +25950,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
@@ -24388,7 +25963,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": ""
@@ -24401,7 +25976,7 @@
         "class": "os-pkgs",
         "type": "debian",
         "target": "candidate-final.tar (debian 13.8)",
-        "installed_version": "1:4.17.4-2+deb13u1",
+        "installed_version": "1:4.17.5-0+deb13u1",
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
@@ -24418,6 +25993,97 @@
         "fixed_version": "",
         "severity": "LOW",
         "severity_source": "debian"
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-139841",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139841",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-139842",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139842",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-139843",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139843",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-139845",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-139845",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-148636",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-148636",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-151128",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-151128",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
+      },
+      {
+        "identity": "linux/amd64|perl-base|CVE-2026-151129",
+        "platform": "linux/amd64",
+        "package": "perl-base",
+        "cve": "CVE-2026-151129",
+        "class": "os-pkgs",
+        "type": "debian",
+        "target": "candidate-final.tar (debian 13.8)",
+        "installed_version": "5.40.1-6+deb13u1",
+        "fixed_version": "",
+        "severity": "MEDIUM",
+        "severity_source": ""
       },
       {
         "identity": "linux/amd64|perl-base|CVE-2026-15534",
@@ -24683,6 +26349,7 @@
         "CVE-2026-136270",
         "CVE-2026-14456",
         "CVE-2026-14457",
+        "CVE-2026-150246",
         "CVE-2026-1757",
         "CVE-2026-18374",
         "CVE-2026-18798",
@@ -24924,6 +26591,7 @@
         "CVE-2026-119377",
         "CVE-2026-119378",
         "CVE-2026-119379",
+        "CVE-2026-119586",
         "CVE-2026-119591",
         "CVE-2026-11979",
         "CVE-2026-12064",
@@ -24939,6 +26607,8 @@
         "CVE-2026-127231",
         "CVE-2026-128241",
         "CVE-2026-129483",
+        "CVE-2026-131917",
+        "CVE-2026-131918",
         "CVE-2026-134703",
         "CVE-2026-13608",
         "CVE-2026-137067",
@@ -24952,18 +26622,32 @@
         "CVE-2026-137079",
         "CVE-2026-137082",
         "CVE-2026-13757",
+        "CVE-2026-137717",
         "CVE-2026-137898",
         "CVE-2026-137951",
         "CVE-2026-137992",
+        "CVE-2026-138338",
+        "CVE-2026-139841",
+        "CVE-2026-139842",
+        "CVE-2026-139843",
+        "CVE-2026-139845",
         "CVE-2026-139881",
         "CVE-2026-141595",
         "CVE-2026-141596",
+        "CVE-2026-144713",
+        "CVE-2026-144714",
+        "CVE-2026-144716",
         "CVE-2026-145112",
         "CVE-2026-145576",
         "CVE-2026-145577",
         "CVE-2026-146837",
         "CVE-2026-146838",
+        "CVE-2026-148636",
+        "CVE-2026-148716",
         "CVE-2026-15059",
+        "CVE-2026-151128",
+        "CVE-2026-151129",
+        "CVE-2026-152923",
         "CVE-2026-15534",
         "CVE-2026-16742",
         "CVE-2026-18477",
@@ -25375,7 +27059,7 @@
         "name": "login.defs",
         "change": "upgraded",
         "before": "1:4.17.4-2",
-        "after": "1:4.17.4-2+deb13u1"
+        "after": "1:4.17.5-0+deb13u1"
       },
       {
         "ecosystem": "debian",
@@ -25403,7 +27087,7 @@
         "name": "passwd",
         "change": "upgraded",
         "before": "1:4.17.4-2",
-        "after": "1:4.17.4-2+deb13u1"
+        "after": "1:4.17.5-0+deb13u1"
       },
       {
         "ecosystem": "debian",
@@ -25456,15 +27140,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-09T17:25:29Z",
-      "finished_at": "2026-12-09T17:26:59Z",
+      "started_at": "2026-12-18T10:07:11Z",
+      "finished_at": "2026-12-18T10:08:41Z",
       "duration_seconds": 90.1
     },
     "health": {
       "defined": true,
       "final_status": "healthy"
     },
-    "runner": "GitHub Actions 1000023309",
+    "runner": "GitHub Actions 1000025073",
     "baseline": {
       "entrypoint": [
         "/jellyfin/jellyfin"
@@ -25491,34 +27175,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-09T17:28:34Z",
+  "promoted_at": "2026-12-18T10:10:21Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "a3a75e282e6aaccdf0d4ac02e97ff45e908e4592e70546de2091e009a179fe7c",
-      "attachment_sha256": "4d3c053fe5bc057297b68ed98adfb8ae159339004f6420dad926a113f835c969",
+      "bundle_sha256": "7f7b1d0c86941339f99605b5a69a6144e04c85964e955c39eb2a1f9156684eee",
+      "attachment_sha256": "c56c2c8a1784f3633c38bcfa86400d126f9aad65ab22249acf41c5d3b8c26895",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "2a604c88eb269b2cad4a7094ee9888eb9fdd4cee2b42316f99ce063bacffc0fd",
-      "bundle_sha256": "7c131b954d873dbc311bc9db123e16cf76d4ea5adc835a7da46eddff99e735c1",
-      "attachment_sha256": "2a65b1596da555662aaf02983ae7dc73c3a19bb658a29c9780253de8d7e227bc"
+      "predicate_sha256": "246743dcd951b9a75184244e8f4b91df69da7873ea7073a74b61e1268c671fc3",
+      "bundle_sha256": "e7aadea6e66c8fddda046558a83979604bdb3b7ae627269fa037d1c02d865f4a",
+      "attachment_sha256": "fce99913f8748e483c822ca2ff023f3bf2a48a7ef8595de375f2514fd2d0605a"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "xq4dODILuLWSJVj6XBg6Vbwo+NSu/3BR6ZBT+yQbCNs=",
+        "inclusion_root_hash": "yXvqBUEAPI9oFCkQVSUvpUgeenZcfn7ZL8q7B0gakQs=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4313218819,
-        "signed_entry_timestamp": "MEUCIGR75fF5AthV5M5JrIyyy1jW3Ujvjb3T/yrMVMc8EgwTAiEA6kBjG57ALGI47Wcg2gidGrdndUyHQ0A9fcMv+demdds="
+        "log_index": 4463027214,
+        "signed_entry_timestamp": "MEUCIDDghTYqeUqIFdM+GTQ1TaxO6XBT4FdJdI/zQwz/akqIAiEAmwEFmCf59PG/H1ZcrTV3I7NQmfx4hjzoRvT9O47yC0Q="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "kIv0RPaD18XxiyAkCnJ27MOiG6NnXwGPvYby0AcS4wM=",
+        "inclusion_root_hash": "5IIZAXZe04f/gz9HcfDSLFfvJS6AuFZngUIOIfXOikA=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4313221607,
-        "signed_entry_timestamp": "MEUCIFVIQREf5DBpQ8c2VYSuLsNpIynU3K7ckB8Wsmsaj/qBAiEAr6PFZfpwDm4H0r8vghdwVKvC55U0dr+1DgD4AoiAjLw="
+        "log_index": 4463027792,
+        "signed_entry_timestamp": "MEYCIQDQEU/cf6qsmpnb3n8kwJW6Io/jCk99rBqZPmS0Sfu6YQIhALyfW8Y5/e2onkXPWeOJ7xralIZKk4+oDLTwxAlCI5aE"
       }
     },
     "tools": {
