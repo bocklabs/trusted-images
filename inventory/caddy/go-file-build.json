@@ -1,7 +1,7 @@
 {
   "schema": "trusted-images.bocklabs.dev/go-file-build-v1",
-  "ref": "ghcr.io/bocklabs/caddy:2.11.9-alpine-bocklabs.3@sha256:362a11fcbec1cae021daaccbd4ce66eeb9b3b23cd6a303f2e697f3cb95f9300d",
-  "config_digest": "sha256:e82b8970ef569e5e8a4b56666cb868b256ebfb0ef429929e2e57816441d8d51c",
+  "ref": "ghcr.io/bocklabs/caddy:2.11.9-alpine-bocklabs.4@sha256:ab24a1688bf8d85cf8de422d4e37a1cfc786fea3da97307986cb76f8bd3f95c5",
+  "config_digest": "sha256:89b9c4d6c7cd0a69702fe2747c9c8cd82f2dc808617cf1d9b6c10573944e525d",
   "upstream_child_digest": "sha256:fc9cbc100585871d18d4e451cca7021785c90a7006087427ae5ceb3e4efe6424",
   "target": "usr/bin/caddy",
   "module": "caddy",
@@ -31,6 +31,6 @@
     "versioned_go_package_count": 147,
     "vcs_revision": "0d98caea58f794f88e709b1bef2880996a471bca"
   },
-  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/47024914010",
+  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/50471686467",
   "limitation": "The scanned package has no version. Coverage is limited to the reviewed binary; vulnerability coverage is not established for the unversioned package."
 }
