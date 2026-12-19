@@ -1,7 +1,7 @@
 {
   "schema": "trusted-images.bocklabs.dev/go-file-build-v1",
-  "ref": "ghcr.io/bocklabs/grafana:13.4.0-bocklabs.1@sha256:dcde9d440edff9212ae5f9d7e02c28e3a19e1b35415e707fe48e917c2172ff60",
-  "config_digest": "sha256:b7b8ae952704eb17d0991918def54d01be8bd738de845f4cc9e8f0fbf060d39d",
+  "ref": "ghcr.io/bocklabs/grafana:13.4.0-bocklabs.2@sha256:0db2e5e072e7edc9163adb311e3b26baed0f1e5a48f5b61fea96dc6aa136f850",
+  "config_digest": "sha256:23ec4b15cce5252b53ca0685db026f5d419fac286ed5382236bc9c7d0501cc07",
   "upstream_child_digest": "sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5",
   "target": "usr/share/grafana/bin/grafana",
   "module": "github.com/grafana/grafana",
@@ -34,6 +34,6 @@
     "go_package_count": 513,
     "versioned_go_package_count": 476
   },
-  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/48621691501",
+  "evidence_run": "https://github.com/bocklabs/trusted-images/actions/runs/50471705527",
   "limitation": "The scanned package has no version. Coverage is limited to the reviewed binary; vulnerability coverage is not established for the unversioned package."
 }
