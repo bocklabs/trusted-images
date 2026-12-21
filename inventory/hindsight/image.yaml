@@ -5,8 +5,8 @@ metadata:
 spec:
   upstream:
     ref: ghcr.io/vectorize-io/hindsight
-    tag: 1.3.3
-    digest: sha256:02d0e7a6abf72f3cc20e86bc2baf2086492064fafeec3c8bbf438313c7cbabfd
+    tag: 1.4.0
+    digest: sha256:608bcc867c373e7f2728d192b1c24def4f45ccbf2b31b3275fe16296ed2d59a2
   destination:
     package: ghcr.io/bocklabs/hindsight
   patchPolicy: enabled
