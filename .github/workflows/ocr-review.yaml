@@ -24,7 +24,7 @@ jobs:
           node-version: 26
 
       - name: Run OpenCodeReview
-        uses: alibaba/open-code-review@b3d51d1260798705a67a6e771b5d2c1b35d1bc79 # v1.14.17
+        uses: alibaba/open-code-review@b4f617a60f22ba6f158e41b7a3884681cac18ce0 # v1.15.0
         with:
           llm_url: ${{ secrets.OCR_LLM_URL }}
           llm_auth_token: ${{ secrets.OCR_LLM_AUTH_TOKEN }}
