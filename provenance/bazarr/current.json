@@ -4,44 +4,44 @@
   "upstream": {
     "ref": "linuxserver/bazarr",
     "tag": "1.6.3",
-    "digest": "sha256:eadd15749fabef3d6a8e4c65488bf71ee4df82e16c8bc7a030abedb0078d3fdb",
-    "index_digest": "sha256:eadd15749fabef3d6a8e4c65488bf71ee4df82e16c8bc7a030abedb0078d3fdb",
+    "digest": "sha256:80949d78aac6b9b1fb7a242b480e74b0370a80be966fc14bdd2133ecd93098fa",
+    "index_digest": "sha256:80949d78aac6b9b1fb7a242b480e74b0370a80be966fc14bdd2133ecd93098fa",
     "media_type": "application/vnd.oci.image.index.v1+json",
     "selected_platform": "linux/amd64",
-    "selected_child_digest": "sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd"
+    "selected_child_digest": "sha256:2d7c552d6fdd3c5da3f95f9c0c8dda9dd67f776ece05678ce3b4322a110853f1"
   },
   "internal": {
     "package": "ghcr.io/bocklabs/bazarr",
-    "tag": "1.6.3-bocklabs.2",
-    "digest": "sha256:6cc617b6efad378e9de867cd0c40968dc7572782bd6529e637455e16cbc394de",
+    "tag": "1.6.3-bocklabs.3",
+    "digest": "sha256:2d7c552d6fdd3c5da3f95f9c0c8dda9dd67f776ece05678ce3b4322a110853f1",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/50271834938",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/51226258496",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
   "tools": {
     "trivy": "0.76.2",
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
-    "copa": "0.15.0",
+    "copa": null,
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:467edb06cc8e897bd29d5ea3e8b2bba214b7e78d55c117845b9056c5210b51fd"
+    "skopeo_image_digest": "sha256:b52de301af8d3238e8de9d21dabf1d7e45181e2d8145c2fc8b036262de7be432"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:e25814b3c9f0dc4a33f37e7f5dc1d29745aa5bf526c49222e6378a532bcac393",
-      "updated_at": "2026-12-18 07:06:25.567752794 +0000 UTC"
+      "check_bundle_digest": "sha256:73b5457887df050340c839a23db6554399d394eecc437335472951503f36341a",
+      "updated_at": "2026-12-22 07:12:42.902602096 +0000 UTC"
     },
-    "full_report_sha256": "60ed1406799654d9f6a6ceea2b4b56d86a98637c7c3b12109e4f9959ca77d33f",
-    "copa_report_sha256": "fc6b6914225cd6cb3b4fed820bb350dc2b59d9e111c939418c8a51f8ae1d098e",
-    "decision_sha256": "6ab0a8a9ae3cbbeb9913b41cf1d339c3548e791bcb1c9541bf2de62cb16eabd1",
+    "full_report_sha256": "2b51f00b30e1afb94e0880421053c324ea12af2750dca32fb3045f39b0da3030",
+    "copa_report_sha256": "2ac53fca9376739b8512e8ecd115dee751fb9ac8673ecc6c0821d5a996b20a11",
+    "decision_sha256": "845bd84097b36b6a3b4c86c8e1f4f2d15a5b9df8e8f6853f54fdce91ab069c28",
     "reports": {
-      "before_sha256": "5fad79ea85498a281013ad4cdc8c165a91f887bdab217fa79e6746f4e814d886",
-      "final_sha256": "60ed1406799654d9f6a6ceea2b4b56d86a98637c7c3b12109e4f9959ca77d33f",
-      "fixable_sha256": "fc6b6914225cd6cb3b4fed820bb350dc2b59d9e111c939418c8a51f8ae1d098e"
+      "before_sha256": "2b51f00b30e1afb94e0880421053c324ea12af2750dca32fb3045f39b0da3030",
+      "final_sha256": "2b51f00b30e1afb94e0880421053c324ea12af2750dca32fb3045f39b0da3030",
+      "fixable_sha256": "2ac53fca9376739b8512e8ecd115dee751fb9ac8673ecc6c0821d5a996b20a11"
     },
     "secobserve": {
       "product": "trusted-images",
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
-        "fetched_at": "2026-12-18T10:05:12Z",
-        "catalogVersion": "2026.12.17",
-        "dateReleased": "2026-12-17T20:04:47.4534Z"
+        "sha256": "2c17d8620652379dd0c5bbf42700ec7ab6176e190d50008ec1ad0a8393dc9e5c",
+        "fetched_at": "2026-12-23T02:17:39Z",
+        "catalogVersion": "2026.12.22",
+        "dateReleased": "2026-12-22T17:44:22.387Z"
       }
     },
     "acceptance": null,
@@ -64,22 +64,19 @@
       "disabled": false
     },
     "copa": {
-      "classification": "succeeded",
-      "original_child_input": true,
-      "mode": "comprehensive",
-      "release": "0.15.0",
-      "source_sha": "bce7b4305e378558f20420aa2ca48686cec850d0",
-      "runtime_digest": "sha256:b20772e7b2ec82d94d5350a2e70f9281ce70fc7296d1f839f3f1cc38d605995b",
+      "classification": "not-required",
+      "original_child_input": false,
+      "mode": "not-required",
+      "release": null,
+      "source_sha": null,
+      "runtime_digest": null,
       "limitation": null
     },
-    "remediation": {
-      "need_sha256": "fba9f6afc84a8b243726a1596636dda9be8d45b2777557daff2aeeb0bf5679be"
-    },
     "supersedes": {
-      "higher_upstream": false,
-      "original_child_selected": false
+      "higher_upstream": true,
+      "original_child_selected": true
     },
-    "outcome": "eligible with no-fix warnings: CVE-2024-28397:HIGH:ghsa,CVE-2026-114605:HIGH:ghsa,CVE-2026-128089:HIGH:ghsa,CVE-2024-23342:HIGH:ghsa,CVE-2026-49272:HIGH:ghsa,CVE-2026-85394:CRITICAL:ghsa,CVE-2026-140095:HIGH:ghsa,CVE-2025-47273:HIGH:ghsa,CVE-2026-59890:MEDIUM:ghsa,GHSA-xmj3-9gf7-h52w:LOW:ghsa,CVE-2026-126190:HIGH:ghsa,CVE-2026-126191:HIGH:ghsa,CVE-2026-126193:MEDIUM:ghsa",
+    "outcome": "eligible with no-fix warnings: CVE-2024-28397:HIGH:ghsa,CVE-2026-114605:HIGH:ghsa,CVE-2026-128089:HIGH:ghsa,CVE-2024-23342:HIGH:ghsa,CVE-2026-49272:HIGH:ghsa,CVE-2026-137940:MEDIUM:ghsa,CVE-2026-85394:CRITICAL:ghsa,CVE-2026-140095:HIGH:ghsa,CVE-2025-47273:HIGH:ghsa,CVE-2026-59890:MEDIUM:ghsa,GHSA-xmj3-9gf7-h52w:LOW:ghsa,CVE-2026-126190:HIGH:ghsa,CVE-2026-126191:HIGH:ghsa,CVE-2026-126193:MEDIUM:ghsa",
     "eligible": true,
     "warnings": [
       {
@@ -150,6 +147,20 @@
         "installed_version": "4.0.0",
         "fixed_version": "4.0.1",
         "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:python-pkg:Python:pillow:lsiopy%2Flib%2Fpython3.12%2Fsite-packages%2Fpillow-13.0.0.dist-info%2FMETADATA|CVE-2026-137940",
+        "platform": "linux/amd64",
+        "package": "pillow",
+        "cve": "CVE-2026-137940",
+        "class": "lang-pkgs",
+        "type": "python-pkg",
+        "target": "Python",
+        "installed_version": "13.0.0",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": "ghsa"
       },
       {
@@ -269,136 +280,6 @@
   "cves": {
     "before": [
       {
-        "identity": "linux/amd64|busybox-binsh|CVE-2025-60876",
-        "platform": "linux/amd64",
-        "package": "busybox-binsh",
-        "cve": "CVE-2025-60876",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r34",
-        "severity": "LOW",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|busybox-binsh|CVE-2026-124747",
-        "platform": "linux/amd64",
-        "package": "busybox-binsh",
-        "cve": "CVE-2026-124747",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r34",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|busybox-binsh|CVE-2026-38753",
-        "platform": "linux/amd64",
-        "package": "busybox-binsh",
-        "cve": "CVE-2026-38753",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r33",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|busybox-binsh|CVE-2026-38754",
-        "platform": "linux/amd64",
-        "package": "busybox-binsh",
-        "cve": "CVE-2026-38754",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r32",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|busybox-binsh|CVE-2026-38755",
-        "platform": "linux/amd64",
-        "package": "busybox-binsh",
-        "cve": "CVE-2026-38755",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r34",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|busybox|CVE-2025-60876",
-        "platform": "linux/amd64",
-        "package": "busybox",
-        "cve": "CVE-2025-60876",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r34",
-        "severity": "LOW",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|busybox|CVE-2026-124747",
-        "platform": "linux/amd64",
-        "package": "busybox",
-        "cve": "CVE-2026-124747",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r34",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|busybox|CVE-2026-38753",
-        "platform": "linux/amd64",
-        "package": "busybox",
-        "cve": "CVE-2026-38753",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r33",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|busybox|CVE-2026-38754",
-        "platform": "linux/amd64",
-        "package": "busybox",
-        "cve": "CVE-2026-38754",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r32",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|busybox|CVE-2026-38755",
-        "platform": "linux/amd64",
-        "package": "busybox",
-        "cve": "CVE-2026-38755",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r34",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
         "identity": "linux/amd64|lang-pkgs:python-pkg:Python:Js2Py:app%2Fbazarr%2Fbin%2Flibs%2FJs2Py-0.74.dist-info%2FMETADATA|CVE-2024-28397",
         "platform": "linux/amd64",
         "package": "Js2Py",
@@ -461,6 +342,19 @@
         "installed_version": "4.0.0",
         "fixed_version": "4.0.1",
         "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:python-pkg:Python:pillow:lsiopy%2Flib%2Fpython3.12%2Fsite-packages%2Fpillow-13.0.0.dist-info%2FMETADATA|CVE-2026-137940",
+        "platform": "linux/amd64",
+        "package": "pillow",
+        "cve": "CVE-2026-137940",
+        "class": "lang-pkgs",
+        "type": "python-pkg",
+        "target": "Python",
+        "installed_version": "13.0.0",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": "ghsa"
       },
       {
@@ -566,214 +460,6 @@
         "fixed_version": "3.0.2",
         "severity": "MEDIUM",
         "severity_source": "ghsa"
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119371",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119371",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119372",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119372",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119373",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119373",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119374",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119374",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119375",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119375",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119376",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119376",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119377",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119377",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "LOW",
-        "severity_source": "nvd"
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119378",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119378",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119379",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119379",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119586",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119586",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r1",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|sqlite-libs|CVE-2026-119591",
-        "platform": "linux/amd64",
-        "package": "sqlite-libs",
-        "cve": "CVE-2026-119591",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "3.53.4-r0",
-        "fixed_version": "3.54.1-r0",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|ssl_client|CVE-2025-60876",
-        "platform": "linux/amd64",
-        "package": "ssl_client",
-        "cve": "CVE-2025-60876",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r34",
-        "severity": "LOW",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|ssl_client|CVE-2026-124747",
-        "platform": "linux/amd64",
-        "package": "ssl_client",
-        "cve": "CVE-2026-124747",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r34",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|ssl_client|CVE-2026-38753",
-        "platform": "linux/amd64",
-        "package": "ssl_client",
-        "cve": "CVE-2026-38753",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r33",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|ssl_client|CVE-2026-38754",
-        "platform": "linux/amd64",
-        "package": "ssl_client",
-        "cve": "CVE-2026-38754",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r32",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|ssl_client|CVE-2026-38755",
-        "platform": "linux/amd64",
-        "package": "ssl_client",
-        "cve": "CVE-2026-38755",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "linuxserver/bazarr@sha256:441cdf39e49ab2a972561742285c263fa885f592b513bec503cb9bb4c12cf8cd (alpine 3.23.8)",
-        "installed_version": "1.37.0-r31",
-        "fixed_version": "1.37.0-r34",
-        "severity": "MEDIUM",
-        "severity_source": ""
       }
     ],
     "final": [
@@ -840,6 +526,19 @@
         "installed_version": "4.0.0",
         "fixed_version": "4.0.1",
         "severity": "HIGH",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:python-pkg:Python:pillow:lsiopy%2Flib%2Fpython3.12%2Fsite-packages%2Fpillow-13.0.0.dist-info%2FMETADATA|CVE-2026-137940",
+        "platform": "linux/amd64",
+        "package": "pillow",
+        "cve": "CVE-2026-137940",
+        "class": "lang-pkgs",
+        "type": "python-pkg",
+        "target": "Python",
+        "installed_version": "13.0.0",
+        "fixed_version": "",
+        "severity": "MEDIUM",
         "severity_source": "ghsa"
       },
       {
@@ -948,24 +647,7 @@
       }
     ],
     "summary": {
-      "resolved": [
-        "CVE-2025-60876",
-        "CVE-2026-119371",
-        "CVE-2026-119372",
-        "CVE-2026-119373",
-        "CVE-2026-119374",
-        "CVE-2026-119375",
-        "CVE-2026-119376",
-        "CVE-2026-119377",
-        "CVE-2026-119378",
-        "CVE-2026-119379",
-        "CVE-2026-119586",
-        "CVE-2026-119591",
-        "CVE-2026-124747",
-        "CVE-2026-38753",
-        "CVE-2026-38754",
-        "CVE-2026-38755"
-      ],
+      "resolved": [],
       "remaining": [
         "CVE-2024-23342",
         "CVE-2024-28397",
@@ -975,6 +657,7 @@
         "CVE-2026-126191",
         "CVE-2026-126193",
         "CVE-2026-128089",
+        "CVE-2026-137940",
         "CVE-2026-140095",
         "CVE-2026-49272",
         "CVE-2026-59890",
@@ -986,36 +669,7 @@
     }
   },
   "packages": {
-    "changes": [
-      {
-        "ecosystem": "alpine",
-        "name": "busybox",
-        "change": "upgraded",
-        "before": "1.37.0-r31",
-        "after": "1.37.0-r34"
-      },
-      {
-        "ecosystem": "alpine",
-        "name": "busybox-binsh",
-        "change": "upgraded",
-        "before": "1.37.0-r31",
-        "after": "1.37.0-r34"
-      },
-      {
-        "ecosystem": "alpine",
-        "name": "sqlite-libs",
-        "change": "upgraded",
-        "before": "3.53.4-r0",
-        "after": "3.54.1-r1"
-      },
-      {
-        "ecosystem": "alpine",
-        "name": "ssl_client",
-        "change": "upgraded",
-        "before": "1.37.0-r31",
-        "after": "1.37.0-r34"
-      }
-    ],
+    "changes": [],
     "downgrades": [],
     "downgrade_blocked": false
   },
@@ -1042,15 +696,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-18T10:04:35Z",
-      "finished_at": "2026-12-18T10:05:12Z",
-      "duration_seconds": 36.6
+      "started_at": "2026-12-23T02:16:55Z",
+      "finished_at": "2026-12-23T02:17:39Z",
+      "duration_seconds": 44.0
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000025065",
+    "runner": "GitHub Actions 1000026501",
     "baseline": {
       "entrypoint": [
         "/init"
@@ -1070,38 +724,38 @@
       ]
     }
   },
-  "promoted_at": "2026-12-18T10:06:39Z",
+  "promoted_at": "2026-12-23T02:19:11Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "b5132dbea3943dabeb7192ee8385c0198a64000fc71630912c894f58405532e6",
-      "attachment_sha256": "b758ecf2a324214feb3f267e79c73033d7b669527cd85d8abf6a36a119c001bf",
+      "bundle_sha256": "dfd4d95a74d38fe62b990605f318b905c89de2ed0d077fd5c95a43956bc9b621",
+      "attachment_sha256": "296853633ba80f412a19073e4e20cbb309823fc572c16a138ffa6e6f12e4fd97",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "9b1118562dbf7d8c1f0987006c3761b34b0afb03c96af98b2e82d6ddde9e3ac1",
-      "bundle_sha256": "72063960bad15c651707a14993c54dab0095e9c190a484c04192c9e6d0f81ed2",
-      "attachment_sha256": "40cbb609f5a4ef8bf3818f8f6d6f441dbf5b0fbd83c4cb96139e506cf0a7abe0"
+      "predicate_sha256": "92abe909e5daf8e53ebcf6a5c6abfa43927f6dee522de6a96db3c94c8e7afebb",
+      "bundle_sha256": "dfa360d5520b77f4ef1ebdd745ca6724bee1ea0c0e7e4f4f743026eb7d80e3c1",
+      "attachment_sha256": "f16c111e11d927d64bb998cfff8fdb001bf1138708f7df1273f79a0227d2d242"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "9Pqn6RB8VbfqPqD1MIWZ9vqsMKQL1jnELfbDHl9hEIs=",
+        "inclusion_root_hash": "hVTJPbw4F4QjGD+svkDUM3iv3dtMeL2nAQ59kS+pYh8=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4462971874,
-        "signed_entry_timestamp": "MEUCIQCmO0oFj0dIoHzm9RMkwKmuTD2sqabcZPHh7LY1Q9JopAIgPud9gvKyF6JPpy+b82DNrqhVZtS5GJqCH/MW+g/NyUo="
+        "log_index": 4556142101,
+        "signed_entry_timestamp": "MEUCIBOwHHsWVlZUOm6Z80zi5vXfbRiGeLd0kbM2kQE1JIvyAiEAuqH783ZWiAG7pUB2GHBUgTmQJ/AeokFYoZCUFsMLKIc="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "Wgy8SfUp7cu50/O2+LPyHk89iT4nalXvxTpskL63Vfo=",
+        "inclusion_root_hash": "onzkSg047GzcX7RdJOtB3ViQd7qRte7721VcuOxW4cM=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4462973026,
-        "signed_entry_timestamp": "MEQCIGcg56z8Dea1hxcad3rYMwo5IU1eXIM7Xlabq5o6hHp/AiAjKm059OlbYO9JVJ7o+ZLZ7q+q6rqmBbnNnOd7Qatdkg=="
+        "log_index": 4556143872,
+        "signed_entry_timestamp": "MEUCIAT254bmpohk78Jc7qE3U51RNYzoFvf9g8AHtvB38pA/AiEAyMVeLnsMwCFQ+IgmRtNCYvgX9wjIq981JFYxsBPFAdw="
       }
     },
     "tools": {
-      "cosign": "v3.1.6",
+      "cosign": "v3.1.7",
       "trivy": "0.76.2"
     }
   }
