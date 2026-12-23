@@ -3,23 +3,23 @@
   "app": "grafana",
   "upstream": {
     "ref": "grafana/grafana",
-    "tag": "13.4.0",
-    "digest": "sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2",
-    "index_digest": "sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2",
+    "tag": "13.4.1",
+    "digest": "sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7",
+    "index_digest": "sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7",
     "media_type": "application/vnd.docker.distribution.manifest.list.v2+json",
     "selected_platform": "linux/amd64",
-    "selected_child_digest": "sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5"
+    "selected_child_digest": "sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1"
   },
   "internal": {
     "package": "ghcr.io/bocklabs/grafana",
-    "tag": "13.4.0-bocklabs.2",
-    "digest": "sha256:0db2e5e072e7edc9163adb311e3b26baed0f1e5a48f5b61fea96dc6aa136f850",
+    "tag": "13.4.1-bocklabs.1",
+    "digest": "sha256:23553ddb71fa3852ad9704ba0fceb3425d41d8a2e364a3451331d37824602ded",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/50271878411",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/51223596283",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,24 +28,24 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:467edb06cc8e897bd29d5ea3e8b2bba214b7e78d55c117845b9056c5210b51fd"
+    "skopeo_image_digest": "sha256:b52de301af8d3238e8de9d21dabf1d7e45181e2d8145c2fc8b036262de7be432"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:e25814b3c9f0dc4a33f37e7f5dc1d29745aa5bf526c49222e6378a532bcac393",
-      "updated_at": "2026-12-18 07:06:25.567752794 +0000 UTC"
+      "check_bundle_digest": "sha256:73b5457887df050340c839a23db6554399d394eecc437335472951503f36341a",
+      "updated_at": "2026-12-22 07:12:42.902602096 +0000 UTC"
     },
-    "full_report_sha256": "dd1c30dc38750eaa815194bdf9262151129f0a6394ef215ae66416cd584e5c4f",
-    "copa_report_sha256": "c11e7b77fca2ccb04f1ad0e2a0f67b6b38918b71817c6b4ee9849ca56e60304e",
-    "decision_sha256": "46d9ae4a75b85024aa19055d3e57c1aee362b39e6dd29400eecfd4d5e1fa8fb4",
+    "full_report_sha256": "138c3c9bfe7793eb03e432bd5b96a1da664deb517072d6331bf70f9d7a345906",
+    "copa_report_sha256": "a2b67b13c5fd606b7024c75e999d7e45dfbc82a10be4576537beccca8595b663",
+    "decision_sha256": "77b606fd168e160c355a74b24979ea54c5a1486e2413aabea0fe178b96a5df13",
     "reports": {
-      "before_sha256": "5502c75eef281e0762ed23ae8dd1ac12117f653b03f523dbc48360f10c0b62da",
-      "final_sha256": "dd1c30dc38750eaa815194bdf9262151129f0a6394ef215ae66416cd584e5c4f",
-      "fixable_sha256": "c11e7b77fca2ccb04f1ad0e2a0f67b6b38918b71817c6b4ee9849ca56e60304e"
+      "before_sha256": "1aabfe3a216765521eb56a4536c800f749084f4224f9e03b1e36123b8deb9be2",
+      "final_sha256": "138c3c9bfe7793eb03e432bd5b96a1da664deb517072d6331bf70f9d7a345906",
+      "fixable_sha256": "a2b67b13c5fd606b7024c75e999d7e45dfbc82a10be4576537beccca8595b663"
     },
     "secobserve": {
       "product": "trusted-images",
-      "origin": "grafana/grafana:13.4.0"
+      "origin": "grafana/grafana:13.4.1"
     }
   },
   "policy": {
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
-        "fetched_at": "2026-12-18T10:06:29Z",
-        "catalogVersion": "2026.12.17",
-        "dateReleased": "2026-12-17T20:04:47.4534Z"
+        "sha256": "2c17d8620652379dd0c5bbf42700ec7ab6176e190d50008ec1ad0a8393dc9e5c",
+        "fetched_at": "2026-12-23T02:05:27Z",
+        "catalogVersion": "2026.12.22",
+        "dateReleased": "2026-12-22T17:44:22.387Z"
       }
     },
     "acceptance": null,
@@ -72,128 +72,13 @@
       "runtime_digest": "sha256:b20772e7b2ec82d94d5350a2e70f9281ce70fc7296d1f839f3f1cc38d605995b",
       "limitation": null
     },
-    "remediation": {
-      "need_sha256": "129925603adad03645a7d358a60200f312fbb697a46c7db1b3b7038ea2d8ee54"
-    },
     "supersedes": {
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,GO-2026-5932:UNKNOWN:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-21728:HIGH:ghsa,CVE-2026-28377:HIGH:ghsa,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:HIGH:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:",
+    "outcome": "eligible with no-fix warnings: CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-128085:MEDIUM:ghsa,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-21728:HIGH:ghsa,CVE-2026-28377:HIGH:ghsa,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97044:HIGH:,CVE-2026-97047:MEDIUM:,CVE-2026-97048:HIGH:,CVE-2026-97049:HIGH:,CVE-2026-97050:HIGH:,CVE-2026-97053:HIGH:,CVE-2026-97054:MEDIUM:",
     "eligible": true,
     "warnings": [
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v0.63.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v0.63.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97048",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97048",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97049",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97049",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97053",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97053",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
       {
         "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fcloudwatch%2Fgpx_grafana_cloudwatch_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
@@ -219,7 +104,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -247,7 +132,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -322,160 +207,6 @@
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97048",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97048",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97049",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97049",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97053",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97053",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97054",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97054",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-azure-monitor-datasource%2Fgpx_grafana-azure-monitor-datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-azure-monitor-datasource%2Fgpx_grafana-azure-monitor-datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-azure-monitor-datasource%2Fgpx_grafana-azure-monitor-datasource_linux_amd64:stdlib|CVE-2026-97044",
         "platform": "linux/amd64",
         "package": "stdlib",
@@ -499,7 +230,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -583,7 +314,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -595,7 +326,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -609,9 +340,9 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -623,7 +354,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -637,7 +368,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -651,7 +382,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -665,23 +396,9 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-postgresql-datasource%2Fgpx_grafana_postgresql_datasource_linux_amd64:stdlib|CVE-2026-97054",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97054",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -709,7 +426,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -737,7 +454,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -863,7 +580,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -891,7 +608,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -989,7 +706,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1017,7 +734,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1115,7 +832,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1143,7 +860,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1241,7 +958,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1269,7 +986,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1367,7 +1084,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1395,7 +1112,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1493,7 +1210,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1521,7 +1238,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1619,7 +1336,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1647,7 +1364,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1722,20 +1439,6 @@
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fstackdriver%2Fgpx_grafana_cloudmonitoring_datasource_linux_amd64:golang.org%2Fx%2Fcrypto|GO-2026-5932",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/crypto",
-        "cve": "GO-2026-5932",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
-        "installed_version": "v0.58.0",
-        "fixed_version": "0.58.1-0.20261009181718-2f1f834330b2",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
-        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fstackdriver%2Fgpx_grafana_cloudmonitoring_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -1743,7 +1446,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
+        "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
         "severity": "HIGH",
         "severity_source": ""
@@ -1757,9 +1460,9 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
+        "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1787,7 +1490,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1913,7 +1616,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -1941,7 +1644,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2039,7 +1742,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2067,7 +1770,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2151,7 +1854,7 @@
         "cve": "CVE-2025-60876",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r35",
         "severity": "LOW",
@@ -2164,7 +1867,7 @@
         "cve": "CVE-2026-124747",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r35",
         "severity": "HIGH",
@@ -2177,7 +1880,7 @@
         "cve": "CVE-2026-140044",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r32",
         "severity": "HIGH",
@@ -2190,7 +1893,7 @@
         "cve": "CVE-2026-38753",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r34",
         "severity": "MEDIUM",
@@ -2203,7 +1906,7 @@
         "cve": "CVE-2026-38754",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r33",
         "severity": "HIGH",
@@ -2216,7 +1919,7 @@
         "cve": "CVE-2026-38755",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r35",
         "severity": "MEDIUM",
@@ -2229,7 +1932,7 @@
         "cve": "CVE-2025-60876",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r35",
         "severity": "LOW",
@@ -2242,7 +1945,7 @@
         "cve": "CVE-2026-124747",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r35",
         "severity": "HIGH",
@@ -2255,7 +1958,7 @@
         "cve": "CVE-2026-140044",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r32",
         "severity": "HIGH",
@@ -2268,7 +1971,7 @@
         "cve": "CVE-2026-38753",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r34",
         "severity": "MEDIUM",
@@ -2281,7 +1984,7 @@
         "cve": "CVE-2026-38754",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r33",
         "severity": "HIGH",
@@ -2294,114 +1997,10 @@
         "cve": "CVE-2026-38755",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r35",
         "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v0.63.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v0.63.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97048",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97048",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97049",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97049",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97053",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97053",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
         "severity_source": ""
       },
       {
@@ -2427,7 +2026,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2453,7 +2052,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2522,149 +2121,6 @@
         "severity_source": ""
       },
       {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97048",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97048",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97049",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97049",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97053",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97053",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97054",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97054",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-azure-monitor-datasource%2Fgpx_grafana-azure-monitor-datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-azure-monitor-datasource%2Fgpx_grafana-azure-monitor-datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-azure-monitor-datasource%2Fgpx_grafana-azure-monitor-datasource_linux_amd64:stdlib|CVE-2026-97044",
         "platform": "linux/amd64",
         "package": "stdlib",
@@ -2687,7 +2143,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2765,7 +2221,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2776,7 +2232,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -2789,9 +2245,9 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2802,7 +2258,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -2815,7 +2271,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -2828,7 +2284,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -2841,22 +2297,9 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-postgresql-datasource%2Fgpx_grafana_postgresql_datasource_linux_amd64:stdlib|CVE-2026-97054",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97054",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2882,7 +2325,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -2908,7 +2351,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3025,7 +2468,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3051,7 +2494,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3142,7 +2585,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3168,7 +2611,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3259,7 +2702,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3285,7 +2728,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3376,7 +2819,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3402,7 +2845,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3493,7 +2936,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3519,7 +2962,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3610,7 +3053,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3636,7 +3079,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3727,7 +3170,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3753,7 +3196,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3822,19 +3265,6 @@
         "severity_source": ""
       },
       {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fstackdriver%2Fgpx_grafana_cloudmonitoring_datasource_linux_amd64:golang.org%2Fx%2Fcrypto|GO-2026-5932",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/crypto",
-        "cve": "GO-2026-5932",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
-        "installed_version": "v0.58.0",
-        "fixed_version": "0.58.1-0.20261009181718-2f1f834330b2",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fstackdriver%2Fgpx_grafana_cloudmonitoring_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -3842,7 +3272,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
+        "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
         "severity": "HIGH",
         "severity_source": ""
@@ -3855,9 +3285,9 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
+        "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -3883,7 +3313,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -4000,7 +3430,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -4026,7 +3456,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -4117,7 +3547,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -4143,7 +3573,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -4218,7 +3648,7 @@
         "cve": "CVE-2026-107493",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r2",
         "severity": "LOW",
@@ -4231,7 +3661,7 @@
         "cve": "CVE-2026-107494",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "HIGH",
@@ -4244,7 +3674,7 @@
         "cve": "CVE-2026-107496",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
@@ -4257,7 +3687,7 @@
         "cve": "CVE-2026-120666",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "LOW",
@@ -4270,7 +3700,7 @@
         "cve": "CVE-2026-121482",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "MEDIUM",
@@ -4283,7 +3713,7 @@
         "cve": "CVE-2026-124709",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r2",
         "severity": "HIGH",
@@ -4296,7 +3726,7 @@
         "cve": "CVE-2026-84785",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "LOW",
@@ -4309,7 +3739,7 @@
         "cve": "CVE-2026-84786",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "MEDIUM",
@@ -4322,7 +3752,7 @@
         "cve": "CVE-2026-88822",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "LOW",
@@ -4335,7 +3765,7 @@
         "cve": "CVE-2026-88823",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "LOW",
@@ -4348,7 +3778,7 @@
         "cve": "CVE-2026-95691",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
@@ -4361,7 +3791,7 @@
         "cve": "CVE-2026-95692",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
@@ -4374,7 +3804,7 @@
         "cve": "CVE-2026-107493",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r2",
         "severity": "LOW",
@@ -4387,7 +3817,7 @@
         "cve": "CVE-2026-107494",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "HIGH",
@@ -4400,7 +3830,7 @@
         "cve": "CVE-2026-107496",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
@@ -4413,7 +3843,7 @@
         "cve": "CVE-2026-120666",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "LOW",
@@ -4426,7 +3856,7 @@
         "cve": "CVE-2026-121482",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "MEDIUM",
@@ -4439,7 +3869,7 @@
         "cve": "CVE-2026-124709",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r2",
         "severity": "HIGH",
@@ -4452,7 +3882,7 @@
         "cve": "CVE-2026-84785",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "LOW",
@@ -4465,7 +3895,7 @@
         "cve": "CVE-2026-84786",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.10-r0",
         "severity": "MEDIUM",
@@ -4478,7 +3908,7 @@
         "cve": "CVE-2026-88822",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "LOW",
@@ -4491,7 +3921,7 @@
         "cve": "CVE-2026-88823",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "LOW",
@@ -4504,7 +3934,7 @@
         "cve": "CVE-2026-95691",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
@@ -4517,7 +3947,7 @@
         "cve": "CVE-2026-95692",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "3.5.9-r0",
         "fixed_version": "3.5.9-r1",
         "severity": "MEDIUM",
@@ -4530,7 +3960,7 @@
         "cve": "CVE-2025-60876",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r35",
         "severity": "LOW",
@@ -4543,7 +3973,7 @@
         "cve": "CVE-2026-124747",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r35",
         "severity": "HIGH",
@@ -4556,7 +3986,7 @@
         "cve": "CVE-2026-140044",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r32",
         "severity": "HIGH",
@@ -4569,7 +3999,7 @@
         "cve": "CVE-2026-38753",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r34",
         "severity": "MEDIUM",
@@ -4582,7 +4012,7 @@
         "cve": "CVE-2026-38754",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r33",
         "severity": "HIGH",
@@ -4595,7 +4025,7 @@
         "cve": "CVE-2026-38755",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.37.0-r31",
         "fixed_version": "1.37.0-r35",
         "severity": "MEDIUM",
@@ -4608,7 +4038,7 @@
         "cve": "CVE-2026-4738",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "grafana/grafana@sha256:39ea0b320e028714b493a24fe8b3fc6223bbced72c3af22016fa485e74c0d2f5 (alpine 3.24.4)",
+        "target": "grafana/grafana@sha256:4c61e02df419420fefa6ce4ca229ac90fd3b41eb07ecd80b7607bdd50bdc11c1 (alpine 3.24.4)",
         "installed_version": "1.3.2-r1",
         "fixed_version": "1.4-r0",
         "severity": "MEDIUM",
@@ -4616,110 +4046,6 @@
       }
     ],
     "final": [
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v0.63.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v0.63.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97048",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97048",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97049",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97049",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fbin%2Fgrafana:stdlib|CVE-2026-97053",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97053",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/bin/grafana",
-        "installed_version": "v1.27.4",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
       {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fcloudwatch%2Fgpx_grafana_cloudwatch_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
         "platform": "linux/amd64",
@@ -4743,7 +4069,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -4769,7 +4095,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/cloudwatch/gpx_grafana_cloudwatch_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -4838,149 +4164,6 @@
         "severity_source": ""
       },
       {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97048",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97048",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97049",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97049",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97050",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97050",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97053",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97053",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Felasticsearch%2Fgpx_grafana_elasticsearch_datasource_linux_amd64:stdlib|CVE-2026-97054",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97054",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/elasticsearch/gpx_grafana_elasticsearch_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-azure-monitor-datasource%2Fgpx_grafana-azure-monitor-datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97044",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-azure-monitor-datasource%2Fgpx_grafana-azure-monitor-datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97047",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/net",
-        "cve": "CVE-2026-97047",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
-        "installed_version": "v0.62.0",
-        "fixed_version": "0.64.0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-azure-monitor-datasource%2Fgpx_grafana-azure-monitor-datasource_linux_amd64:stdlib|CVE-2026-97044",
         "platform": "linux/amd64",
         "package": "stdlib",
@@ -5003,7 +4186,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-azure-monitor-datasource/gpx_grafana-azure-monitor-datasource_linux_amd64",
         "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5081,7 +4264,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5092,7 +4275,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -5105,9 +4288,9 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5118,7 +4301,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -5131,7 +4314,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -5144,7 +4327,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.27.5",
         "severity": "HIGH",
         "severity_source": ""
@@ -5157,22 +4340,9 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
+        "installed_version": "v1.27.4",
         "fixed_version": "1.26.12, 1.27.5",
         "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fgrafana-postgresql-datasource%2Fgpx_grafana_postgresql_datasource_linux_amd64:stdlib|CVE-2026-97054",
-        "platform": "linux/amd64",
-        "package": "stdlib",
-        "cve": "CVE-2026-97054",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/grafana-postgresql-datasource/gpx_grafana_postgresql_datasource_linux_amd64",
-        "installed_version": "v1.27.3",
-        "fixed_version": "1.26.11, 1.27.4",
-        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5198,7 +4368,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5224,7 +4394,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/grafana-pyroscope-datasource/gpx_grafana-pyroscope-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5341,7 +4511,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5367,7 +4537,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/influxdb/gpx_grafana_influxdb_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5458,7 +4628,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5484,7 +4654,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5575,7 +4745,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5601,7 +4771,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/loki/gpx_grafana-loki-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5692,7 +4862,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5718,7 +4888,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mssql/gpx_grafana-mssql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5809,7 +4979,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5835,7 +5005,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/mysql/gpx_grafana-mysql-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5926,7 +5096,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -5952,7 +5122,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/opentsdb/gpx_grafana-opentsdb-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6043,7 +5213,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6069,7 +5239,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6138,19 +5308,6 @@
         "severity_source": ""
       },
       {
-        "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fstackdriver%2Fgpx_grafana_cloudmonitoring_datasource_linux_amd64:golang.org%2Fx%2Fcrypto|GO-2026-5932",
-        "platform": "linux/amd64",
-        "package": "golang.org/x/crypto",
-        "cve": "GO-2026-5932",
-        "class": "lang-pkgs",
-        "type": "gobinary",
-        "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
-        "installed_version": "v0.58.0",
-        "fixed_version": "0.58.1-0.20261009181718-2f1f834330b2",
-        "severity": "UNKNOWN",
-        "severity_source": ""
-      },
-      {
         "identity": "linux/amd64|lang-pkgs:gobinary:usr%2Fshare%2Fgrafana%2Fdata%2Fplugins-bundled%2Fstackdriver%2Fgpx_grafana_cloudmonitoring_datasource_linux_amd64:golang.org%2Fx%2Fnet|CVE-2026-97044",
         "platform": "linux/amd64",
         "package": "golang.org/x/net",
@@ -6158,7 +5315,7 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
+        "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
         "severity": "HIGH",
         "severity_source": ""
@@ -6171,9 +5328,9 @@
         "class": "lang-pkgs",
         "type": "gobinary",
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
-        "installed_version": "v0.62.0",
+        "installed_version": "v0.63.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6199,7 +5356,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6316,7 +5473,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6342,7 +5499,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/tempo/gpx_grafana-tempo-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6433,7 +5590,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v0.62.0",
         "fixed_version": "0.64.0",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6459,7 +5616,7 @@
         "target": "usr/share/grafana/data/plugins-bundled/zipkin/gpx_grafana-zipkin-datasource_linux_amd64",
         "installed_version": "v1.27.3",
         "fixed_version": "1.26.12, 1.27.5",
-        "severity": "HIGH",
+        "severity": "MEDIUM",
         "severity_source": ""
       },
       {
@@ -6560,8 +5717,7 @@
         "CVE-2026-97049",
         "CVE-2026-97050",
         "CVE-2026-97053",
-        "CVE-2026-97054",
-        "GO-2026-5932"
+        "CVE-2026-97054"
       ],
       "introduced": [],
       "unresolved_fixable": []
@@ -6574,7 +5730,7 @@
         "name": "apk-tools",
         "change": "upgraded",
         "before": "3.0.9-r0",
-        "after": "3.0.12-r0"
+        "after": "3.0.14-r0"
       },
       {
         "ecosystem": "alpine",
@@ -6595,7 +5751,7 @@
         "name": "libapk",
         "change": "upgraded",
         "before": "3.0.9-r0",
-        "after": "3.0.12-r0"
+        "after": "3.0.14-r0"
       },
       {
         "ecosystem": "alpine",
@@ -6650,15 +5806,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-18T10:06:29Z",
-      "finished_at": "2026-12-18T10:06:29Z",
-      "duration_seconds": 0.4
+      "started_at": "2026-12-23T02:05:27Z",
+      "finished_at": "2026-12-23T02:05:27Z",
+      "duration_seconds": 0.3
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000025088",
+    "runner": "GitHub Actions 1000026482",
     "baseline": {
       "entrypoint": [
         "/run.sh"
@@ -6675,38 +5831,38 @@
       ]
     }
   },
-  "promoted_at": "2026-12-18T10:08:11Z",
+  "promoted_at": "2026-12-23T02:09:00Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "2228193f485162129817d86bd3f3f02675bca3eb0c459b039672455376d4387b",
-      "attachment_sha256": "a48e3fe2d7ee6625132597188a66ff0e54ab6c5d86d049c06671cf9835006eb9",
+      "bundle_sha256": "15eae6b8caf1439940193a5c6298b4fe4054b69cf5deb8c956a89c7295c3e558",
+      "attachment_sha256": "14e3a560fe76c67aea92ceab5e0ac25bd6b1240efe7ce2e2b6d6ab82614edc3f",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "fb4c1783d0d852e96deb787bb385916c8e3fec1c14b056af7b5b8e9c0f49a200",
-      "bundle_sha256": "b084725d3c6db5872f2cbfdc98dd58b6fc33dcee73e45ee39fdc461e70ee7ea1",
-      "attachment_sha256": "e6466955a26776336fbc37ea71bc6ed94722ecc0a001983b3e24fff4b033bd3b"
+      "predicate_sha256": "1758ed942249f51db6c0f2afb28c854e0b93b73a7b8393d9cd606db2eb4ed419",
+      "bundle_sha256": "a420b924d04c59445d46b85e3a9d9a8f219fef3a7cd3f722d2629aec47f3e576",
+      "attachment_sha256": "6256655185799a8e4007fee8fc24d512705c16eb9047e62771573833ae81b198"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "fSyLxkm1zm99FxNH8bNyWyj+VNfLY3/SdvGimtRY7co=",
+        "inclusion_root_hash": "jMy4JmmLHhwE6ZfdyJpZdm8UGINtHT3SAHQJruFa23A=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4462990426,
-        "signed_entry_timestamp": "MEYCIQCDnyM4ueR5GIEyFZP9xKUzL51X5qCe4uA6xWpMuGYxvgIhANWnRjYeHu1MUK0RK0//GpOLzaNjPbgYXZKshCAON0Y5"
+        "log_index": 4555952379,
+        "signed_entry_timestamp": "MEYCIQCi4kciJRuG1ECa7SPwFwuY/DGPqUpAwT+Jypd3RH45gAIhAOBtYDCmx4Nqp6P3XJ4xnFSgKTTGvGWisV/VEHoo2gb3"
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "fgAFwf+HMMNneg5uxwz1TdExpxuK9UO8ZK445kmt7Oc=",
+        "inclusion_root_hash": "OjuvcOGwIJAAYlVIFzJMn2zbFu/+DeqE7kQAoqtK/+I=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4462992176,
-        "signed_entry_timestamp": "MEYCIQDQIneeIaC9bjGVpaO7ry730farpjNbHSVSCtHkN8YCGQIhANwYIMzHh4M3/pl3Es2wVagtzUb0j0eTMH/BV4sX8vRd"
+        "log_index": 4555953750,
+        "signed_entry_timestamp": "MEUCICeWuCvCWtS+Rrrp7IAICZnF2EvcHx7Bm1EMfrSw9tKuAiEAzsaFmHEeXyvOJtyIfatiOLC0fC5AsuFuhBFFKJZuN0U="
       }
     },
     "tools": {
-      "cosign": "v3.1.6",
+      "cosign": "v3.1.7",
       "trivy": "0.76.2"
     }
   }
