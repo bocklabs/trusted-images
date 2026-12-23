@@ -3,23 +3,23 @@
   "app": "homepage",
   "upstream": {
     "ref": "ghcr.io/gethomepage/homepage",
-    "tag": "v2.10.0",
-    "digest": "sha256:4bc3722255a9265326a963ec0897fd4281a3431f7506e0b4f72dd51187f2242f",
-    "index_digest": "sha256:4bc3722255a9265326a963ec0897fd4281a3431f7506e0b4f72dd51187f2242f",
+    "tag": "v2.11.0",
+    "digest": "sha256:4a82cc6e2cd63d709039a9ea8827274751a1bb04575ef354b8f7295c1d5403b3",
+    "index_digest": "sha256:4a82cc6e2cd63d709039a9ea8827274751a1bb04575ef354b8f7295c1d5403b3",
     "media_type": "application/vnd.oci.image.index.v1+json",
     "selected_platform": "linux/amd64",
-    "selected_child_digest": "sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f"
+    "selected_child_digest": "sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873"
   },
   "internal": {
     "package": "ghcr.io/bocklabs/homepage",
-    "tag": "v2.10.0-bocklabs.2",
-    "digest": "sha256:ac2ff6e2daeef7d32adc34c05e799e663d53eea192c95834c5737050804ad017",
+    "tag": "v2.11.0-bocklabs.1",
+    "digest": "sha256:492218627189c5c5c12179019425b77d8017ceb417ff54d5f14eb1594ebdbfdf",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/50271886600",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/51228159368",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,24 +28,24 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": "0.15.0",
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:467edb06cc8e897bd29d5ea3e8b2bba214b7e78d55c117845b9056c5210b51fd"
+    "skopeo_image_digest": "sha256:b52de301af8d3238e8de9d21dabf1d7e45181e2d8145c2fc8b036262de7be432"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:e25814b3c9f0dc4a33f37e7f5dc1d29745aa5bf526c49222e6378a532bcac393",
-      "updated_at": "2026-12-18 07:06:25.567752794 +0000 UTC"
+      "check_bundle_digest": "sha256:73b5457887df050340c839a23db6554399d394eecc437335472951503f36341a",
+      "updated_at": "2026-12-22 07:12:42.902602096 +0000 UTC"
     },
-    "full_report_sha256": "35bb9ef9b38d13dd255d4eba23b864825568aaf3588f6e32f6153af556a8c2bd",
-    "copa_report_sha256": "750517c3036e4647919c7d47cefc38b5937212d590a1a276e961222922a1136b",
-    "decision_sha256": "065ea6719fd3eb80119f174534867369656084b8b57da0be5e09b794ee9f0d1c",
+    "full_report_sha256": "64951b075058e9945e27937bf2cb7c5e1dfe8c5a59d961471740a530e88a9330",
+    "copa_report_sha256": "d1cf9bc339b58fefacd46fe163ec68f5499775f5b06cb86e3c523e84318844ec",
+    "decision_sha256": "0a59eb5661f768e3ca4bfcfbddbedfdd0d8851ac802549f82fa967b60bda595a",
     "reports": {
-      "before_sha256": "97a77024fd1c30e96d4c97a07571eecaa758d6d8d5e8246498493b5798111da4",
-      "final_sha256": "35bb9ef9b38d13dd255d4eba23b864825568aaf3588f6e32f6153af556a8c2bd",
-      "fixable_sha256": "750517c3036e4647919c7d47cefc38b5937212d590a1a276e961222922a1136b"
+      "before_sha256": "d4369261a56f64691116e78a0d537dca3ec8088e9d07abc18634d4c6981e5397",
+      "final_sha256": "64951b075058e9945e27937bf2cb7c5e1dfe8c5a59d961471740a530e88a9330",
+      "fixable_sha256": "d1cf9bc339b58fefacd46fe163ec68f5499775f5b06cb86e3c523e84318844ec"
     },
     "secobserve": {
       "product": "trusted-images",
-      "origin": "ghcr.io/gethomepage/homepage:v2.10.0"
+      "origin": "ghcr.io/gethomepage/homepage:v2.11.0"
     }
   },
   "policy": {
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
-        "fetched_at": "2026-12-18T10:05:16Z",
-        "catalogVersion": "2026.12.17",
-        "dateReleased": "2026-12-17T20:04:47.4534Z"
+        "sha256": "2c17d8620652379dd0c5bbf42700ec7ab6176e190d50008ec1ad0a8393dc9e5c",
+        "fetched_at": "2026-12-23T02:30:09Z",
+        "catalogVersion": "2026.12.22",
+        "dateReleased": "2026-12-22T17:44:22.387Z"
       }
     },
     "acceptance": null,
@@ -72,14 +72,11 @@
       "runtime_digest": "sha256:b20772e7b2ec82d94d5350a2e70f9281ce70fc7296d1f839f3f1cc38d605995b",
       "limitation": null
     },
-    "remediation": {
-      "need_sha256": "3662269be14d91f8690cfe2fd3aeebfe87fc135b59983811d5d35ba06933dcae"
-    },
     "supersedes": {
       "higher_upstream": false,
       "original_child_selected": false
     },
-    "outcome": "eligible with no-fix warnings: CVE-2026-126066:LOW:ghsa,CVE-2026-141469:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-137196:MEDIUM:ghsa,CVE-2026-144291:MEDIUM:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-140006:MEDIUM:ghsa,CVE-2026-137201:MEDIUM:ghsa,CVE-2026-140118:HIGH:ghsa,CVE-2026-140119:HIGH:ghsa,CVE-2026-140229:HIGH:ghsa,CVE-2026-140230:HIGH:ghsa,CVE-2026-140231:HIGH:ghsa,CVE-2026-140234:HIGH:ghsa,CVE-2026-140235:HIGH:ghsa,CVE-2026-140236:HIGH:ghsa,CVE-2026-140237:MEDIUM:ghsa,CVE-2026-140238:HIGH:ghsa,CVE-2026-140239:HIGH:ghsa,CVE-2026-140240:HIGH:ghsa,CVE-2026-140241:HIGH:ghsa,CVE-2026-140242:HIGH:ghsa,CVE-2026-140244:HIGH:ghsa,CVE-2026-140245:HIGH:ghsa,CVE-2026-140246:HIGH:ghsa,CVE-2026-140247:HIGH:ghsa,CVE-2026-140248:HIGH:ghsa,CVE-2026-140249:HIGH:ghsa,CVE-2026-140250:HIGH:ghsa,CVE-2026-140251:HIGH:ghsa,CVE-2026-140252:HIGH:ghsa",
+    "outcome": "eligible with no-fix warnings: CVE-2026-126066:LOW:ghsa,CVE-2026-141469:MEDIUM:ghsa,CVE-2026-118773:MEDIUM:ghsa,CVE-2026-137196:MEDIUM:ghsa,CVE-2026-118764:MEDIUM:ghsa,CVE-2026-140006:MEDIUM:ghsa,CVE-2026-127109:HIGH:ghsa,CVE-2026-137201:MEDIUM:ghsa,CVE-2026-140118:HIGH:ghsa,CVE-2026-140119:HIGH:ghsa,CVE-2026-140229:HIGH:ghsa,CVE-2026-140230:HIGH:ghsa,CVE-2026-140231:HIGH:ghsa,CVE-2026-140234:HIGH:ghsa,CVE-2026-140235:HIGH:ghsa,CVE-2026-140236:HIGH:ghsa,CVE-2026-140237:MEDIUM:ghsa,CVE-2026-140238:HIGH:ghsa,CVE-2026-140239:HIGH:ghsa,CVE-2026-140240:HIGH:ghsa,CVE-2026-140241:HIGH:ghsa,CVE-2026-140242:HIGH:ghsa,CVE-2026-140244:HIGH:ghsa,CVE-2026-140245:HIGH:ghsa,CVE-2026-140246:HIGH:ghsa,CVE-2026-140247:HIGH:ghsa,CVE-2026-140248:HIGH:ghsa,CVE-2026-140249:HIGH:ghsa,CVE-2026-140250:HIGH:ghsa,CVE-2026-140251:HIGH:ghsa,CVE-2026-140252:HIGH:ghsa",
     "eligible": true,
     "warnings": [
       {
@@ -140,20 +137,6 @@
       },
       {
         "kind": "no-fix",
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:glob:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fglob%2Fpackage.json|CVE-2026-144291",
-        "platform": "linux/amd64",
-        "package": "glob",
-        "cve": "CVE-2026-144291",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.6",
-        "fixed_version": "14.0.6",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
-        "kind": "no-fix",
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:minimatch:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fminimatch%2Fpackage.json|CVE-2026-118764",
         "platform": "linux/amd64",
         "package": "minimatch",
@@ -178,6 +161,20 @@
         "installed_version": "10.2.5",
         "fixed_version": "11.0.8",
         "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "kind": "no-fix",
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:promzard:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fpromzard%2Fpackage.json|CVE-2026-127109",
+        "platform": "linux/amd64",
+        "package": "promzard",
+        "cve": "CVE-2026-127109",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "3.0.1",
+        "fixed_version": "",
+        "severity": "HIGH",
         "severity_source": "ghsa"
       },
       {
@@ -527,7 +524,7 @@
         "cve": "CVE-2025-60876",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r11",
         "severity": "LOW",
@@ -540,7 +537,7 @@
         "cve": "CVE-2026-124747",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r12",
         "severity": "HIGH",
@@ -553,7 +550,7 @@
         "cve": "CVE-2026-38753",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r10",
         "severity": "MEDIUM",
@@ -566,7 +563,7 @@
         "cve": "CVE-2026-38755",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r13",
         "severity": "MEDIUM",
@@ -579,7 +576,7 @@
         "cve": "CVE-2025-60876",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r11",
         "severity": "LOW",
@@ -592,7 +589,7 @@
         "cve": "CVE-2026-124747",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r12",
         "severity": "HIGH",
@@ -605,7 +602,7 @@
         "cve": "CVE-2026-38753",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r10",
         "severity": "MEDIUM",
@@ -618,7 +615,7 @@
         "cve": "CVE-2026-38755",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r13",
         "severity": "MEDIUM",
@@ -677,19 +674,6 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:glob:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fglob%2Fpackage.json|CVE-2026-144291",
-        "platform": "linux/amd64",
-        "package": "glob",
-        "cve": "CVE-2026-144291",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.6",
-        "fixed_version": "14.0.6",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:minimatch:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fminimatch%2Fpackage.json|CVE-2026-118764",
         "platform": "linux/amd64",
         "package": "minimatch",
@@ -713,6 +697,19 @@
         "installed_version": "10.2.5",
         "fixed_version": "11.0.8",
         "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:promzard:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fpromzard%2Fpackage.json|CVE-2026-127109",
+        "platform": "linux/amd64",
+        "package": "promzard",
+        "cve": "CVE-2026-127109",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "3.0.1",
+        "fixed_version": "",
+        "severity": "HIGH",
         "severity_source": "ghsa"
       },
       {
@@ -1028,26 +1025,13 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|shadow|CVE-2026-150246",
-        "platform": "linux/amd64",
-        "package": "shadow",
-        "cve": "CVE-2026-150246",
-        "class": "os-pkgs",
-        "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
-        "installed_version": "4.20.4-r1",
-        "fixed_version": "4.20.5-r0",
-        "severity": "HIGH",
-        "severity_source": ""
-      },
-      {
         "identity": "linux/amd64|ssl_client|CVE-2025-60876",
         "platform": "linux/amd64",
         "package": "ssl_client",
         "cve": "CVE-2025-60876",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r11",
         "severity": "LOW",
@@ -1060,7 +1044,7 @@
         "cve": "CVE-2026-124747",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r12",
         "severity": "HIGH",
@@ -1073,7 +1057,7 @@
         "cve": "CVE-2026-38753",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r10",
         "severity": "MEDIUM",
@@ -1086,7 +1070,7 @@
         "cve": "CVE-2026-38755",
         "class": "os-pkgs",
         "type": "alpine",
-        "target": "ghcr.io/gethomepage/homepage@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f (alpine 3.25.0)",
+        "target": "ghcr.io/gethomepage/homepage@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873 (alpine 3.25.1)",
         "installed_version": "1.38.0-r9",
         "fixed_version": "1.38.0-r13",
         "severity": "MEDIUM",
@@ -1147,19 +1131,6 @@
         "severity_source": "ghsa"
       },
       {
-        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:glob:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fglob%2Fpackage.json|CVE-2026-144291",
-        "platform": "linux/amd64",
-        "package": "glob",
-        "cve": "CVE-2026-144291",
-        "class": "lang-pkgs",
-        "type": "node-pkg",
-        "target": "Node.js",
-        "installed_version": "13.0.6",
-        "fixed_version": "14.0.6",
-        "severity": "MEDIUM",
-        "severity_source": "ghsa"
-      },
-      {
         "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:minimatch:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fminimatch%2Fpackage.json|CVE-2026-118764",
         "platform": "linux/amd64",
         "package": "minimatch",
@@ -1183,6 +1154,19 @@
         "installed_version": "10.2.5",
         "fixed_version": "11.0.8",
         "severity": "MEDIUM",
+        "severity_source": "ghsa"
+      },
+      {
+        "identity": "linux/amd64|lang-pkgs:node-pkg:Node.js:promzard:usr%2Flocal%2Flib%2Fnode_modules%2Fnpm%2Fnode_modules%2Fpromzard%2Fpackage.json|CVE-2026-127109",
+        "platform": "linux/amd64",
+        "package": "promzard",
+        "cve": "CVE-2026-127109",
+        "class": "lang-pkgs",
+        "type": "node-pkg",
+        "target": "Node.js",
+        "installed_version": "3.0.1",
+        "fixed_version": "",
+        "severity": "HIGH",
         "severity_source": "ghsa"
       },
       {
@@ -1502,7 +1486,6 @@
       "resolved": [
         "CVE-2025-60876",
         "CVE-2026-124747",
-        "CVE-2026-150246",
         "CVE-2026-38753",
         "CVE-2026-38755"
       ],
@@ -1510,6 +1493,7 @@
         "CVE-2026-118764",
         "CVE-2026-118773",
         "CVE-2026-126066",
+        "CVE-2026-127109",
         "CVE-2026-137196",
         "CVE-2026-137201",
         "CVE-2026-140006",
@@ -1536,8 +1520,7 @@
         "CVE-2026-140250",
         "CVE-2026-140251",
         "CVE-2026-140252",
-        "CVE-2026-141469",
-        "CVE-2026-144291"
+        "CVE-2026-141469"
       ],
       "introduced": [],
       "unresolved_fixable": []
@@ -1547,17 +1530,10 @@
     "changes": [
       {
         "ecosystem": "alpine",
-        "name": "alpine-release",
-        "change": "upgraded",
-        "before": "3.25.0-r0",
-        "after": "3.25.1-r0"
-      },
-      {
-        "ecosystem": "alpine",
         "name": "apk-tools",
         "change": "upgraded",
-        "before": "3.0.11-r0",
-        "after": "3.0.12-r0"
+        "before": "3.0.12-r0",
+        "after": "3.0.14-r0"
       },
       {
         "ecosystem": "alpine",
@@ -1577,15 +1553,8 @@
         "ecosystem": "alpine",
         "name": "libapk",
         "change": "upgraded",
-        "before": "3.0.11-r0",
-        "after": "3.0.12-r0"
-      },
-      {
-        "ecosystem": "alpine",
-        "name": "shadow",
-        "change": "upgraded",
-        "before": "4.20.4-r1",
-        "after": "4.20.5-r0"
+        "before": "3.0.12-r0",
+        "after": "3.0.14-r0"
       },
       {
         "ecosystem": "alpine",
@@ -1617,15 +1586,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-18T10:04:15Z",
-      "finished_at": "2026-12-18T10:05:16Z",
+      "started_at": "2026-12-23T02:29:09Z",
+      "finished_at": "2026-12-23T02:30:09Z",
       "duration_seconds": 60.1
     },
     "health": {
       "defined": true,
       "final_status": "healthy"
     },
-    "runner": "GitHub Actions 1000025077",
+    "runner": "GitHub Actions 1000026519",
     "baseline": {
       "entrypoint": [
         "docker-entrypoint.sh"
@@ -1644,38 +1613,38 @@
       ]
     }
   },
-  "promoted_at": "2026-12-18T10:06:48Z",
+  "promoted_at": "2026-12-23T02:31:52Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "048e0bbf225d1ec483541e7e274211d211cfdeaf5a400e0a8366306efe2e1f8c",
-      "attachment_sha256": "d0bf8f49bb9bed79bbce77254150d1c6a347f94bc32e9d095cee5194fa9b0df8",
+      "bundle_sha256": "1142117b26dd585bb60633048ff036945ba3534452b77242d50fc08bc7638a15",
+      "attachment_sha256": "3f88015dbbafff176d41839d74b4aa5515bdd579dc71f60af6554722b1638c75",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "edc06a1572662276c0cbd0212081fddabdfe84e9d3424e004dc063a52acd4b90",
-      "bundle_sha256": "1dadce8fe30ae2eeb10f2d7a38ad53df2fdc9decb6cdb4d2d81fb058b784923e",
-      "attachment_sha256": "ef56f58270daa99ab3e07c9790b8357b216ddf8cdba8cfd918a6093b5015c2a0"
+      "predicate_sha256": "ad5c0781e2294db7a64d099904812b831c206fc0608dffe8f5c657da1c725e8a",
+      "bundle_sha256": "07117e2e0c0a29056cebe9be8fb39089ee5a4f9ddaa3173f57271144ead91d64",
+      "attachment_sha256": "5379d6733193eb61be395a73a5ddb1bf99803bd1f55bed1bbe39b6ab4cedf31c"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "8QrPgzDnmU5T/+YhbGs8t8nwtGDMeeEBpWNxxMPvE2Q=",
+        "inclusion_root_hash": "ZpVqAmaXdfvwJ/MBAa4ooVYKEcOw2F37qhHTS1dNrc8=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4462973159,
-        "signed_entry_timestamp": "MEQCIDNwukx8pgMyJ+bk5pmu7u/1WqJdjjP6pbhbzftWZsJSAiAhezAmN632ha8ZDpYRyBoNRIHs9e4NtXo4AsPTLGZ/9Q=="
+        "log_index": 4556352246,
+        "signed_entry_timestamp": "MEYCIQD8m6ifVSHTlU8OXVGpwZF9JVaqTEuhaR6dfkt35HZ6mQIhAJrAIwZdX4vTLko1OINC+/JXJAAxOMceSP7Yw+ICkSni"
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "kf18r44cWZBpgbzS/NPgkFpRFImpcpSKIdRkB+q5mzk=",
+        "inclusion_root_hash": "J/ozXQmKPrNbW2wUbn/kexHSRCqSfWsWSC+NCIRlIVg=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4462974578,
-        "signed_entry_timestamp": "MEQCIAcBViq0pf4OZWjvDPk1g40g8b6xJR4+SQ+vIid0OILdAiBwCUKKLuvv5uVTEgDTSq7TWx8nCrUNf0Myn3oGDKKs7w=="
+        "log_index": 4556353025,
+        "signed_entry_timestamp": "MEYCIQDc/O1jKy+2w+vLR2s86gwyrb45osOjWn+NVUGFi/PJ0wIhALiJ0AQ6vmrNPh9sFnaPK21HC4RJtAgPL4rq5u2v7IKh"
       }
     },
     "tools": {
-      "cosign": "v3.1.6",
+      "cosign": "v3.1.7",
       "trivy": "0.76.2"
     }
   }
