@@ -3,23 +3,23 @@
   "app": "qbittorrent",
   "upstream": {
     "ref": "linuxserver/qbittorrent",
-    "tag": "5.3.1",
-    "digest": "sha256:af8cc154ff9011302b023e3e9b62366e6c5abaadacb9cbb18b8c346a2802835e",
-    "index_digest": "sha256:af8cc154ff9011302b023e3e9b62366e6c5abaadacb9cbb18b8c346a2802835e",
+    "tag": "5.3.2",
+    "digest": "sha256:9bcd82a33cb07a1e22b132f3cc68bb3ac999442da8bed17728d5cf1f4b3eb5af",
+    "index_digest": "sha256:9bcd82a33cb07a1e22b132f3cc68bb3ac999442da8bed17728d5cf1f4b3eb5af",
     "media_type": "application/vnd.oci.image.index.v1+json",
     "selected_platform": "linux/amd64",
-    "selected_child_digest": "sha256:c432fc2dd02885180c07edeea1d20975014bccc87cb1d93a657bd53c361f8070"
+    "selected_child_digest": "sha256:e09e9aa8f423cb10fbd4428bf62fb9ec5d57e6075303aedc119c4d992b1564f7"
   },
   "internal": {
     "package": "ghcr.io/bocklabs/qbittorrent",
-    "tag": "5.3.1-bocklabs.10",
-    "digest": "sha256:c432fc2dd02885180c07edeea1d20975014bccc87cb1d93a657bd53c361f8070",
+    "tag": "5.3.2-bocklabs.1",
+    "digest": "sha256:e09e9aa8f423cb10fbd4428bf62fb9ec5d57e6075303aedc119c4d992b1564f7",
     "platforms": [
       "linux/amd64"
     ]
   },
   "pipeline": {
-    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/50642933367",
+    "run_url": "https://github.com/bocklabs/trusted-images/actions/runs/51775953607",
     "workflow": "promote",
     "dispatched_by": "bocklabs-release[bot]"
   },
@@ -28,24 +28,24 @@
     "trivy_action": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
     "copa": null,
     "skopeo": "v1.25.1",
-    "skopeo_image_digest": "sha256:467edb06cc8e897bd29d5ea3e8b2bba214b7e78d55c117845b9056c5210b51fd"
+    "skopeo_image_digest": "sha256:08242b8a9c74c46959823708fb28d5925b9ffe3002c238b940575cf7e37739a5"
   },
   "scan": {
     "trivy_db": {
-      "check_bundle_digest": "sha256:ca3449d7cceb452760544303c3ea0a12944deac92b0e7b8fb39040b24b8d1977",
-      "updated_at": "2026-12-19 19:08:14.660479824 +0000 UTC"
+      "check_bundle_digest": "sha256:89f5df8a17d19c2078e7c8906022111ba785b516ecf76098109f1806f495cd02",
+      "updated_at": "2026-12-25 07:10:55.02000661 +0000 UTC"
     },
-    "full_report_sha256": "cd58895868f61edcb553f50cd3c52e4ef612d685a6ddaed2a2487feb64e75478",
-    "copa_report_sha256": "8f6cdbd165077b6aedc1e34892f30118ad32095811cf31c25c9ec0ec844c7707",
-    "decision_sha256": "a3d53613b88d985596e54ee86a140cf2f83616650169b4389e17a6cf853cf8df",
+    "full_report_sha256": "31ebb79327a5605c8c091b1187a2e699ecc75669b6ffbf68e55d2498d6da6123",
+    "copa_report_sha256": "bd9109297b40b7ed02b54333d87f9f2de619617d88959ac1bbcf1d7e7427d7cd",
+    "decision_sha256": "e26c1a31e88eb99b76bcacab5324c92ca96b055628758ede921783b6b933df80",
     "reports": {
-      "before_sha256": "cd58895868f61edcb553f50cd3c52e4ef612d685a6ddaed2a2487feb64e75478",
-      "final_sha256": "cd58895868f61edcb553f50cd3c52e4ef612d685a6ddaed2a2487feb64e75478",
-      "fixable_sha256": "8f6cdbd165077b6aedc1e34892f30118ad32095811cf31c25c9ec0ec844c7707"
+      "before_sha256": "31ebb79327a5605c8c091b1187a2e699ecc75669b6ffbf68e55d2498d6da6123",
+      "final_sha256": "31ebb79327a5605c8c091b1187a2e699ecc75669b6ffbf68e55d2498d6da6123",
+      "fixable_sha256": "bd9109297b40b7ed02b54333d87f9f2de619617d88959ac1bbcf1d7e7427d7cd"
     },
     "secobserve": {
       "product": "trusted-images",
-      "origin": "linuxserver/qbittorrent:5.3.1"
+      "origin": "linuxserver/qbittorrent:5.3.2"
     }
   },
   "policy": {
@@ -53,10 +53,10 @@
       "matches": [],
       "catalog": {
         "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-        "sha256": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1",
-        "fetched_at": "2026-12-20T15:20:50Z",
-        "catalogVersion": "2026.12.18",
-        "dateReleased": "2026-12-18T19:46:51.5617Z"
+        "sha256": "a3f9e35384b410faf0a31248ec922163be10495022af76ba2086c2890a20ca4b",
+        "fetched_at": "2026-12-25T11:14:10Z",
+        "catalogVersion": "2026.12.23",
+        "dateReleased": "2026-12-23T17:48:01.4745Z"
       }
     },
     "acceptance": null,
@@ -73,8 +73,8 @@
       "limitation": null
     },
     "supersedes": {
-      "higher_upstream": true,
-      "original_child_selected": true
+      "higher_upstream": false,
+      "original_child_selected": false
     },
     "outcome": "clean",
     "eligible": true,
@@ -117,15 +117,15 @@
       "env": {}
     },
     "timings": {
-      "started_at": "2026-12-20T15:20:37Z",
-      "finished_at": "2026-12-20T15:20:50Z",
-      "duration_seconds": 12.9
+      "started_at": "2026-12-25T11:13:56Z",
+      "finished_at": "2026-12-25T11:14:10Z",
+      "duration_seconds": 13.2
     },
     "health": {
       "defined": false,
       "final_status": "not-applicable"
     },
-    "runner": "GitHub Actions 1000026081",
+    "runner": "GitHub Actions 1000026980",
     "baseline": {
       "entrypoint": [
         "/init"
@@ -146,34 +146,34 @@
       ]
     }
   },
-  "promoted_at": "2026-12-20T15:22:06Z",
+  "promoted_at": "2026-12-25T11:15:28Z",
   "notes": "",
   "signing": {
     "result": "pass",
     "image_signature": {
-      "bundle_sha256": "28b63dc3b056f153303035456c396b198d4d680860f3758c119318c3238b5155",
-      "attachment_sha256": "29f2327fb5de5296744d14fe9b4fad6dc335d6912027dbcc3b8c1d1526bf8c82",
+      "bundle_sha256": "e0bd29e9496566dbc027f716d7874be6e617c0da6a1c983052ca7c97d94096f9",
+      "attachment_sha256": "c28f472245ac39207beae1882e2e408c35a952f4d53d3cb494e12cec3032ae37",
       "certificate_identity": "https://github.com/bocklabs/trusted-images/.github/workflows/promote-publish.yaml@refs/heads/main",
       "certificate_oidc_issuer": "https://token.actions.githubusercontent.com"
     },
     "sbom_attestation": {
       "predicate_type": "https://cyclonedx.org/bom",
-      "predicate_sha256": "3f651c59e4de69d66d22cd9d58fe1431b05b247b68ed7466a1129e16c7cf3ace",
-      "bundle_sha256": "366ce51b8a18193321d134ff2b7ac7cd3ea2d25fb0d4368996518b6e33546653",
-      "attachment_sha256": "1015e606c1ec9af35ad4df32c7996906119fe1d1c981d473fd6e13ff849a41a4"
+      "predicate_sha256": "4d6a236c97ed59f2fed4017441422bc27cfeef69c14e7e1c57c4c9062dd9ca21",
+      "bundle_sha256": "65088b8fd4d4e5a887f67459c59434c010dab441cfa4a56344bd60585736d18b",
+      "attachment_sha256": "f952b0da5350ea1cabd7cf2875a86d5dedb790ed509a55137e73300eb405d8ed"
     },
     "rekor": {
       "signature": {
-        "inclusion_root_hash": "nqVEizvWb9tdx4uwHXXQCpKxFQVeVy4kgZtbczCXQRc=",
+        "inclusion_root_hash": "D4Fly12hopXbG8lLb9FHjFZ9Oq45kuKUbyJtIC4wDR8=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4513306403,
-        "signed_entry_timestamp": "MEYCIQDc1rxEvg6M8lX2EioYFm/wF6m6jXbfyEX9smJ+2BGXUgIhAOnTO/ftwjLmq4xX9W1/PqZw7sMfmDL3QVuiWUV0sO6+"
+        "log_index": 4583188250,
+        "signed_entry_timestamp": "MEQCIGF+9bIDR1rBQwKVqJCNSlNSMhTxAEz7R3WI874kgYmLAiBScCMtUwo7pHZ+FBhsGNB2F/kfdnmI5yRuRWFQLxVw8A=="
       },
       "sbom_attestation": {
-        "inclusion_root_hash": "TCi53CDzAkWoMLOR2wwOo86XCQldumPZD2XelvjrAvA=",
+        "inclusion_root_hash": "A3zPBB0dztnTaR/yfpbHsK6vGNxsKxEUBJnd8I9+YcM=",
         "log_id": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0=",
-        "log_index": 4513306836,
-        "signed_entry_timestamp": "MEYCIQCFiPmUKvREcj1UyJQCoCPVsm0ok7q9DSlAkUsc3TNdvwIhAKGYbwIUNFW8ih5jxB6i7yyNZTjOfS7YuGrPiel/Miei"
+        "log_index": 4583188340,
+        "signed_entry_timestamp": "MEUCICG2wvHWA0K+NzzxjLwqmPQELs74pjXCUnuPHWt1w2agAiEA1JtBYglguLtdb9ry9wpOhozRNFchU5tp9sV03yC8saE="
       }
     },
     "tools": {
