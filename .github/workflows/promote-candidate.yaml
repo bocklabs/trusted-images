@@ -60,7 +60,7 @@ permissions:
   issues: read
 
 env:
-  SKOPEO_IMAGE: "quay.io/skopeo/stable:v1.25.1@sha256:08242b8a9c74c46959823708fb28d5925b9ffe3002c238b940575cf7e37739a5"
+  SKOPEO_IMAGE: "quay.io/skopeo/stable:v1.25.1@sha256:c767de13b2a14556d3bd937b17a00f092706ca9ffd49092da8eea46a4116335c"
 
 jobs:
   validate:
